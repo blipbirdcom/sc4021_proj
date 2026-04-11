@@ -1,0 +1,19 @@
+{
+  "raw_records": 15229,
+  "cleaned_records": 13248,
+  "empty_text": 0,
+  "non_empty": 15229,
+  "avg_length": 249.12016547376714,
+  "max_length": 11552,
+  "duplicate_texts": 1476,
+  "duplicate_groups": 432,
+  "key_distribution": {
+    "id": 15229,
+    "platform": 15229,
+    "tool": 15229,
+    "text": 15229,
+    "created_at": 15229,
+    "engagement": 15229,
+    "sentiment": 15229
+  }
+}

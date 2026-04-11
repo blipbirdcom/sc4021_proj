@@ -1,0 +1,24 @@
+{
+  "raw_records": 71612,
+  "cleaned_records": 56067,
+  "empty_text": 0,
+  "non_empty": 71612,
+  "avg_length": 133.72606546388874,
+  "max_length": 4004,
+  "duplicate_texts": 7288,
+  "duplicate_groups": 2716,
+  "key_distribution": {
+    "id": 71612,
+    "platform": 71612,
+    "tool": 71612,
+    "text": 71612,
+    "created_at": 71612,
+    "engagement": 71612,
+    "sentiment": 71612,
+    "_source": 71612,
+    "_rating": 71612,
+    "_author": 71612,
+    "_url": 71612,
+    "_extra": 71612
+  }
+}

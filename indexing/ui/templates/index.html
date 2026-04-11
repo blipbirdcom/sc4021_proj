@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Opinions Search</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+
+<div class="max-w-3xl mx-auto mt-10">
+
+    <h1 class="text-3xl font-bold text-center mb-6">
+        AI Opinions Search
+    </h1>
+
+    <form action="/search" class="flex flex-col gap-3 mb-6">
+        <div class="flex gap-2">
+            <input 
+                type="text" 
+                name="q" 
+                placeholder="Search AI tools..."
+                value="{{ request.args.get('q', '') }}"
+                class="flex-1 p-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500"
+                required
+            >
+            <button class="bg-blue-500 text-white px-4 py-2 rounded-lg hover:bg-blue-600">
+                Search
+            </button>
+        </div>
+    </form>
+
+    {% if request.args.get('q') %}
+    <div class="text-lg font-semibold mb-2">
+        Results for "<span class="text-blue-600">{{ request.args.get('q') }}</span>"
+    </div>
+    {% endif %}
+
+    {% if total %}
+    <div class="text-sm text-gray-600 mb-4">
+        {{ total }} results |
+        {{ total_pages }} pages |
+        {{ duration|round(4) }}s |
+        {{ solr_time }} ms
+    </div>
+    {% endif %}
+
+    {% if platform_facets %}
+    <div class="bg-white p-4 rounded-lg shadow mb-6">
+        <h3 class="font-semibold mb-2">Platforms</h3>
+        <div class="flex flex-wrap gap-2">
+            {% for p, count in platform_facets %}
+            <span class="bg-gray-200 px-3 py-1 rounded-full text-sm">
+                {{ p }} ({{ count }})
+            </span>
+            {% endfor %}
+        </div>
+    </div>
+    {% endif %}
+
+    {% if results %}
+        {% for r in results %}
+        <div class="bg-white p-5 rounded-lg shadow mb-4 hover:shadow-md transition">
+            
+            <p class="text-gray-900 mb-3 leading-relaxed">
+                {{ r.text }}
+            </p>
+
+            <div class="grid grid-cols-2 gap-2 text-sm text-gray-600">
+                <div><span class="font-medium">Platform:</span> {{ r.platform }}</div>
+
+                <div>
+                    <span class="font-medium">Tool:</span>
+                    {% if r.tool is iterable and r.tool is not string %}
+                        {{ r.tool | join(", ") }}
+                    {% else %}
+                        {{ r.tool }}
+                    {% endif %}
+                </div>
+
+                <div><span class="font-medium">Likes:</span> {{ r.like_count or 0 }}</div>
+                <div><span class="font-medium">Replies:</span> {{ r.reply_count or 0 }}</div>
+
+                <div><span class="font-medium">Retweets:</span> {{ r.retweet_count or 0 }}</div>
+                <div><span class="font-medium">Date:</span> {{ r.created_at }}</div>
+            </div>
+
+            {% if r.subreddit %}
+            <div class="text-xs text-gray-400 mt-2">
+                Subreddit: {{ r.subreddit }}
+            </div>
+            {% endif %}
+        </div>
+        {% endfor %}
+    {% else %}
+        <p class="text-center text-gray-500">No results</p>
+    {% endif %}
+
+    {% if total_pages and total_pages > 1 %}
+    <div class="flex justify-center items-center gap-2 mt-6 flex-wrap">
+
+        {% if page > 1 %}
+        <a href="/search?q={{ request.args.get('q') }}&page={{ page - 1 }}"
+           class="px-3 py-1 border rounded hover:bg-gray-200">
+           Prev
+        </a>
+        {% endif %}
+
+        {% for p in range(page - 2, page + 3) %}
+            {% if p > 0 and p <= total_pages %}
+            <a href="/search?q={{ request.args.get('q') }}&page={{ p }}"
+               class="px-3 py-1 border rounded {% if p == page %}bg-blue-500 text-white{% else %}hover:bg-gray-200{% endif %}">
+               {{ p }}
+            </a>
+            {% endif %}
+        {% endfor %}
+
+        {% if page < total_pages %}
+        <a href="/search?q={{ request.args.get('q') }}&page={{ page + 1 }}"
+           class="px-3 py-1 border rounded hover:bg-gray-200">
+           Next
+        </a>
+        {% endif %}
+
+    </div>
+
+    <div class="text-center text-sm text-gray-500 mt-2">
+        Page {{ page }} of {{ total_pages }}
+    </div>
+    {% endif %}
+
+</div>
+
+</body>
+</html>

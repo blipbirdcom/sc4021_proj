@@ -1,0 +1,21 @@
+{
+  "raw_records": 5818,
+  "cleaned_records": 5811,
+  "empty_text": 0,
+  "non_empty": 5818,
+  "avg_length": 278.5163286352699,
+  "max_length": 7141,
+  "duplicate_texts": 7,
+  "duplicate_groups": 7,
+  "key_distribution": {
+    "id": 5818,
+    "platform": 5818,
+    "tool": 5818,
+    "text": 5818,
+    "created_at": 5818,
+    "engagement": 5818,
+    "sentiment": 336,
+    "tweet_id": 5482,
+    "tools": 5482
+  }
+}

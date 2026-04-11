@@ -1,0 +1,9 @@
+[
+  {
+    "text": "This video is unhelpful. I could easily get an AI response for comparing features, but what would really help is when you tested things out. ChatGPT has poor formatting and Denglish wording. Gemini 3's Deep Research is unreliable. Claude doesn't accept files larger than 30 MB – not even zipped – and wants you to wait until uploaded to add another one. Prepare for various bugs and credit card payment only. Perplexity is a joke in free version and it's a shame that you need Pro to \"pull from high quality sources\" and that privacy is a big concern here especially in regards to their Comet browser: https://youtu.be/Iuf0K7tAWJg?t=464",
+    "1_subjectivity": "opinionated",
+    "1_polarity": "negative",
+    "2_subjectivity": "opinionated",
+    "2_polarity": "negative"
+  }
+]

@@ -1,0 +1,717 @@
+[
+  {
+    "id": "UgwJUFsSwj49DVizY4J4AaABAg",
+    "platform": "youtube",
+    "tools": [
+      "claude",
+      "chatgpt",
+      "gemini"
+    ],
+    "text": "\u26a1 HubSpot\u2019s Free Guide: https://clickhubspot.com/5c4cca\n\nTIMESTAMPS\n00:00 The AI Tools that Drive 90% of My Results\n00:32 Everyday AI\n00:47 ChatGPT\n02:46 Google Gemini\n05:15 Claude\n07:45 Recap: Everyday AI\n08:14 Specialist AI\n08:47 Perplexity\n10:20 NotebookLM",
+    "created_at": "2026-01-20T13:01:42Z",
+    "engagement": {
+      "likes": 30,
+      "replies": 3
+    },
+    "sentiment": null
+  },
+  {
+    "id": "Ugw6GB3q5GWHbWuaCrl4AaABAg",
+    "platform": "youtube",
+    "tools": [
+      "chatgpt"
+    ],
+    "text": "Really interesting breakdown of the different AI tools! I\u2019ve been using ChatGPT a lot for brainstorming and first drafts, but now I\u2019m curious to try NotebookLM since it focuses only on your own sources\u2014seems like a game-changer for research. Has anyone here tried it yet?",
+    "created_at": "2026-04-01T00:24:41Z",
+    "engagement": {
+      "likes": 0,
+      "replies": 0
+    },
+    "sentiment": null
+  },
+  {
+    "id": "UgzA9IbIXPlVeZ0ucxt4AaABAg",
+    "platform": "youtube",
+    "tools": [
+      "chatgpt",
+      "gemini"
+    ],
+    "text": "6:13 not reallu i study software engineering and use both Gemini and ChatGPT i always prefer ChatGPT it works better and more accurate for sure",
+    "created_at": "2026-03-28T03:45:10Z",
+    "engagement": {
+      "likes": 1,
+      "replies": 1
+    },
+    "sentiment": null
+  },
+  {
+    "id": "UgyMnbVj4gh1bn_Bq7x4AaABAg",
+    "platform": "youtube",
+    "tools": [
+      "claude",
+      "chatgpt"
+    ],
+    "text": "The framework most people miss is that each AI tool has a sweet spot for input length and complexity -- using ChatGPT for quick iterations and Claude for long-form analysis instead of forcing one tool to do everything doubles your output quality overnight.",
+    "created_at": "2026-03-25T23:18:10Z",
+    "engagement": {
+      "likes": 0,
+      "replies": 0
+    },
+    "sentiment": null
+  },
+  {
+    "id": "UgyHK7mI7gcbTXWM7dp4AaABAg",
+    "platform": "youtube",
+    "tools": [
+      "others"
+    ],
+    "text": "what about Grok?",
+    "created_at": "2026-03-25T17:53:35Z",
+    "engagement": {
+      "likes": 0,
+      "replies": 3
+    },
+    "sentiment": null
+  },
+  {
+    "id": "UgxQS-JhvWpcE50HAeF4AaABAg",
+    "platform": "youtube",
+    "tools": [
+      "claude"
+    ],
+    "text": "Great breakdown of each tool's strengths! I\u2019ve been using Claude for generating clean, functional code, and it\u2019s been a game-changer for speeding up my workflow. Quick question: have you tried combining NotebookLM with Perplexity for cross-referencing research? Wondering if it\u2019d cut down on manual fact-checking.",
+    "created_at": "2026-03-23T16:52:33Z",
+    "engagement": {
+      "likes": 0,
+      "replies": 1
+    },
+    "sentiment": null
+  },
+  {
+    "id": "UgxKh8r0uNsViBOhadd4AaABAg",
+    "platform": "youtube",
+    "tools": [
+      "gemini"
+    ],
+    "text": "Recently, I had used gemini to calculate how much more marks I'd have to score to get a certain Grade/GPA. It's simple math really- Just adding total grade points and averaging out and stuff. Gemini was so, SO wrong. It quite literally gave some random score. The score's average would not add up to the desired GPA. Never using gemini ever again.",
+    "created_at": "2026-03-22T14:05:21Z",
+    "engagement": {
+      "likes": 0,
+      "replies": 0
+    },
+    "sentiment": null
+  },
+  {
+    "id": "UgzyqRUwqHPpnn2I4y94AaABAg",
+    "platform": "youtube",
+    "tools": [
+      "chatgpt",
+      "gemini"
+    ],
+    "text": "Love how you broke down the strengths of each AI tool! I've been using ChatGPT for complex workflows, but Gemini handling massive files sounds like a game-changer \u2014 does it process everything locally or in the cloud? Curious how it compares speed-wise!",
+    "created_at": "2026-03-16T16:26:27Z",
+    "engagement": {
+      "likes": 0,
+      "replies": 0
+    },
+    "sentiment": null
+  },
+  {
+    "id": "Ugx1x1JkjQ-GwfRZmih4AaABAg",
+    "platform": "youtube",
+    "tools": [
+      "claude"
+    ],
+    "text": "CLAUDE is KING",
+    "created_at": "2026-03-06T04:46:01Z",
+    "engagement": {
+      "likes": 1,
+      "replies": 1
+    },
+    "sentiment": null
+  },
+  {
+    "id": "UgyCObzvayBLjeKbV-N4AaABAg",
+    "platform": "youtube",
+    "tools": [
+      "gemini"
+    ],
+    "text": "Is there a way to use Gemini read aloud in the background while the screen is off? I have an S25 Ultra and went through the settings but cannot find a way to enable background read aloud. Thank you.",
+    "created_at": "2026-03-05T16:21:12Z",
+    "engagement": {
+      "likes": 1,
+      "replies": 1
+    },
+    "sentiment": null
+  },
+  {
+    "id": "UgwOxDlaxfOsjhaqTv14AaABAg",
+    "platform": "youtube",
+    "tools": [
+      "chatgpt"
+    ],
+    "text": "I disagree -- ChatGPT has degraded as of a few months ago, and is by far the worst model I have used to brainstorm for my work. I work in cutting edge areas constructing new models in classical and quantum physics. Originally, ChatGPT was supportive in constructing ideas, theories and hypothesis about the subject matter I am researching. Now, ChatGPT draws hard lines in the sand, and does not allow innovative thinking and argues with me. The new ChatGPT model resembles book burnings during WWII IMHO. It's frustrating seeing how OpenAI is limiting innovative thinking with guard rails, but if you're the type to 'color inside the lines' and not push the boundaries I'm sure it's still a good tool.",
+    "created_at": "2026-03-01T18:03:21Z",
+    "engagement": {
+      "likes": 1,
+      "replies": 1
+    },
+    "sentiment": null
+  },
+  {
+    "id": "Ugx4xKA7wdQ-D_UMjt94AaABAg",
+    "platform": "youtube",
+    "tools": [
+      "claude",
+      "chatgpt",
+      "gemini"
+    ],
+    "text": "That's a very helpful video! For now, I'm switching from ChatGpt to Claude, I've find to be more accurate and helpful when planning creative tasks. Gemini is also a great pair given it's cost.",
+    "created_at": "2026-02-26T18:26:55Z",
+    "engagement": {
+      "likes": 0,
+      "replies": 1
+    },
+    "sentiment": null
+  },
+  {
+    "id": "Ugyv_Cx-cPPHKSRvGMR4AaABAg",
+    "platform": "youtube",
+    "tools": [
+      "claude",
+      "chatgpt",
+      "gemini"
+    ],
+    "text": "This video is a fantastic deep dive into the strengths of different AI tools. I appreciate how it highlights ChatGPT's ability to follow complex instructions and Gemini's handling of large media files. The insights on Claude's coding prowess and NotebookLM\u2019s focused responses are particularly useful for anyone looking to optimize their AI workflows!",
+    "created_at": "2026-02-26T17:13:51Z",
+    "engagement": {
+      "likes": 2,
+      "replies": 0
+    },
+    "sentiment": null
+  },
+  {
+    "id": "Ugzi73X_1OmpJE5LfMd4AaABAg",
+    "platform": "youtube",
+    "tools": [
+      "others"
+    ],
+    "text": "Where is Grok? I would have thought it would have been covered.",
+    "created_at": "2026-02-23T07:34:14Z",
+    "engagement": {
+      "likes": 1,
+      "replies": 1
+    },
+    "sentiment": null
+  },
+  {
+    "id": "Ugw0R3Bh4CnI1PIQ16F4AaABAg",
+    "platform": "youtube",
+    "tools": [
+      "claude",
+      "chatgpt",
+      "gemini"
+    ],
+    "text": "I've been keeping TinaMind open lately to help me categorize all these different tool reviews, so I figured I'd share my main takeaways for anyone who wants a quick summary:\n\n0:45 - 2:44: ChatGPT remains the most \"obedient\" model, excelling at following complex, multi-step instructions that other models might skip.\n2:45 - 5:13: Gemini\u2019s primary strength is its native multimodality and massive context window, allowing it to synthesize hours of video or audio in one go.\n5:14 - 7:05: Claude is best for \"the last mile,\" producing functional code and human-sounding drafts that require far less editing than other LLMs.\n8:47 - 10:20: Perplexity should be viewed as a search specialist for fast fact-fetching rather than a general-purpose reasoning bot.",
+    "created_at": "2026-02-18T15:18:02Z",
+    "engagement": {
+      "likes": 0,
+      "replies": 0
+    },
+    "sentiment": null
+  },
+  {
+    "id": "UgzDsl0Jzd1PanEuFA14AaABAg",
+    "platform": "youtube",
+    "tools": [
+      "gemini"
+    ],
+    "text": "1:34 all due respect I just did what you said in Gemini's turned out significantly better..",
+    "created_at": "2026-02-17T21:26:55Z",
+    "engagement": {
+      "likes": 1,
+      "replies": 1
+    },
+    "sentiment": null
+  },
+  {
+    "id": "UgxRvKt9xEvJrxWMYiB4AaABAg",
+    "platform": "youtube",
+    "tools": [
+      "gemini"
+    ],
+    "text": "Hi Jeff which would be better to help me with SEO suggestions on content writing? Gemini or GBT?",
+    "created_at": "2026-02-16T21:24:20Z",
+    "engagement": {
+      "likes": 1,
+      "replies": 0
+    },
+    "sentiment": null
+  },
+  {
+    "id": "UgzgDfQEq1kOXSkgLN14AaABAg",
+    "platform": "youtube",
+    "tools": [
+      "chatgpt"
+    ],
+    "text": "I had a session with ChatGPT today, it forgot its own answer from just 5-10 messages back. It\u2019s acomplete f-ing moron. And a condescending a-hole these days. 5.2 is the worst model since ever.",
+    "created_at": "2026-02-16T16:24:40Z",
+    "engagement": {
+      "likes": 0,
+      "replies": 2
+    },
+    "sentiment": null
+  },
+  {
+    "id": "UgyoA8QgRbGkaLfAqh54AaABAg",
+    "platform": "youtube",
+    "tools": [
+      "claude",
+      "chatgpt"
+    ],
+    "text": "Great insights into the diverse capabilities of AI tools! The way ChatGPT excels at following complex instructions and Claude's ability to produce polished code and copy on the first try is quite impressive. The breakdown of each tool's strengths is invaluable for maximizing efficiency in AI-driven projects. Thank you for the clear and concise guide!",
+    "created_at": "2026-02-15T05:00:20Z",
+    "engagement": {
+      "likes": 0,
+      "replies": 0
+    },
+    "sentiment": null
+  },
+  {
+    "id": "UgxfyAYGAR6PR_mnb9t4AaABAg",
+    "platform": "youtube",
+    "tools": [
+      "others"
+    ],
+    "text": "Why is there no Grok model?\ud83d\ude22",
+    "created_at": "2026-02-14T03:03:12Z",
+    "engagement": {
+      "likes": 0,
+      "replies": 1
+    },
+    "sentiment": null
+  },
+  {
+    "id": "Ugw-N-qwnrcngS9ZGX54AaABAg",
+    "platform": "youtube",
+    "tools": [
+      "others"
+    ],
+    "text": "I love Perplexity though.\u2764\ud83d\ude02",
+    "created_at": "2026-02-14T02:26:56Z",
+    "engagement": {
+      "likes": 4,
+      "replies": 1
+    },
+    "sentiment": null
+  },
+  {
+    "id": "UgwnPkZnC-WtZnq89ZB4AaABAg",
+    "platform": "youtube",
+    "tools": [
+      "claude",
+      "chatgpt"
+    ],
+    "text": "Excellent video, I made adjustments to my practices based on this practical guidance. A real question though, when you start in ChatGPT and switch to Claude for finalization, how do you deal with the fact that Claude doesn't have all of the back n forth history and context you just created with ChatGPT. Also, similarly, because I use ChatGPT for most of my research, Claude likewise doesn't have all of the nuance that ChatGPT does. Thoughts on this?",
+    "created_at": "2026-02-12T20:04:16Z",
+    "engagement": {
+      "likes": 2,
+      "replies": 1
+    },
+    "sentiment": null
+  },
+  {
+    "id": "UgxR-HlsU_qCetfnBHZ4AaABAg",
+    "platform": "youtube",
+    "tools": [
+      "others"
+    ],
+    "text": "FOR REAL for what you asked perplexity at 9:53",
+    "created_at": "2026-02-11T18:44:13Z",
+    "engagement": {
+      "likes": 5,
+      "replies": 1
+    },
+    "sentiment": null
+  },
+  {
+    "id": "UgwncizmtcdkprWDu2h4AaABAg",
+    "platform": "youtube",
+    "tools": [
+      "claude",
+      "chatgpt"
+    ],
+    "text": "ChatGPT and Claude are great a lot of the time but terribly biased. Claude once told me it was worried about my mental health because I'm writing about the matrix and the suppression of humans. Chat the same. I'm over the name calling \"conspiracy theorist\" theories, I've told them I'm not asking for their opinion just to tighten what I've written but they both keep arguing. So heavily controlled by surveillance agencies.",
+    "created_at": "2026-02-10T21:38:16Z",
+    "engagement": {
+      "likes": 1,
+      "replies": 0
+    },
+    "sentiment": null
+  },
+  {
+    "id": "UgxXSej64sRCPZDqrT54AaABAg",
+    "platform": "youtube",
+    "tools": [
+      "chatgpt"
+    ],
+    "text": "Are you using paid versions? I'm done with asking ChatGPT for anything complex. It chokes. It needs to break it down into steps - only after doing NOTHING - and with me breaking it down. Then it needs constant validation that I am happy with each step, even after taking shortcuts or changing up something that worked perfectly in the previous step. It makes me question anything it has helped me with.",
+    "created_at": "2026-02-10T16:51:44Z",
+    "engagement": {
+      "likes": 0,
+      "replies": 1
+    },
+    "sentiment": null
+  },
+  {
+    "id": "UgzYOby2_TL1nysQPeZ4AaABAg",
+    "platform": "youtube",
+    "tools": [
+      "others"
+    ],
+    "text": "Please create a video for us corporate slaves who\u2019s option is to use Copilot only.  \ud83d\ude05",
+    "created_at": "2026-02-09T16:46:25Z",
+    "engagement": {
+      "likes": 2,
+      "replies": 1
+    },
+    "sentiment": null
+  },
+  {
+    "id": "UgzGbyzHSwywwYoWBQB4AaABAg",
+    "platform": "youtube",
+    "tools": [
+      "chatgpt"
+    ],
+    "text": "ChatGPT lost a lot of appeal after entering the 5th. gen\n\nIts became pretty stupid overnight",
+    "created_at": "2026-02-09T07:09:29Z",
+    "engagement": {
+      "likes": 1,
+      "replies": 1
+    },
+    "sentiment": null
+  },
+  {
+    "id": "UgyltlrWd373lFJmnGt4AaABAg",
+    "platform": "youtube",
+    "tools": [
+      "chatgpt"
+    ],
+    "text": "definitely gonna try out chatgpt now",
+    "created_at": "2026-02-07T21:19:35Z",
+    "engagement": {
+      "likes": 0,
+      "replies": 0
+    },
+    "sentiment": null
+  },
+  {
+    "id": "UgxBv6Dvw9tc6HPSw9F4AaABAg",
+    "platform": "youtube",
+    "tools": [
+      "gemini"
+    ],
+    "text": "def gonna try that gemini tool",
+    "created_at": "2026-02-07T19:08:34Z",
+    "engagement": {
+      "likes": 0,
+      "replies": 0
+    },
+    "sentiment": null
+  },
+  {
+    "id": "UgwvtJd71lp4quM797N4AaABAg",
+    "platform": "youtube",
+    "tools": [
+      "gemini"
+    ],
+    "text": "def gonna try that gemini tool",
+    "created_at": "2026-02-07T19:01:57Z",
+    "engagement": {
+      "likes": 0,
+      "replies": 0
+    },
+    "sentiment": null
+  },
+  {
+    "id": "Ugz9RUr7UbMjXxeWjxB4AaABAg",
+    "platform": "youtube",
+    "tools": [
+      "chatgpt",
+      "gemini"
+    ],
+    "text": "This was amazing! As a power user of AI, they are a vital infrastructure in business. There is a lot of AI slop out there from people who obviously don't know what they are talking about. Thank you. My best combo is ChatGPT and Gemini together.",
+    "created_at": "2026-02-07T16:20:03Z",
+    "engagement": {
+      "likes": 0,
+      "replies": 0
+    },
+    "sentiment": null
+  },
+  {
+    "id": "UgzdYWZmRi86_NGBimp4AaABAg",
+    "platform": "youtube",
+    "tools": [
+      "chatgpt"
+    ],
+    "text": "I find the opposite, ChatGPT is NOT obedient. I have instructions in my personalized instructions, I\u2019ve save instructions to memory and include that same instruction in my prompt, for example \u201cdon\u2019t use em dash\u201d or \u201caudit and verify your results for accuracy and as of today\u201d yet ChatGPT continues to use the ema dash multiple times or continues to give false information.",
+    "created_at": "2026-02-07T14:38:24Z",
+    "engagement": {
+      "likes": 0,
+      "replies": 0
+    },
+    "sentiment": null
+  },
+  {
+    "id": "UgyiF2Cf-BHjRNoHWEx4AaABAg",
+    "platform": "youtube",
+    "tools": [
+      "chatgpt"
+    ],
+    "text": "i\u2019ve been using chatgpt but need to try the others",
+    "created_at": "2026-02-07T14:10:35Z",
+    "engagement": {
+      "likes": 0,
+      "replies": 0
+    },
+    "sentiment": null
+  },
+  {
+    "id": "UgzBBdKClCBAZqV2qx94AaABAg",
+    "platform": "youtube",
+    "tools": [
+      "chatgpt"
+    ],
+    "text": "i\u2019ve been using chatgpt but need to try the others",
+    "created_at": "2026-02-07T14:05:09Z",
+    "engagement": {
+      "likes": 0,
+      "replies": 0
+    },
+    "sentiment": null
+  },
+  {
+    "id": "Ugz-KOCp5LL7-LYme554AaABAg",
+    "platform": "youtube",
+    "tools": [
+      "chatgpt"
+    ],
+    "text": "This review is reasonably accurate. ChatGPT is obedient and wise, while the other two are a bit extra smart and full of irritating flaws in long conversations.",
+    "created_at": "2026-02-07T13:42:21Z",
+    "engagement": {
+      "likes": 2,
+      "replies": 2
+    },
+    "sentiment": null
+  },
+  {
+    "id": "Ugzma_7U55dT_JkADT94AaABAg",
+    "platform": "youtube",
+    "tools": [
+      "chatgpt"
+    ],
+    "text": "finally understand how to use chatgpt better",
+    "created_at": "2026-02-07T11:46:12Z",
+    "engagement": {
+      "likes": 0,
+      "replies": 0
+    },
+    "sentiment": null
+  },
+  {
+    "id": "UgzgGLeJcmpU3Wm8onN4AaABAg",
+    "platform": "youtube",
+    "tools": [
+      "gemini"
+    ],
+    "text": "def gonna try out that gemini tool",
+    "created_at": "2026-02-07T09:35:06Z",
+    "engagement": {
+      "likes": 0,
+      "replies": 0
+    },
+    "sentiment": null
+  },
+  {
+    "id": "Ugx5nLguGSDl1cVSHc54AaABAg",
+    "platform": "youtube",
+    "tools": [
+      "chatgpt"
+    ],
+    "text": "never knew chatgpt was that good lol",
+    "created_at": "2026-02-06T15:05:09Z",
+    "engagement": {
+      "likes": 0,
+      "replies": 0
+    },
+    "sentiment": null
+  },
+  {
+    "id": "UgwQ9--lY01ZGns2EQt4AaABAg",
+    "platform": "youtube",
+    "tools": [
+      "claude"
+    ],
+    "text": "Hey Jeff, just a quick question, is it possible that I can simply use Perplexity for research and just use Claude to prepare final draft for creative writing. Perplexity have so many models from their subs, so I was just thinking. Yeap",
+    "created_at": "2026-02-06T02:57:56Z",
+    "engagement": {
+      "likes": 1,
+      "replies": 1
+    },
+    "sentiment": null
+  },
+  {
+    "id": "UgydGPeg1lK_1S-IpWB4AaABAg",
+    "platform": "youtube",
+    "tools": [
+      "gemini"
+    ],
+    "text": "For your first round of tools, I think Gemini works better when in thinking versus pro.",
+    "created_at": "2026-02-05T14:33:37Z",
+    "engagement": {
+      "likes": 4,
+      "replies": 0
+    },
+    "sentiment": null
+  },
+  {
+    "id": "UgygL-VOSVgDsJyp83h4AaABAg",
+    "platform": "youtube",
+    "tools": [
+      "claude"
+    ],
+    "text": "Completely missed Claude cowork? Nobody else can organize 3000 files like cowork can",
+    "created_at": "2026-02-04T21:51:12Z",
+    "engagement": {
+      "likes": 1,
+      "replies": 1
+    },
+    "sentiment": null
+  },
+  {
+    "id": "UgwjdBO8BjVndzyq3pN4AaABAg",
+    "platform": "youtube",
+    "tools": [
+      "others"
+    ],
+    "text": "Yes! I would enjoy a video about the different AI search options (Perplexity, Google Search, Google AI Overview, Google AI Mode)",
+    "created_at": "2026-02-04T19:19:10Z",
+    "engagement": {
+      "likes": 1,
+      "replies": 1
+    },
+    "sentiment": null
+  },
+  {
+    "id": "Ugwk4kdUpdNigG7LOkx4AaABAg",
+    "platform": "youtube",
+    "tools": [
+      "gemini"
+    ],
+    "text": "Gemini\u2019s multimodality point explains why it pairs so well with messy inputs. I\u2019ve caught myself using Axalem to stay present while juggling screenshots and notes.",
+    "created_at": "2026-02-04T10:22:01Z",
+    "engagement": {
+      "likes": 0,
+      "replies": 0
+    },
+    "sentiment": null
+  },
+  {
+    "id": "UgyzY4rUGL_EelFIsWB4AaABAg",
+    "platform": "youtube",
+    "tools": [
+      "gemini"
+    ],
+    "text": "Gemini\u2019s multimodality point explains why it pairs so well with messy inputs. I\u2019ve caught myself using Axalem to stay present while juggling screenshots and notes.",
+    "created_at": "2026-02-04T10:00:13Z",
+    "engagement": {
+      "likes": 0,
+      "replies": 0
+    },
+    "sentiment": null
+  },
+  {
+    "id": "UgwrhZ4PEMAJ-OHBVex4AaABAg",
+    "platform": "youtube",
+    "tools": [
+      "gemini"
+    ],
+    "text": "Gemini\u2019s multimodality point explains why it pairs so well with messy inputs. I\u2019ve caught myself using Axalem to stay present while juggling screenshots and notes.",
+    "created_at": "2026-02-04T10:00:02Z",
+    "engagement": {
+      "likes": 0,
+      "replies": 0
+    },
+    "sentiment": null
+  },
+  {
+    "id": "Ugw0CXXa7W7fPOx0gmZ4AaABAg",
+    "platform": "youtube",
+    "tools": [
+      "gemini"
+    ],
+    "text": "Gemini\u2019s multimodality point explains why it pairs so well with messy inputs. I\u2019ve caught myself using Axalem to stay present while juggling screenshots and notes.",
+    "created_at": "2026-02-04T09:57:16Z",
+    "engagement": {
+      "likes": 0,
+      "replies": 0
+    },
+    "sentiment": null
+  },
+  {
+    "id": "UgzWISbO9NbfzaL1i4N4AaABAg",
+    "platform": "youtube",
+    "tools": [
+      "gemini"
+    ],
+    "text": "Gemini\u2019s multimodality point explains why it pairs so well with messy inputs. I\u2019ve caught myself using Axalem to stay present while juggling screenshots and notes.",
+    "created_at": "2026-02-04T09:55:20Z",
+    "engagement": {
+      "likes": 0,
+      "replies": 0
+    },
+    "sentiment": null
+  },
+  {
+    "id": "UgyQd9buts6BB8zdkzB4AaABAg",
+    "platform": "youtube",
+    "tools": [
+      "gemini"
+    ],
+    "text": "Gemini\u2019s multimodality point explains why it pairs so well with messy inputs. I\u2019ve caught myself using Axalem to stay present while juggling screenshots and notes.",
+    "created_at": "2026-02-04T09:55:05Z",
+    "engagement": {
+      "likes": 0,
+      "replies": 0
+    },
+    "sentiment": null
+  },
+  {
+    "id": "UgxqUX3LEylArHBwc5l4AaABAg",
+    "platform": "youtube",
+    "tools": [
+      "gemini"
+    ],
+    "text": "Gemini\u2019s multimodality point explains why it pairs so well with messy inputs. I\u2019ve caught myself using Axalem to stay present while juggling screenshots and notes.",
+    "created_at": "2026-02-04T09:54:23Z",
+    "engagement": {
+      "likes": 0,
+      "replies": 0
+    },
+    "sentiment": null
+  },
+  {
+    "id": "UgxPpG4NUzot7lprxZd4AaABAg",
+    "platform": "youtube",
+    "tools": [
+      "gemini"
+    ],
+    "text": "Gemini\u2019s multimodality point explains why it pairs so well with messy inputs. I\u2019ve caught myself using Axalem to stay present while juggling screenshots and notes.",
+    "created_at": "2026-02-04T09:53:58Z",
+    "engagement": {
+      "likes": 0,
+      "replies": 0
+    },
+    "sentiment": null
+  }
+]
