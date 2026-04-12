@@ -7,130 +7,574 @@
     <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 </head>
-<body class="bg-gray-100">
+<body class="bg-gray-100 text-gray-900">
+{% macro search_url(page_value=1, platform_value=selected_platform, tool_value=selected_tool, polarity_value=selected_polarity, subjectivity_value=selected_subjectivity, start_date_value=selected_start_date, end_date_value=selected_end_date, sort_value=selected_sort) -%}
+    {{ url_for(
+        'search',
+        q=selected_query,
+        page=page_value,
+        platform=platform_value,
+        tool=tool_value,
+        polarity=polarity_value,
+        subjectivity=subjectivity_value,
+        start_date=start_date_value,
+        end_date=end_date_value,
+        sort=sort_value
+    ) }}
+{%- endmacro %}
 
-<div class="max-w-3xl mx-auto mt-10">
+{% macro facet_chip(label, count, href, active=false) -%}
+    <a
+        href="{{ href }}"
+        class="inline-flex items-center gap-2 rounded-full px-3 py-1 text-sm transition {% if active %}bg-blue-600 text-white hover:bg-blue-700{% else %}bg-gray-200 text-gray-700 hover:bg-gray-300{% endif %}"
+    >
+        <span>{{ label }}</span>
+        <span class="text-xs {% if active %}text-blue-100{% else %}text-gray-500{% endif %}">{{ count }}</span>
+    </a>
+{%- endmacro %}
 
-    <h1 class="text-3xl font-bold text-center mb-6">
-        AI Opinions Search
-    </h1>
-
-    <form action="/search" class="flex flex-col gap-3 mb-6">
-        <div class="flex gap-2">
-            <input 
-                type="text" 
-                name="q" 
-                placeholder="Search AI tools..."
-                value="{{ request.args.get('q', '') }}"
-                class="flex-1 p-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500"
-                required
-            >
-            <button class="bg-blue-500 text-white px-4 py-2 rounded-lg hover:bg-blue-600">
-                Search
-            </button>
-        </div>
-    </form>
-
-    {% if request.args.get('q') %}
-    <div class="text-lg font-semibold mb-2">
-        Results for "<span class="text-blue-600">{{ request.args.get('q') }}</span>"
-    </div>
-    {% endif %}
-
-    {% if total %}
-    <div class="text-sm text-gray-600 mb-4">
-        {{ total }} results |
-        {{ total_pages }} pages |
-        {{ duration|round(4) }}s |
-        {{ solr_time }} ms
-    </div>
-    {% endif %}
-
-    {% if platform_facets %}
-    <div class="bg-white p-4 rounded-lg shadow mb-6">
-        <h3 class="font-semibold mb-2">Platforms</h3>
-        <div class="flex flex-wrap gap-2">
-            {% for p, count in platform_facets %}
-            <span class="bg-gray-200 px-3 py-1 rounded-full text-sm">
-                {{ p }} ({{ count }})
-            </span>
-            {% endfor %}
-        </div>
-    </div>
-    {% endif %}
-
-    {% if results %}
-        {% for r in results %}
-        <div class="bg-white p-5 rounded-lg shadow mb-4 hover:shadow-md transition">
-            
-            <p class="text-gray-900 mb-3 leading-relaxed">
-                {{ r.text }}
+<div class="max-w-6xl mx-auto px-4 py-10">
+    <header class="mb-8">
+        <div class="bg-white rounded-2xl shadow-sm border border-gray-200 p-6">
+            <h1 class="text-3xl font-bold tracking-tight">AI Opinions Search</h1>
+            <p class="mt-2 text-gray-600">
+                Search indexed posts and discussions about AI tools across platforms, sentiment, and time.
             </p>
+        </div>
+    </header>
 
-            <div class="grid grid-cols-2 gap-2 text-sm text-gray-600">
-                <div><span class="font-medium">Platform:</span> {{ r.platform }}</div>
+    <section class="mb-6">
+        <div class="bg-white rounded-2xl shadow-sm border border-gray-200 p-6">
+            <h2 class="text-lg font-semibold mb-4">Search And Filters</h2>
+            <form action="{{ url_for('search') }}" method="get" class="space-y-4" onsubmit="document.getElementById('search-button').disabled = true; document.getElementById('search-button').innerText = 'Searching...';">
+                <div class="grid grid-cols-1 gap-3 lg:grid-cols-12">
+                    <div class="lg:col-span-8">
+                        <label for="q" class="block text-sm font-medium text-gray-700 mb-1">Search Query</label>
+                        <input
+                            id="q"
+                            type="text"
+                            name="q"
+                            value="{{ selected_query }}"
+                            placeholder="Search AI tools, opinions, or discussions..."
+                            class="w-full rounded-lg border border-gray-300 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
+                            required
+                        >
+                    </div>
 
-                <div>
-                    <span class="font-medium">Tool:</span>
-                    {% if r.tool is iterable and r.tool is not string %}
-                        {{ r.tool | join(", ") }}
-                    {% else %}
-                        {{ r.tool }}
-                    {% endif %}
+                    <div class="lg:col-span-4">
+                        <label for="sort" class="block text-sm font-medium text-gray-700 mb-1">Sort</label>
+                        <select
+                            id="sort"
+                            name="sort"
+                            class="w-full rounded-lg border border-gray-300 px-3 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
+                        >
+                            <option value="relevance" {% if selected_sort == "relevance" %}selected{% endif %}>Relevance</option>
+                            <option value="newest" {% if selected_sort == "newest" %}selected{% endif %}>Newest</option>
+                            <option value="oldest" {% if selected_sort == "oldest" %}selected{% endif %}>Oldest</option>
+                            <option value="most_liked" {% if selected_sort == "most_liked" %}selected{% endif %}>Most liked</option>
+                            <option value="most_engaged" {% if selected_sort == "most_engaged" %}selected{% endif %}>Most engaged</option>
+                        </select>
+                    </div>
                 </div>
 
-                <div><span class="font-medium">Likes:</span> {{ r.like_count or 0 }}</div>
-                <div><span class="font-medium">Replies:</span> {{ r.reply_count or 0 }}</div>
+                <div class="grid grid-cols-1 gap-3 md:grid-cols-2 xl:grid-cols-6">
+                    <div>
+                        <label for="platform" class="block text-sm font-medium text-gray-700 mb-1">Platform</label>
+                        <select
+                            id="platform"
+                            name="platform"
+                            class="w-full rounded-lg border border-gray-300 px-3 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
+                        >
+                            <option value="">All platforms</option>
+                            {% for value, count in platform_facets %}
+                            <option value="{{ value }}" {% if selected_platform == value %}selected{% endif %}>{{ value }} ({{ count }})</option>
+                            {% endfor %}
+                        </select>
+                    </div>
 
-                <div><span class="font-medium">Retweets:</span> {{ r.retweet_count or 0 }}</div>
-                <div><span class="font-medium">Date:</span> {{ r.created_at }}</div>
-            </div>
+                    <div>
+                        <label for="tool" class="block text-sm font-medium text-gray-700 mb-1">Tool</label>
+                        <input
+                            id="tool"
+                            type="text"
+                            name="tool"
+                            value="{{ selected_tool }}"
+                            list="tool-options"
+                            placeholder="e.g. ChatGPT"
+                            class="w-full rounded-lg border border-gray-300 px-3 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
+                        >
+                        <datalist id="tool-options">
+                            {% for value, count in tool_facets %}
+                            <option value="{{ value }}">{{ value }} ({{ count }})</option>
+                            {% endfor %}
+                        </datalist>
+                    </div>
 
-            {% if r.subreddit %}
-            <div class="text-xs text-gray-400 mt-2">
-                Subreddit: {{ r.subreddit }}
-            </div>
-            {% endif %}
+                    <div>
+                        <label for="polarity" class="block text-sm font-medium text-gray-700 mb-1">Polarity</label>
+                        <select
+                            id="polarity"
+                            name="polarity"
+                            class="w-full rounded-lg border border-gray-300 px-3 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
+                        >
+                            <option value="">All polarity</option>
+                            {% for value, count in polarity_facets %}
+                            <option value="{{ value }}" {% if selected_polarity == value %}selected{% endif %}>{{ value }} ({{ count }})</option>
+                            {% endfor %}
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="subjectivity" class="block text-sm font-medium text-gray-700 mb-1">Subjectivity</label>
+                        <select
+                            id="subjectivity"
+                            name="subjectivity"
+                            class="w-full rounded-lg border border-gray-300 px-3 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
+                        >
+                            <option value="">All subjectivity</option>
+                            {% for value, count in subjectivity_facets %}
+                            <option value="{{ value }}" {% if selected_subjectivity == value %}selected{% endif %}>{{ value }} ({{ count }})</option>
+                            {% endfor %}
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="start_date" class="block text-sm font-medium text-gray-700 mb-1">Start Date</label>
+                        <input
+                            id="start_date"
+                            type="date"
+                            name="start_date"
+                            value="{{ selected_start_date }}"
+                            class="w-full rounded-lg border border-gray-300 px-3 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
+                        >
+                    </div>
+
+                    <div>
+                        <label for="end_date" class="block text-sm font-medium text-gray-700 mb-1">End Date</label>
+                        <input
+                            id="end_date"
+                            type="date"
+                            name="end_date"
+                            value="{{ selected_end_date }}"
+                            class="w-full rounded-lg border border-gray-300 px-3 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
+                        >
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap gap-3">
+                    <button id="search-button" class="inline-flex items-center rounded-lg bg-blue-600 px-5 py-3 font-medium text-white hover:bg-blue-700 disabled:cursor-not-allowed disabled:bg-blue-400">
+                        Search
+                    </button>
+                    <a
+                        href="{{ url_for('search', q=selected_query) if selected_query else url_for('home') }}"
+                        class="inline-flex items-center rounded-lg border border-gray-300 bg-white px-5 py-3 font-medium text-gray-700 hover:bg-gray-50"
+                    >
+                        Clear Filters
+                    </a>
+                </div>
+            </form>
         </div>
-        {% endfor %}
-    {% else %}
-        <p class="text-center text-gray-500">No results</p>
+    </section>
+
+    {% if error_message %}
+    <section class="mb-6">
+        <div class="rounded-2xl border border-red-200 bg-red-50 px-4 py-3 text-red-700">
+            {{ error_message }}
+        </div>
+    </section>
     {% endif %}
 
-    {% if total_pages and total_pages > 1 %}
-    <div class="flex justify-center items-center gap-2 mt-6 flex-wrap">
+    {% if selected_query %}
+    <section class="mb-6">
+        <div class="bg-white rounded-2xl shadow-sm border border-gray-200 p-6">
+            <div class="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
+                <div>
+                    <h2 class="text-lg font-semibold">Search Summary</h2>
+                    <p class="text-gray-600 mt-1">
+                        Showing results for <span class="font-medium text-blue-700">"{{ selected_query }}"</span>
+                    </p>
+                </div>
+                <div class="grid grid-cols-2 gap-3 text-sm text-gray-600 sm:grid-cols-4">
+                    <div class="rounded-lg bg-gray-50 px-3 py-2">
+                        <div class="text-xs uppercase tracking-wide text-gray-500">Results</div>
+                        <div class="font-semibold text-gray-900">{{ total }}</div>
+                    </div>
+                    <div class="rounded-lg bg-gray-50 px-3 py-2">
+                        <div class="text-xs uppercase tracking-wide text-gray-500">Pages</div>
+                        <div class="font-semibold text-gray-900">{{ total_pages }}</div>
+                    </div>
+                    <div class="rounded-lg bg-gray-50 px-3 py-2">
+                        <div class="text-xs uppercase tracking-wide text-gray-500">Query Time</div>
+                        <div class="font-semibold text-gray-900">{{ duration|round(4) }}s</div>
+                    </div>
+                    <div class="rounded-lg bg-gray-50 px-3 py-2">
+                        <div class="text-xs uppercase tracking-wide text-gray-500">Search Engine Time</div>
+                        <div class="font-semibold text-gray-900">{{ solr_time }} ms</div>
+                    </div>
+                </div>
+            </div>
 
-        {% if page > 1 %}
-        <a href="/search?q={{ request.args.get('q') }}&page={{ page - 1 }}"
-           class="px-3 py-1 border rounded hover:bg-gray-200">
-           Prev
-        </a>
-        {% endif %}
+            <div class="mt-5 border-t border-gray-200 pt-4">
+                <h3 class="text-sm font-semibold uppercase tracking-wide text-gray-500 mb-3">Active Filters</h3>
+                <div class="flex flex-wrap gap-2">
+                    {% if selected_platform %}
+                    <span class="inline-flex items-center rounded-full bg-blue-100 px-3 py-1 text-sm font-medium text-blue-800">Platform: {{ selected_platform }}<a href="{{ search_url(page_value=1, platform_value='') }}" class="ml-2 text-blue-600 hover:text-blue-800">×</a></span>
+                    {% endif %}
+                    {% if selected_tool %}
+                    <span class="inline-flex items-center rounded-full bg-violet-100 px-3 py-1 text-sm font-medium text-violet-800">Tool: {{ selected_tool }}<a href="{{ search_url(page_value=1, tool_value='') }}" class="ml-2 text-violet-600 hover:text-violet-800">×</a></span>
+                    {% endif %}
+                    {% if selected_polarity %}
+                    <span class="inline-flex items-center rounded-full bg-emerald-100 px-3 py-1 text-sm font-medium text-emerald-800">Polarity: {{ selected_polarity }}<a href="{{ search_url(page_value=1, polarity_value='') }}" class="ml-2 text-emerald-600 hover:text-emerald-800">×</a></span>
+                    {% endif %}
+                    {% if selected_subjectivity %}
+                    <span class="inline-flex items-center rounded-full bg-amber-100 px-3 py-1 text-sm font-medium text-amber-800">Subjectivity: {{ selected_subjectivity }}<a href="{{ search_url(page_value=1, subjectivity_value='') }}" class="ml-2 text-amber-600 hover:text-amber-800">×</a></span>
+                    {% endif %}
+                    {% if selected_start_date %}
+                    <span class="inline-flex items-center rounded-full bg-slate-200 px-3 py-1 text-sm font-medium text-slate-700">From: {{ selected_start_date }}<a href="{{ search_url(page_value=1, start_date_value='') }}" class="ml-2 text-slate-600 hover:text-slate-800">×</a></span>
+                    {% endif %}
+                    {% if selected_end_date %}
+                    <span class="inline-flex items-center rounded-full bg-slate-200 px-3 py-1 text-sm font-medium text-slate-700">To: {{ selected_end_date }}<a href="{{ search_url(page_value=1, end_date_value='') }}" class="ml-2 text-slate-600 hover:text-slate-800">×</a></span>
+                    {% endif %}
+                    {% if selected_sort and selected_sort != "relevance" %}
+                    <span class="inline-flex items-center rounded-full bg-rose-100 px-3 py-1 text-sm font-medium text-rose-800">Sort: {{ selected_sort|replace('_', ' ')|title }}<a href="{{ search_url(page_value=1, sort_value='relevance') }}" class="ml-2 text-rose-600 hover:text-rose-800">×</a></span>
+                    {% endif %}
+                    {% if not selected_platform and not selected_tool and not selected_polarity and not selected_subjectivity and not selected_start_date and not selected_end_date and (not selected_sort or selected_sort == "relevance") %}
+                    <span class="text-sm text-gray-500">No extra filters applied.</span>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+    </section>
+    {% endif %}
 
-        {% for p in range(page - 2, page + 3) %}
-            {% if p > 0 and p <= total_pages %}
-            <a href="/search?q={{ request.args.get('q') }}&page={{ p }}"
-               class="px-3 py-1 border rounded {% if p == page %}bg-blue-500 text-white{% else %}hover:bg-gray-200{% endif %}">
-               {{ p }}
-            </a>
+    {% if selected_query %}
+    <section class="grid grid-cols-1 gap-6 xl:grid-cols-12">
+        <aside class="xl:col-span-4">
+            <div class="space-y-4">
+                <div class="bg-white rounded-2xl shadow-sm border border-gray-200 p-5">
+                    <details open>
+                        <summary class="cursor-pointer text-base font-semibold">Platform Facets</summary>
+                        <div class="mt-3 flex max-h-48 flex-wrap gap-2 overflow-y-auto pr-2">
+                        {% if platform_facets %}
+                            {% for value, count in platform_facets if count > 0 %}
+                                {{ facet_chip(
+                                    value,
+                                    count,
+                                    search_url(page_value=1, platform_value='' if selected_platform == value else value),
+                                    selected_platform == value
+                                ) }}
+                            {% endfor %}
+                        {% else %}
+                            <p class="text-sm text-gray-500">No platform facets available.</p>
+                        {% endif %}
+                        </div>
+                    </details>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-sm border border-gray-200 p-5">
+                    <details>
+                        <summary class="cursor-pointer text-base font-semibold">Polarity Facets</summary>
+                        <div class="mt-3 flex max-h-48 flex-wrap gap-2 overflow-y-auto pr-2">
+                        {% if polarity_facets %}
+                            {% for value, count in polarity_facets if count > 0 %}
+                                {{ facet_chip(
+                                    value,
+                                    count,
+                                    search_url(page_value=1, polarity_value='' if selected_polarity == value else value),
+                                    selected_polarity == value
+                                ) }}
+                            {% endfor %}
+                        {% else %}
+                            <p class="text-sm text-gray-500">No polarity facets available.</p>
+                        {% endif %}
+                        </div>
+                    </details>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-sm border border-gray-200 p-5">
+                    <details>
+                        <summary class="cursor-pointer text-base font-semibold">Subjectivity Facets</summary>
+                        <div class="mt-3 flex max-h-48 flex-wrap gap-2 overflow-y-auto pr-2">
+                        {% if subjectivity_facets %}
+                            {% for value, count in subjectivity_facets if count > 0 %}
+                                {{ facet_chip(
+                                    value,
+                                    count,
+                                    search_url(page_value=1, subjectivity_value='' if selected_subjectivity == value else value),
+                                    selected_subjectivity == value
+                                ) }}
+                            {% endfor %}
+                        {% else %}
+                            <p class="text-sm text-gray-500">No subjectivity facets available.</p>
+                        {% endif %}
+                        </div>
+                    </details>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-sm border border-gray-200 p-5">
+                    <details>
+                        <summary class="cursor-pointer text-base font-semibold">Tool Facets</summary>
+                        <div class="mt-3 flex max-h-48 flex-wrap gap-2 overflow-y-auto pr-2">
+                        {% if tool_facets %}
+                            {% for value, count in tool_facets if count > 0 %}
+                                {{ facet_chip(
+                                    value,
+                                    count,
+                                    search_url(page_value=1, tool_value='' if selected_tool == value else value),
+                                    selected_tool == value
+                                ) }}
+                            {% endfor %}
+                        {% else %}
+                            <p class="text-sm text-gray-500">No tool facets available.</p>
+                        {% endif %}
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </aside>
+
+        <main class="xl:col-span-8">
+            {% set top_polarity = polarity_facets[0] if polarity_facets else None %}
+            {% set top_subjectivity = subjectivity_facets[0] if subjectivity_facets else None %}
+            {% set top_tools = tool_facets[:5] if tool_facets else [] %}
+            {% set platform_total = namespace(value=0) %}
+            {% for _, count in platform_facets %}
+                {% set platform_total.value = platform_total.value + count %}
+            {% endfor %}
+            {% set polarity_total = namespace(value=0) %}
+            {% for _, count in polarity_facets %}
+                {% set polarity_total.value = polarity_total.value + count %}
+            {% endfor %}
+
+            <section class="mb-6 space-y-4">
+                <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
+                    <div class="rounded-2xl border border-gray-200 bg-white p-4 shadow-sm">
+                        <p class="text-xs font-semibold uppercase tracking-wide text-gray-500">Total Results</p>
+                        <p class="mt-2 text-2xl font-bold text-gray-900">{{ total }}</p>
+                        <p class="mt-1 text-sm text-gray-500">Matches for "{{ selected_query }}"</p>
+                    </div>
+                    <div class="rounded-2xl border border-gray-200 bg-white p-4 shadow-sm">
+                        <p class="text-xs font-semibold uppercase tracking-wide text-gray-500">Platforms Matched</p>
+                        <p class="mt-2 text-2xl font-bold text-gray-900">{{ platform_facets|length }}</p>
+                        <p class="mt-1 text-sm text-gray-500">Unique platforms in current results</p>
+                    </div>
+                    <div class="rounded-2xl border border-gray-200 bg-white p-4 shadow-sm">
+                        <p class="text-xs font-semibold uppercase tracking-wide text-gray-500">Top Polarity</p>
+                        <p class="mt-2 text-2xl font-bold text-gray-900">{{ top_polarity[1] if top_polarity else 0 }}</p>
+                        <p class="mt-1 text-sm text-gray-500">{{ top_polarity[0] if top_polarity else "No polarity data" }}</p>
+                    </div>
+                    <div class="rounded-2xl border border-gray-200 bg-white p-4 shadow-sm">
+                        <p class="text-xs font-semibold uppercase tracking-wide text-gray-500">Top Subjectivity</p>
+                        <p class="mt-2 text-2xl font-bold text-gray-900">{{ top_subjectivity[1] if top_subjectivity else 0 }}</p>
+                        <p class="mt-1 text-sm text-gray-500">{{ top_subjectivity[0] if top_subjectivity else "No subjectivity data" }}</p>
+                    </div>
+                </div>
+
+                {% if top_polarity or top_subjectivity %}
+                <div class="rounded-2xl border border-gray-200 bg-white p-4 shadow-sm">
+                    <p class="text-sm text-gray-600">
+                        Most discussions are <span class="font-semibold text-gray-900">{{ top_polarity[0] if top_polarity else "unclassified" }}</span>
+                        and <span class="font-semibold text-gray-900">{{ top_subjectivity[0] if top_subjectivity else "unclassified" }}</span>.
+                    </p>
+                </div>
+                {% endif %}
+
+                <div class="grid grid-cols-1 gap-4 lg:grid-cols-2">
+                    <div class="rounded-2xl border border-gray-200 bg-white p-5 shadow-sm">
+                        <h3 class="text-base font-semibold text-gray-900">Polarity Distribution</h3>
+                        <div class="mt-4 space-y-3">
+                            {% if polarity_facets and polarity_total.value > 0 %}
+                                {% for value, count in polarity_facets if count > 0 %}
+                                {% set percentage = ((count * 100) / polarity_total.value)|round(1) %}
+                                <div>
+                                    <div class="mb-1 flex items-center justify-between text-sm text-gray-600">
+                                        <span class="font-medium text-gray-800">{{ value }}</span>
+                                        <span>{{ count }} · {{ percentage }}%</span>
+                                    </div>
+                                    <div class="h-2.5 rounded-full bg-gray-200">
+                                        <div class="h-2.5 rounded-full bg-emerald-500" style="width: {{ percentage }}%"></div>
+                                    </div>
+                                </div>
+                                {% endfor %}
+                            {% else %}
+                                <p class="text-sm text-gray-500">No polarity analytics available for this search.</p>
+                            {% endif %}
+                        </div>
+                    </div>
+
+                    <div class="rounded-2xl border border-gray-200 bg-white p-5 shadow-sm">
+                        <h3 class="text-base font-semibold text-gray-900">Platform Distribution</h3>
+                        <div class="mt-4 space-y-3">
+                            {% if platform_facets and platform_total.value > 0 %}
+                                {% for value, count in platform_facets if count > 0 %}
+                                {% set percentage = ((count * 100) / platform_total.value)|round(1) %}
+                                <div>
+                                    <div class="mb-1 flex items-center justify-between text-sm text-gray-600">
+                                        <span class="font-medium text-gray-800">{{ value }}</span>
+                                        <span>{{ count }} · {{ percentage }}%</span>
+                                    </div>
+                                    <div class="h-2.5 rounded-full bg-gray-200">
+                                        <div class="h-2.5 rounded-full bg-blue-500" style="width: {{ percentage }}%"></div>
+                                    </div>
+                                </div>
+                                {% endfor %}
+                            {% else %}
+                                <p class="text-sm text-gray-500">No platform analytics available for this search.</p>
+                            {% endif %}
+                        </div>
+                    </div>
+                </div>
+
+                <div class="rounded-2xl border border-gray-200 bg-white p-5 shadow-sm">
+                    <div class="flex items-center justify-between gap-3">
+                        <h3 class="text-base font-semibold text-gray-900">Top Tools</h3>
+                        <span class="text-sm text-gray-500">Top {{ top_tools|length }} tools</span>
+                    </div>
+                    <div class="mt-4">
+                        {% if top_tools %}
+                        <div class="flex flex-wrap gap-2">
+                            {% for value, count in top_tools %}
+                            <span class="inline-flex items-center gap-2 rounded-full bg-violet-100 px-3 py-1 text-sm font-medium text-violet-800">
+                                <span>{{ value }}</span>
+                                <span class="text-violet-600">{{ count }}</span>
+                            </span>
+                            {% endfor %}
+                        </div>
+                        {% else %}
+                        <p class="text-sm text-gray-500">No tool analytics available for this search.</p>
+                        {% endif %}
+                    </div>
+                </div>
+            </section>
+
+            <div class="space-y-4">
+                {% if results %}
+                    {% for r in results %}
+                    {% if r.tool is iterable and r.tool is not string %}
+                    {% set tools = r.tool %}
+                    {% elif r.tool %}
+                    {% set tools = r.tool.split(",") %}
+                    {% else %}
+                    {% set tools = [] %}
+                    {% endif %}
+                    <article class="bg-white rounded-2xl shadow-md border border-gray-200 p-5">
+                        <div class="flex flex-col gap-4">
+                            <div>
+                                <p class="text-gray-900 leading-7 whitespace-pre-line">
+                                    {{ (r.text[:500] ~ '...') if r.text and r.text|length > 500 else (r.text or "No text available.") }}
+                                </p>
+                            </div>
+
+                            <div class="flex flex-wrap gap-2">
+                                <span class="rounded-full bg-blue-100 px-3 py-1 text-sm font-medium text-blue-800">
+                                    {{ r.platform or "Unknown platform" }}
+                                </span>
+                                <span class="rounded-full bg-emerald-100 px-3 py-1 text-sm font-medium text-emerald-800">
+                                    {{ r.polarity or "No polarity" }}
+                                </span>
+                                <span class="rounded-full bg-amber-100 px-3 py-1 text-sm font-medium text-amber-800">
+                                    {{ r.subjectivity or "No subjectivity" }}
+                                </span>
+                                {% if tools %}
+                                    {% for tool_name in tools %}
+                                    <span class="rounded-full bg-violet-100 px-3 py-1 text-sm font-medium text-violet-800">
+                                        {{ tool_name.strip() }}
+                                    </span>
+                                    {% endfor %}
+                                {% else %}
+                                    <span class="rounded-full bg-gray-200 px-3 py-1 text-sm font-medium text-gray-700">
+                                        No tool tagged
+                                    </span>
+                                {% endif %}
+                            </div>
+
+                            <div class="grid grid-cols-1 gap-3 text-sm text-gray-600 sm:grid-cols-2 lg:grid-cols-3">
+                                {% if r.created_at %}
+                                <div>
+                                    <span class="font-medium text-gray-900">Date:</span>
+                                    {{ r.created_at[:10] }}
+                                </div>
+                                {% endif %}
+
+                                {% if r.like_count is defined and r.like_count not in [None, "", 0] %}
+                                <div>
+                                    <span class="font-medium text-gray-900">Likes:</span>
+                                    {{ r.like_count }}
+                                </div>
+                                {% endif %}
+
+                                {% if r.reply_count is defined and r.reply_count not in [None, "", 0] %}
+                                <div>
+                                    <span class="font-medium text-gray-900">Replies:</span>
+                                    {{ r.reply_count }}
+                                </div>
+                                {% endif %}
+
+                                {% if r.retweet_count is defined and r.retweet_count not in [None, "", 0] %}
+                                <div>
+                                    <span class="font-medium text-gray-900">Retweets:</span>
+                                    {{ r.retweet_count }}
+                                </div>
+                                {% endif %}
+
+                                {% if r.subreddit %}
+                                <div>
+                                    <span class="font-medium text-gray-900">Subreddit:</span>
+                                    {{ r.subreddit }}
+                                </div>
+                                {% endif %}
+                            </div>
+                        </div>
+                    </article>
+                    {% endfor %}
+                {% elif selected_query %}
+                    <div class="bg-white rounded-2xl shadow-sm border border-gray-200 p-8 text-center text-gray-500">
+                        <p class="font-medium text-gray-700">No results found.</p>
+                        <p class="mt-2">Try removing filters, changing keywords, or expanding the date range.</p>
+                    </div>
+                {% endif %}
+            </div>
+
+            {% if total_pages and total_pages > 1 %}
+            <section class="mt-6">
+                <div class="bg-white rounded-2xl shadow-sm border border-gray-200 p-4">
+                    <div class="flex flex-wrap items-center justify-center gap-2">
+                        {% if page > 1 %}
+                        <a
+                            href="{{ search_url(page_value=page - 1) }}"
+                            class="rounded-lg border border-gray-300 px-4 py-2 text-sm text-gray-700 hover:bg-gray-50"
+                        >
+                            Prev
+                        </a>
+                        {% endif %}
+
+                        {% for p in range(page - 2, page + 3) %}
+                            {% if p > 0 and p <= total_pages %}
+                            <a
+                                href="{{ search_url(page_value=p) }}"
+                                class="rounded-lg px-4 py-2 text-sm {% if p == page %}bg-blue-600 text-white{% else %}border border-gray-300 text-gray-700 hover:bg-gray-50{% endif %}"
+                            >
+                                {{ p }}
+                            </a>
+                            {% endif %}
+                        {% endfor %}
+
+                        {% if page < total_pages %}
+                        <a
+                            href="{{ search_url(page_value=page + 1) }}"
+                            class="rounded-lg border border-gray-300 px-4 py-2 text-sm text-gray-700 hover:bg-gray-50"
+                        >
+                            Next
+                        </a>
+                        {% endif %}
+                    </div>
+                    <p class="mt-3 text-center text-sm text-gray-500">Page {{ page }} of {{ total_pages }}</p>
+                </div>
+            </section>
             {% endif %}
-        {% endfor %}
-
-        {% if page < total_pages %}
-        <a href="/search?q={{ request.args.get('q') }}&page={{ page + 1 }}"
-           class="px-3 py-1 border rounded hover:bg-gray-200">
-           Next
-        </a>
-        {% endif %}
-
-    </div>
-
-    <div class="text-center text-sm text-gray-500 mt-2">
-        Page {{ page }} of {{ total_pages }}
-    </div>
+        </main>
+    </section>
     {% endif %}
-
 </div>
-
 </body>
 </html>
