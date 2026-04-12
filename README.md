@@ -1,414 +1,239 @@
-# SC4021 Project
+# AI Opinion Search Engine
 
-Flask + Apache Solr search interface for exploring opinions and discussions about AI tools across multiple sources.
+This project builds a search engine for AI-related opinions collected from multiple platforms such as Reddit, Twitter/X, YouTube, and Google article sources.
 
-This README focuses on the practical setup flow after `git clone`, including:
+It combines:
 
-- Python environment setup
-- Apache Solr setup
-- Index creation
-- Running the Flask UI
-- Optional data preparation / refresh steps
+- Keyword search with Apache Solr
+- Sentiment-style labeling with subjectivity and polarity fields
+- Faceted filtering by platform and sentiment
+- Ranking improvements with field boosts and engagement-aware boosting
+- A Flask web UI for interactive exploration
 
-## Prerequisites
 
-Install these first:
+## What The Project Does
 
-1. `git`
-2. `python3`
-3. `pip`
-4. Java
-5. Apache Solr
+The pipeline is organized around five stages:
 
-Notes:
+1. Crawl or gather raw AI-related posts and articles.
+2. Clean and normalize them into a shared schema.
+3. Add classification labels such as `subjectivity` and `polarity`.
+4. Index the labeled data into Apache Solr.
+5. Search the data through a Flask UI with filters and charts.
 
-- Solr requires Java. Use a Java version supported by the Solr release you install.
-- This project expects Solr to be running at `http://localhost:8983/solr`.
-- The Flask app uses the collection name `final_index`.
+## Repository Structure
 
-Official Solr references:
+```text
+sc4021_prog/
+├── crawling/              # Data collection scripts and raw exports
+├── clean_data/            # Platform-specific cleaning + schema normalization
+├── preprocessing/         # Helper scripts for preparing datasets
+├── classification/        # Quick labeler + notebook-based model experiments
+├── final_data/            # Cleaned datasets and supporting analysis files
+├── labelled_final_data/   # Cleaned datasets with subjectivity/polarity labels
+├── indexing/
+│   ├── solr_setup/        # Solr collection creation, indexing, smoke tests
+│   └── ui/                # Flask search UI
+├── config.py              # Shared project paths and Solr base URL
+├── requirements.txt
+└── README.md
+```
 
-- Downloads: https://solr.apache.org/downloads.html
-- Solr control script reference: https://solr.apache.org/guide/solr/latest/deployment-guide/solr-control-script-reference.html
-- Installation / production guide: https://solr.apache.org/guide/solr/latest/deployment-guide/taking-solr-to-production.html
+## Key Components
 
-## Quick Start
+### Search and UI
 
-If you just want to run the project locally with the data already in the repo, follow these steps.
+- [`indexing/ui/app.py`](indexing/ui/app.py) serves the Flask application.
+- [`indexing/ui/templates/index.html`](indexing/ui/templates/index.html) renders search, filters, and results.
+- [`indexing/ui/static/js/charts.js`](indexing/ui/static/js/charts.js) draws the facet charts.
+
+Current UI features include:
+
+- Free-text search
+- Platform filtering with checkboxes
+- Subjectivity and polarity filtering
+- Facet visualizations for platform and polarity
+- Engagement-aware ranking signals using likes, replies, and retweets
+
+### Classification
+
+- [`classification/quick_label.py`](classification/quick_label.py) generates a lightweight baseline label set for:
+  - `subjectivity`: `neutral` vs `opinionated`
+  - `polarity`: `positive`, `negative`, or `neutral`
+- [`classification/classification.ipynb`](classification/classification.ipynb) contains model experimentation, including transformer-based workflows.
+
+### Solr Indexing
+
+- [`indexing/solr_setup/solr.py`](indexing/solr_setup/solr.py) can:
+  - list collections
+  - create a collection
+  - auto-add missing schema fields during indexing
+  - index all JSON files in `labelled_final_data/`
+  - run smoke tests against the indexed collection
+
+## Setup Guide
 
 ### 1. Clone the repository
 
 ```bash
 git clone <your-repo-url>
-cd sc4021_proj
+cd sc4021_prog
 ```
 
-### 2. Create and activate a Python virtual environment
+### 2. Create a Python environment
 
-macOS / Linux:
+Using Conda:
 
 ```bash
-python3 -m venv .venv
-source .venv/bin/activate
-```
-
-Windows PowerShell:
-
-```powershell
-python -m venv .venv
-.venv\Scripts\Activate.ps1
-```
-
-### 3. Install Python dependencies
-
-```bash
+conda create -n sc4021_proj python=3.10
+conda activate sc4021_proj
 pip install -r requirements.txt
 ```
 
-### 4. Install and start Solr
-
-You have two practical options.
-
-#### Option A: Local Solr install
-
-1. Download a Solr binary release from the official downloads page.
-2. Extract it.
-3. Start Solr on port `8983`.
-
-Typical local start command:
+Or using `venv`:
 
 ```bash
-bin/solr start -p 8983
+python3.10 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
 ```
 
-To verify Solr is running, open:
+### 3. Install and start Apache Solr
 
-```text
-http://localhost:8983/solr
-```
+Download Solr 9.x from the official site:
 
-#### Option B: Solr as a service
+<https://solr.apache.org/downloads.html>
 
-If you prefer a service install, follow the official installation guide. A typical service install flow from the Solr docs is:
+Then start it:
 
 ```bash
-tar xzf solr-<VERSION>.tgz solr-<VERSION>/bin/install_solr_service.sh --strip-components=2
-sudo bash ./install_solr_service.sh solr-<VERSION>.tgz
+cd /path/to/solr-9.x.x
+bin/solr start
 ```
 
-After install, check status:
+Check that Solr is running:
+
+<http://localhost:8983/solr>
+
+## Running The Project
+
+### Option A: Use the labeled data already in the repo
+
+If you only want to launch the search engine, you can index the existing files under `labelled_final_data/` and skip the cleaning/classification pipeline.
+
+### Option B: Regenerate classification labels first
+
+The quick labeler writes labeled JSON files into `labelled_final_data/`.
+
+Important: run this script from inside the `classification/` directory because it uses relative paths.
 
 ```bash
-sudo service solr status
+cd classification
+python quick_label.py
+cd ..
 ```
 
-## 5. Create and index the Solr collection
+## Create and Populate the Solr Collection
 
-This project includes an interactive indexing script.
+The Flask UI is currently configured to query a Solr collection named `final_index`.
 
-From the project root:
+Run the Solr helper:
 
 ```bash
-python3 indexing/solr_setup/solr.py
-```
-
-You will see this menu:
-
-```text
-1. List collections
-2. Create new collection
-3. Update existing collection
-4. Delete ALL documents
-5. Delete entire collection
-```
-
-Recommended first-time flow:
-
-1. Choose `2`
-2. Enter collection name: `final_index`
-
-What this does:
-
-- creates the Solr collection if needed
-- indexes all `*.json` files in `final_data/`
-- auto-adds missing schema fields when Solr reports them
-- commits the indexed documents
-- runs built-in Solr tests
-
-After indexing, the search endpoint used by the app is:
-
-```text
-http://localhost:8983/solr/final_index/select
-```
-
-## 6. Run the Flask app
-
-From the project root:
-
-```bash
-python3 indexing/ui/app.py
-```
-
-Then open:
-
-```text
-http://127.0.0.1:5000
-```
-
-## Expected First Run
-
-If setup is successful:
-
-- the home page loads at `http://127.0.0.1:5000`
-- platform/tool dropdown options are populated from Solr facets
-- searches like `chatgpt` return results
-- pagination and sorting work
-
-## Common Development Workflow
-
-After the initial setup, the normal workflow is:
-
-1. Start Solr
-2. Reindex if data changed
-3. Start Flask
-
-Example:
-
-```bash
-# terminal 1
-python3 indexing/solr_setup/solr.py
-
-# terminal 2
-python3 indexing/ui/app.py
-```
-
-## Reindexing After Data Changes
-
-If you change any files under `final_data/`, update the Solr index:
-
-```bash
-python3 indexing/solr_setup/solr.py
+python indexing/solr_setup/solr.py
 ```
 
 Then choose:
 
-- `3` to update existing collection
-- collection name: `final_index`
+1. `2` to create a new collection
+2. enter `final_index` as the core/collection name
 
-## Optional: Data Preparation Pipeline
+The script will:
 
-This section is only needed if you want to regenerate or refresh the cleaned JSON files.
+- create the collection if needed
+- index every `.json` file in `labelled_final_data/`
+- add missing schema fields automatically
+- commit the index
+- run a small set of Solr smoke tests
 
-For most users, you can skip this because the repo already contains cleaned files in `final_data/`.
+If `final_index` already exists, run the script again and choose option `3` to update the existing collection.
 
-### A. Clean raw source data
+## Run the Flask App
 
-Available cleaning scripts:
-
-- `clean_data/reddit_clean.py`
-- `clean_data/twitter_clean.py`
-- `clean_data/ytube_clean.py`
-- `clean_data/GA_clean.py`
-
-These scripts read raw files from the `final_data/*_raw/` folders and write cleaned JSON files back into `final_data/`.
-
-Run them from their directory or from the project root, for example:
+From the repository root:
 
 ```bash
-python3 clean_data/reddit_clean.py
-python3 clean_data/twitter_clean.py
-python3 clean_data/ytube_clean.py
-python3 clean_data/GA_clean.py
+python indexing/ui/app.py
 ```
 
-### B. Prepare unlabeled data pool
+Open:
 
-If you are working with manual labels and need to remove overlaps from the unlabeled pool:
+<http://127.0.0.1:5000>
 
-```bash
-python3 preprocessing/combine.py
+## Search Behavior
+
+The current Solr query in the Flask app uses `edismax` with field boosts:
+
+```text
+qf = text^2 tool^1 platform^0.5
 ```
 
-This script uses:
+It also applies a boost function based on engagement fields:
 
-- `final_data/manual_label_data/eval.csv`
-- the cleaned JSON files in `final_data/`
-
-It produces:
-
-- `final_data/manual_label_data/unlabeled_data.json`
-- `final_data/manual_label_data/missing.json`
-- `final_data/manual_label_data/duplicates_from_eval.json`
-
-### C. Merge labels back into the cleaned JSON files
-
-To merge labels from `eval.csv` into the cleaned dataset:
-
-```bash
-python3 preprocessing/fix_data.py
+```text
+sum(
+  log(sum(def(like_count,0),1)),
+  log(sum(def(reply_count,0),1)),
+  log(sum(def(retweet_count,0),1))
+)
 ```
 
-What this currently does:
+In practice, this means:
 
-- reads `final_data/manual_label_data/eval.csv`
-- normalizes text for matching
-- merges `subjectivity` and `polarity` into matching JSON records in `final_data/`
-- prints a summary of matched and unmatched labeled texts
+- matches in `text` are most important
+- `tool` and `platform` still contribute to ranking
+- highly engaged posts can surface higher in results
 
-Important limitation:
+## Data Notes
 
-- this only merges labels found in `eval.csv`
-- it does not classify the entire corpus
-- if you want full polarity/subjectivity coverage, you still need full-model predictions written back into `final_data/`
+- `final_data/` stores cleaned datasets and supporting raw/EDA files.
+- `labelled_final_data/` stores the same datasets after subjectivity/polarity labeling.
+- Some cleaning scripts in `clean_data/` are platform-specific and intended for rebuilding datasets from raw exports.
 
-### D. Reindex after merging labels
+## Current Feature Summary
 
-After updating the JSON files, reindex Solr:
-
-```bash
-python3 indexing/solr_setup/solr.py
-```
-
-Choose:
-
-- `3` Update existing collection
-- collection name: `final_index`
-
-## Solr Test Checks
-
-The indexing script automatically runs a small test suite after indexing.
-
-It checks:
-
-- basic search
-- required fields
-- platform filter
-- tool filter
-- numeric filtering
-- sentiment field presence
-- platform facets
-- subjectivity filter
-- polarity filter
-
-If polarity/subjectivity tests fail, the most likely cause is missing labels in `final_data`, not broken Flask UI code.
-
-## App Behavior Summary
-
-The Flask app:
-
-- loads facet values on `/` from Solr
-- queries Solr at `http://localhost:8983/solr/final_index/select`
-- supports:
-  - full-text search
-  - platform filter
-  - tool filter
-  - polarity filter
-  - subjectivity filter
-  - date range filter
-  - sorting
-  - pagination
-  - facet display
+- Keyword-based AI opinion search
+- Solr-backed retrieval and faceting
+- Platform filters for Reddit, Twitter, YouTube, and Google
+- Sentiment-oriented filters using `subjectivity` and `polarity`
+- Flask UI with summary charts
+- Baseline heuristic labeling plus notebook-based model experimentation
 
 ## Troubleshooting
 
-### Solr is not running
+### The UI shows no results
 
-Symptoms:
+Check these first:
 
-- home page loads without facet values
-- searches fail with an error message
-- indexing script cannot connect
+- Solr is running on `http://localhost:8983`
+- the collection name is `final_index`
+- documents were indexed successfully
 
-Check:
+You can verify Solr manually at:
 
-```bash
-curl http://localhost:8983/solr
-```
+<http://localhost:8983/solr/final_index/select?q=*:*&rows=5&wt=json>
 
-If Solr is down, start it first.
+### I used a different Solr collection name
 
-### `final_index` does not exist
+Update `SOLR_URL` in [`indexing/ui/app.py`](indexing/ui/app.py) to point to your collection.
 
-Symptoms:
+### Classification script cannot find the input files
 
-- Flask app runs, but search errors out
-- Solr endpoint returns collection not found
+Run `quick_label.py` from inside the `classification/` folder, not from an arbitrary working directory.
 
-Fix:
-
-```bash
-python3 indexing/solr_setup/solr.py
-```
-
-Choose `2` and create `final_index`.
-
-### Search returns no results
-
-Check these in order:
-
-1. Solr is running
-2. `final_index` exists
-3. data was indexed successfully
-4. the collection contains documents
-
-Quick Solr check in browser:
+## Suggested End-to-End Workflow
 
 ```text
-http://localhost:8983/solr/final_index/select?q=*:*&rows=5&wt=json
+raw data -> clean_data/ -> final_data/ -> classification/quick_label.py
+-> labelled_final_data/ -> indexing/solr_setup/solr.py -> indexing/ui/app.py
 ```
-
-### Polarity and subjectivity filters are empty
-
-This usually means the indexed documents do not contain `polarity` and `subjectivity` values yet.
-
-What to do:
-
-1. run `python3 preprocessing/fix_data.py`
-2. reindex Solr
-3. test again
-
-If counts are still very low, that means only the manually labeled subset was merged. Full coverage requires classifier predictions for the entire dataset.
-
-### Python command not found
-
-Use:
-
-```bash
-python3
-```
-
-instead of:
-
-```bash
-python
-```
-
-### Flask module not found
-
-Make sure your virtual environment is activated and dependencies are installed:
-
-```bash
-source .venv/bin/activate
-pip install -r requirements.txt
-```
-
-## Minimal End-to-End Setup Checklist
-
-If you want the shortest possible path:
-
-1. `git clone <repo-url>`
-2. `cd sc4021_proj`
-3. `python3 -m venv .venv`
-4. `source .venv/bin/activate`
-5. `pip install -r requirements.txt`
-6. install and start Solr on port `8983`
-7. `python3 indexing/solr_setup/solr.py`
-8. choose `2`, collection name `final_index`
-9. `python3 indexing/ui/app.py`
-10. open `http://127.0.0.1:5000`
-
-## Notes
-
-- The current UI is designed to degrade gracefully if some analytics fields are missing.
-- The repo already includes cleaned data, so you do not need to rerun cleaning scripts just to demo the app.
-- Full sentiment analytics depend on having `subjectivity` and `polarity` labels populated in the indexed JSON files.

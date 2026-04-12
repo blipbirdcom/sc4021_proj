@@ -16,9 +16,9 @@ import os
 os.chdir(ROOT)
 
 
-from config import SOLR_BASE, DATA_DIR
+from config import SOLR_BASE, LABELED_DIR
 
-DATA_FOLDER = DATA_DIR
+DATA_FOLDER = LABELED_DIR
 
 def add_field(core_name, field_name):
     print(f"Adding missing field: {field_name}")
