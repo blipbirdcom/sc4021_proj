@@ -778,8 +778,8 @@
     "retweet_count": 4,
     "reply_count": 3,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "3edb14ce0f3bfcaf4a6e25123aba1236",
@@ -948,7 +948,7 @@
     "retweet_count": 17,
     "reply_count": 1,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -1050,8 +1050,8 @@
     "retweet_count": 2,
     "reply_count": 5,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "bfeca3e83c44918708fdc4144ebc68e0",
@@ -1135,8 +1135,8 @@
     "retweet_count": 5,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "b2550b8cc0d460152ad8efb310246c94",
@@ -1203,8 +1203,8 @@
     "retweet_count": 0,
     "reply_count": 9,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "d313d891d03d929753f32f37859e832f",
@@ -1373,7 +1373,7 @@
     "retweet_count": 2,
     "reply_count": 5,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -1594,8 +1594,8 @@
     "retweet_count": 0,
     "reply_count": 1,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "0b2886f15bf3b628d7e0e3907f603636",
@@ -1968,8 +1968,8 @@
     "retweet_count": 0,
     "reply_count": 2,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "c482e2a88e17eb850f61a4e2782248c7",
@@ -2019,8 +2019,8 @@
     "retweet_count": 1,
     "reply_count": 1,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "3063e1c89f8f7e969037543cce2e6e74",
@@ -2036,8 +2036,8 @@
     "retweet_count": 0,
     "reply_count": 2,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "c28bb505e3a4c68b51b9b8f567d932de",
@@ -2206,7 +2206,7 @@
     "retweet_count": 3,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -2308,8 +2308,8 @@
     "retweet_count": 1,
     "reply_count": 1,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "94458e25676742e5a0c85744040613b4",
@@ -2869,7 +2869,7 @@
     "retweet_count": 1,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -3515,8 +3515,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "8b835c5f9d6fc906f8bc1cf230dd0e77",
@@ -3685,7 +3685,7 @@
     "retweet_count": 0,
     "reply_count": 1,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -3736,7 +3736,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -4025,7 +4025,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -4637,8 +4637,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "b95aa200e6bd278041bf4601c10b8fac",
@@ -5011,8 +5011,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "7ec56c938f3a16ffd75748b92f565554",
@@ -5249,7 +5249,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -6286,8 +6286,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "17354da0acd3a636fdc3781986a5e779",
@@ -7051,8 +7051,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "bb4eb20e619a80f05c5e2bbd148d29ba",
@@ -7119,7 +7119,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -7255,7 +7255,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -7646,8 +7646,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "b2216ff13c3bbb7e6773d9c311c5549b",
@@ -8020,7 +8020,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -8071,8 +8071,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "f326a77f9d26e70dd6e962dc458b3600",
@@ -8173,8 +8173,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "50bff0869fb21372be42754adb157ba4",
@@ -8394,8 +8394,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "9baa7d4426dadd4ee7fb7885bb29e05d",
@@ -8564,8 +8564,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "f7f3b274e1082caea17fffa7cc7a9ce5",
@@ -9159,8 +9159,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "13e450bb771f4c13684be0151bdcfe38",
@@ -9941,8 +9941,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "726f4dc52d2e7203b65120edba28450b",
@@ -10281,8 +10281,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "f6f353915a3f9c1750caf0a212163f10",
@@ -10791,8 +10791,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "04831f603d4b4d0623503c6cf9662037",
@@ -10944,7 +10944,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -11233,8 +11233,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "0f5773587051ece5a13364a874a334cc",
@@ -12525,8 +12525,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "99b82471239267c75f4716fe7bd49020",
@@ -13001,8 +13001,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "2601ed9f1ae4158030c7283179ec1f70",
@@ -13052,8 +13052,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "f1d94e76f88ff58ae1520379f368a35a",
@@ -13307,8 +13307,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "6c170d26907280ef63ef5e5af078326a",
@@ -13460,8 +13460,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "5869f907079d84b6f77e927baea42e3c",
@@ -13579,7 +13579,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -14344,8 +14344,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "0a67abb456290e3616fad10c5cc1424b",
@@ -14531,8 +14531,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "bbedfe34252fc21a0b5fd9f77b1d9e8a",
@@ -14871,7 +14871,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -15296,7 +15296,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -15364,8 +15364,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "cce04a6fec66c3683e2b808f385a6cc7",
@@ -15449,8 +15449,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "8eddc25055ccfccdb018f1e764d2714f",
@@ -16231,8 +16231,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "1948cb0c7e53d43f9c21bbc45eddefa1",
@@ -16367,8 +16367,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "843b0de970e4dbc828c69e2646aaa83a",
@@ -16401,7 +16401,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -16605,8 +16605,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "62b593222e45625f1e7abf235c480dc1",
@@ -17200,8 +17200,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "3379b76bc29192f5b9ba9a3be09f18a3",
@@ -17710,7 +17710,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -17727,8 +17727,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "fa3149637bf4c0e90981f59b82a52b13",
@@ -18900,8 +18900,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "551811837c9ed5b613d7acdd71a93d7d",
@@ -19070,8 +19070,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "cce823d66a7ec0a62ccb15251aa1f500",
@@ -19087,8 +19087,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "092f2f9f02780948d2af774b4f76a028",
@@ -19325,7 +19325,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -19410,7 +19410,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -19699,7 +19699,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -20804,7 +20804,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -20940,8 +20940,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "98ae6c85593e3588421567ea191fe4f5",
@@ -20974,8 +20974,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "e46e542121b59e01a9b145d669084c3f",
@@ -21178,8 +21178,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "7728a88724cc607a2f994e9de4ef4313",
@@ -22130,8 +22130,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "5ddc0da23205c34502f104d854c87251",
@@ -22317,8 +22317,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "b00679a568f8c7ca57f2777a3103dd02",
@@ -23320,7 +23320,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -23405,8 +23405,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "89030398904d1cf8f6edae79fff71e2f",
@@ -23745,8 +23745,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "dfeb417e820b25343d7418842027df54",
@@ -24051,8 +24051,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "90e6884bfc428bb70ffa89760cfab70d",
@@ -24136,8 +24136,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "a505a7d8f67f015733a59ebac90b3513",
@@ -24374,8 +24374,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "10feea3594ca70cbde0cf5b4e8e99ab5",
@@ -25377,8 +25377,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "7bde9cd7bc56608aefbcf71658fdd14a",
@@ -25989,8 +25989,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "7c06370041cfc36f1a8bd824ccc4f886",
@@ -26363,8 +26363,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "8364591b346813659a89ad7f12ab4f86",
@@ -26618,8 +26618,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "710c29aca951e04f46242dec08695227",
@@ -26720,8 +26720,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "d489aa4c8771db2d36cd9b20c94e77e6",
@@ -26907,8 +26907,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "84b4124c2a4b915cb945a74799f9129b",
@@ -27315,8 +27315,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "04b441bebca442fe2082e2d82509f506",
@@ -27859,8 +27859,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "8f92736d1ab00138a729d9f0eaac577a",
@@ -28080,8 +28080,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "a70d5a95528933029cb81d8cf60aff24",
@@ -28267,8 +28267,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "8821842adea109a12c20b0f05780677c",
@@ -28777,8 +28777,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "59c2022a0d085009f3aeea2ff828ee30",
@@ -28879,8 +28879,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "ab39804ef938612f8c09601e0f508172",
@@ -29593,7 +29593,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -29712,8 +29712,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "c8bc66e79ed64cc471aa5ac7f07edc9d",
@@ -29746,7 +29746,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -29882,8 +29882,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "64d40a1b6fe6a6439c19eaa759ab49bf",
@@ -30545,8 +30545,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "38c5a14c805db4dcaae98301b6ecfd9a",
@@ -31599,7 +31599,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -31837,8 +31837,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "b9274c0d1979d432aa5cbf65aee5a846",
@@ -31871,8 +31871,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "1e424c543d8283cb32cb8e8212e281c4",
@@ -32619,8 +32619,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "99ad24fbd96728be1ab4cc5cbf45a03c",
@@ -33044,8 +33044,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "d0902959ccfe8cd69ad416c866f68739",
@@ -33333,8 +33333,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "a0e13af544deaae4d337120eda43b12e",
@@ -33775,8 +33775,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "8ad2e4bd5f189c525ce47779a60f2f61",
@@ -34047,8 +34047,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "339b7340e933570829a5de1218a0076f",
@@ -34183,8 +34183,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "36cfe92f40bf3cff30f3a28784829440",
@@ -34693,8 +34693,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "a771499cf8da86042a2ded7538d20cdb",
@@ -34710,8 +34710,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "cde15e56b1ea4b6da3cd1bb825b4ce44",
@@ -35747,8 +35747,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "f81521f0a7e1eb65ab7bde3466cab9ca",
@@ -35815,8 +35815,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "519fd3020bd51a6160dd30fd5cf131ff",
@@ -36121,8 +36121,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "0f2da4e3d17b1c8865e0b5a8ba944917",
@@ -37022,8 +37022,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "fa62d5294045f0dff3e4d781fb1dc632",
@@ -37209,8 +37209,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "bad784ec70cb19e941223329777672ad",
@@ -37260,8 +37260,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "cf6a39efcdd994aa0ce6728489d9a78c",
@@ -37617,8 +37617,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "78b3df766db39c5c73c17f2b3dc13069",
@@ -37872,8 +37872,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "cfd3840e5dab7bcfca2c3993a8c94e1f",
@@ -38365,8 +38365,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "976639a5dd1dedf9968864e9f14cc9b1",
@@ -38450,8 +38450,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "366291e60d98ba82fb73ed01f6b1b2b7",
@@ -38977,8 +38977,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "40fcd5cc684037ae551c7a4803ff61d8",
@@ -39045,8 +39045,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "8b4596d8caf3d872430a5c72e78a0224",
@@ -39334,8 +39334,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "3bc1879374f7d5fc170bd2f3b68b38df",
@@ -40490,8 +40490,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "4e79505740cca6276e1a5c3b9108bbcc",
@@ -40643,8 +40643,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "a6e0e604d3c73eccae343364e64a219a",
@@ -41170,8 +41170,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "23d974b1f02ae06ae7c6170f246e43b3",
@@ -41544,7 +41544,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "opinionated",
     "polarity": null
   },
   {
@@ -41799,7 +41799,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -42717,7 +42717,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -42989,8 +42989,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "567822a28d9d382a69f44b372e89a015",
@@ -43295,7 +43295,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -43414,8 +43414,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "4cdd5969b3b47dcd5b471c33f7e55b6e",
@@ -43516,7 +43516,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -44434,8 +44434,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "a6c4cd343e8e8956dda521dd46cba2e0",
@@ -44468,8 +44468,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "2737fb038ddbd0329ac91f331b17e0cb",
@@ -46372,8 +46372,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "512e4d199a7bee205bce4a3afb268296",
@@ -46559,8 +46559,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "4187e0aa7c54d35e19e4dbfb645859d3",
@@ -47171,8 +47171,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "9a1a8df025ebecc85223dc7d08694a66",
@@ -47341,7 +47341,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -47613,8 +47613,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "2b75e6bf8108c81f164e73451faced7c",
@@ -47699,7 +47699,7 @@
     "reply_count": 0,
     "rating": null,
     "subjectivity": null,
-    "polarity": null
+    "polarity": "negative"
   },
   {
     "id": "ea2ac55fff18a769ebe300ecec44dc9f",
@@ -47919,8 +47919,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "48b987c80c4454e53e2d7ff6acf69ba2",
@@ -48395,8 +48395,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "b08a8d15b0c40e77523028957aa2e843",
@@ -48429,8 +48429,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "1948e3d3830b2bd9e9b274c36bc6b3e2",
@@ -48752,8 +48752,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "518c31bcfdc4dbbe37e9c4413633dc95",
@@ -49177,8 +49177,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "d1df888fe3b5245e5b326df56129abb8",
@@ -49279,8 +49279,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "c733980da08fdb13e0d4b0052ae186a5",
@@ -49449,8 +49449,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "755333374cf70e41f2b88dd027b866fc",
@@ -49721,8 +49721,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "2547d835fbb810dd55ca6ba85ae28c0b",
@@ -49789,8 +49789,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "bc47f9839194087d48ee6ad373e2eade",
@@ -49823,8 +49823,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "852b49535fa81df3de0fc3dd6066b08a",
@@ -50282,8 +50282,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "603b1498054a359b3518889b0e7b5df6",
@@ -50367,8 +50367,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "150df96e32e72ff6dfd22b315064cc65",
@@ -51217,8 +51217,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "8e03130f4551935d2cf54ea2d3836efe",
@@ -51404,8 +51404,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "18b3cb9196cf7a9e590f097fa202aaa4",
@@ -51455,8 +51455,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "ec573fa74f03b6984d9033fa677fc515",
@@ -51540,8 +51540,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "9c81a3d04f80c74b2aa298f74f6a5b7c",
@@ -53699,7 +53699,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -54532,8 +54532,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "a71eb214f6e157042b8dc7d2813ac295",
@@ -56045,8 +56045,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "96abc3ad5eb036336add9c53de0e5477",
@@ -56249,8 +56249,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "e4f7e51eb42498dd414d4df8a5aea832",
@@ -56266,7 +56266,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -57167,8 +57167,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "f3df092f1b4e702a5e6a7b15cf7a69fa",
@@ -57201,8 +57201,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "147b1d699734de65771c4f7450a53aea",
@@ -57252,8 +57252,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "8ebd53dd9ef39dc1a580fe99e73c6159",
@@ -57439,8 +57439,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "9c6f2afcffaeee5fbd784092869eacb8",
@@ -58170,8 +58170,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "b0800f5c9fc60010aa24b007e2549121",
@@ -58459,7 +58459,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -58782,8 +58782,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "9fa0c39790314721df6219b0f6ae8722",
@@ -59258,8 +59258,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "aff4d7adad9b0137dd6d0b77a32c223e",
@@ -59479,7 +59479,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -59581,8 +59581,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "73dbafd1f953f01638f3a53e67f6fd04",
@@ -59819,8 +59819,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "46140a595a21ab01493c492ff5f47792",
@@ -60669,8 +60669,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "350e7edc14abfc9d993cbe78a1ec7b84",
@@ -60839,7 +60839,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -60992,8 +60992,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "a971bbe0ff49244dc2d024f8a12189d5",
@@ -61128,8 +61128,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "99481a7653b7f991b9e981c700b4b35a",
@@ -61536,8 +61536,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "54c4cfa974292c2ee72e1eefa2d5a9fc",
@@ -61791,7 +61791,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -62046,8 +62046,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "a76702acf1aeb38bdf3064d6863e992c",
@@ -62063,8 +62063,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "f4cc86c38370d90ce6f2a322e052a9a8",
@@ -62437,8 +62437,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "b20a3bde96985b273aa4b2e4c996338f",
@@ -62777,8 +62777,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "673b0da8300f6ce6e8dc6bd2f965e85a",
@@ -62879,8 +62879,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "6dc1c55a0c3d9dc9bea9d384bfdcc696",
@@ -63049,8 +63049,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "3e3f048d32bd8b37b83b2fffca86f539",
@@ -63916,8 +63916,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "00347fc2aa47778ec9e9dd08c36e34ea",
@@ -64426,8 +64426,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "f2aea89caae2d417d7867ab826c8631b",
@@ -64494,7 +64494,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -65089,8 +65089,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "d6cedc0021b421fafefd3c4f132c1e12",
@@ -65123,8 +65123,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "4da2a329859f27859df06e4640a2cdac",
@@ -65208,7 +65208,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -65276,7 +65276,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -65667,8 +65667,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "21020c36039f24307374f60f14d65065",
@@ -65990,7 +65990,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -66177,7 +66177,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -66228,8 +66228,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "055fd413d1ba6c0d72a33af1c23e9e7f",
@@ -66279,7 +66279,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -66619,7 +66619,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -67367,8 +67367,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "bed6adc69357b1514b3ccfc36df730f1",
@@ -67469,8 +67469,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "87e83b5ccf9cf6d50f27c8f4075d1f3b",
@@ -67622,7 +67622,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -67979,8 +67979,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "d10aad14821f93a4c86cdb23dccc1940",
@@ -68013,8 +68013,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "ff219488002a3e4e191ae08603369925",
@@ -68302,8 +68302,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "d778cf87f4ba7bcd3c55199ad16537d1",
@@ -68778,8 +68778,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "45b2417af7706c5152fa69ed7ab16a66",
@@ -68948,8 +68948,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "67344f61b1d032272f645e5df86deacf",
@@ -69050,8 +69050,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "f9f7240390a7a47dff70dcf5cc7e1902",
@@ -69305,8 +69305,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "a3efb9070823b6f3d4c2c45e6e2bb85c",
@@ -69679,8 +69679,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "f7698f905fd521fed7461ee2589e46fb",
@@ -69985,8 +69985,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "2b7f407e70e27ab5cc506445fb97f626",
@@ -70444,8 +70444,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "44526aa234950969bef57dcd843e41cc",
@@ -70699,7 +70699,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -70784,8 +70784,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "a74dfba3eed21ba8e1201394ec10fb9c",
@@ -71039,8 +71039,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "8a02ef02c413b68fd1f716e91eac318e",
@@ -71141,8 +71141,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "d7dbdf57bef3d5c03c6c2c6e8e1a7e4e",
@@ -72229,8 +72229,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "3e4dcc0d97861d8fe911040c76b31617",
@@ -72450,8 +72450,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "2ae4e76d966812007ea58c3cca8d6ace",
@@ -72518,8 +72518,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "237f2d9733494f857e0ce30ecd01217a",
@@ -73164,8 +73164,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "7a7143c28a312066188d7fc6b4e4f90d",
@@ -73368,8 +73368,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "ab48a1d7ed5bc293fa5e6558770812f4",
@@ -73691,8 +73691,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "554bb6149e585ce5b32e088ffc4c38bc",
@@ -73844,8 +73844,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "afe6d858c937fb6166ce1ba717711ccf",
@@ -73946,8 +73946,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "5cbabcfde26fcf1e76ab871a5426e05a",
@@ -73980,8 +73980,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "b8c4d112a823351d22450ae812076811",
@@ -74286,7 +74286,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -74388,8 +74388,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "f2b05c4fdf14edd9f51ed09153d42475",
@@ -74762,7 +74762,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -75374,8 +75374,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "73c56638125890e08be16899f71e8eb9",
@@ -75612,8 +75612,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "a272a48fe29c97de187d98b2f85269af",
@@ -75935,8 +75935,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "4b8406b079e06de4f31560fad9ee1b26",
@@ -76394,8 +76394,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "80d9d64be7904e92b413bd91d69df334",
@@ -76632,8 +76632,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "0fb8cefd3dff8a108c40c13afd135782",
@@ -77686,8 +77686,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "0dd27b6bf9cd23cde8aadc13ba083b24",
@@ -78196,8 +78196,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "4f21900b6e902292a0350a29400176bf",
@@ -78621,8 +78621,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "47a85775ae9de3bd29f205be8457a079",
@@ -78638,8 +78638,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "578a72ac67926541b442c92d4e33da2e",
@@ -78961,7 +78961,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -79233,8 +79233,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "aaeef2d9985bff5cb7d227e693121de7",
@@ -79267,8 +79267,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "edbfecfb88dce459c7fdea8b73d808b6",
@@ -79692,8 +79692,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "bb5a8d92399347db0fa525202389b4ad",
@@ -80202,7 +80202,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -80576,8 +80576,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "91d9115993ed63619545e374943fd2eb",
@@ -81035,8 +81035,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "0ca4e4ebc7dafb0cf5e0c34f3e1a31ff",
@@ -81086,7 +81086,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -81137,8 +81137,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "25086ca64eff5737dbb00d7960d4caeb",
@@ -81171,8 +81171,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "ec4de46d3ab7a0664c340fd86633403c",
@@ -81528,8 +81528,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "0452a16ec96002135d4123dfa25f401c",
@@ -82548,8 +82548,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "ecdbb85bd1488a0fad464e747675a4e2",
@@ -82735,7 +82735,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -83109,8 +83109,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "9f9415c9cb91cb30c55c2b5ffa19f3e9",
@@ -83636,8 +83636,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "0792713d85a73b2203e9c746a0fac3ad",
@@ -83670,8 +83670,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "6d9bfa3b940f130bff0776c7fa5986a7",
@@ -84333,8 +84333,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "1ae970ba54849ded3d25eb269829d938",
@@ -84384,8 +84384,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "e35c8580c82f2ed7ba37f7936ebe2bc7",
@@ -84469,8 +84469,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "832af997bd88a3580fa558333f2ad4c5",
@@ -84826,7 +84826,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -85030,8 +85030,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "353683aae47fae9f56c4b682592aab8a",
@@ -85574,7 +85574,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -85761,7 +85761,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -85914,8 +85914,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "558cf0587b4f3d8ef8486ae5053499cc",
@@ -86220,8 +86220,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "4b4e84296da81beda829cd96ebc6282e",
@@ -86679,8 +86679,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "8aed195123299a617a71c84beffd506a",
@@ -87172,8 +87172,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "dda1b25a370d8ce92175fbc05a00b6c3",
@@ -87325,8 +87325,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "be90b7ccba4bc8172a4b67438260f9cf",
@@ -87597,8 +87597,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "014649d225729c2762bde380ae2fa222",
@@ -87903,7 +87903,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -87920,8 +87920,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "7c29dfe18cc450a330fd4be955329141",
@@ -87954,8 +87954,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "da37c971e64bbed3b3919938c4d054df",
@@ -88753,8 +88753,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "b3eb2294922595b26ab866f1aeba322b",
@@ -88787,8 +88787,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "33c3dda224dd992c339d7a7cda847d4b",
@@ -88872,8 +88872,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "4e663724bee5003474ad2edc92e943d0",
@@ -89450,8 +89450,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "fd25372596edb718b340808f922c1e09",
@@ -89909,8 +89909,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "865beda7cd5939ca81697fcec093ad30",
@@ -90147,8 +90147,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "6b8cf5a84812320803bae2d388e425d0",
@@ -90283,8 +90283,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "9af4f45c97284bca432193b3ecaa3918",
@@ -90487,8 +90487,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "8d1506b76405359d26fe072f56c9dcf5",
@@ -90691,7 +90691,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -90708,7 +90708,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -90725,8 +90725,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "3234d0d681ee9d1c34c2f2ade0674b59",
@@ -91065,7 +91065,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -91269,8 +91269,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "ba78f4946dd445706ee96b09aa8091c5",
@@ -91813,8 +91813,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "d0da95f723a512e149162bd8e0b8fe5c",
@@ -91932,8 +91932,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "726ff1419fba498132a427b9b0dc7b57",
@@ -92323,8 +92323,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "c3ac75bd536f9d8276c94d64112f9c7f",
@@ -93139,8 +93139,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "37b8a6cdfca758dc2dc6e8f4c42c18a1",
@@ -93292,8 +93292,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "336ae3c3ec7f4ecf77b131014a1b051d",
@@ -94941,8 +94941,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "5f048032c8dfddc826f623df3eeadd05",
@@ -94975,8 +94975,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "9a21cce4a996e05c684fc9d653311f2e",
@@ -95349,8 +95349,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "c053b24f740ff2d7bccf8d8bb16e5b88",
@@ -95434,8 +95434,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "96f7622d931c439caf68be18ffff28d5",
@@ -96352,8 +96352,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "32f7c2bd58b1813af2b28a7f3ee8737e",
@@ -96828,8 +96828,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "09df57c288b1191dd8ead0f749b0e658",
@@ -96862,8 +96862,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "36db5e7213cc4cd44a7fa56cb74fa848",
@@ -97015,8 +97015,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "8485e3c6ae93f728d931e1ec663f0876",
@@ -97049,7 +97049,7 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
+    "subjectivity": "neutral",
     "polarity": null
   },
   {
@@ -97321,8 +97321,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "25b0d8bb1d4d18b2e7cbc8d8cdf0857d",
@@ -97372,8 +97372,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "negative"
   },
   {
     "id": "8cd06e477da9ab1f683ed028bb6d66c6",
@@ -97916,8 +97916,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "d1e57d7a04d7e18ef37ca56584966f5f",
@@ -98273,8 +98273,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "9a778d6ccfb153fd902d7c89ae6a04cc",
@@ -98341,8 +98341,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "8c04b69e63f8100808a46c022380dd82",
@@ -98426,8 +98426,8 @@
     "retweet_count": 0,
     "reply_count": 0,
     "rating": null,
-    "subjectivity": null,
-    "polarity": null
+    "subjectivity": "opinionated",
+    "polarity": "positive"
   },
   {
     "id": "3378e02279a334d23092d0361d04b630",
