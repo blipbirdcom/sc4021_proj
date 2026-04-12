@@ -10,10 +10,6 @@ It combines:
 - Ranking improvements with field boosts and engagement-aware boosting
 - A Flask web UI for interactive exploration
 
-![Search UI](assets/ui.png)
-
-The web interface allows users to perform keyword search, apply filters, and explore AI-related opinions across multiple platforms.
-
 
 ## What The Project Does
 
