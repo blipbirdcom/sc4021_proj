@@ -10,6 +10,9 @@ It combines:
 - Ranking improvements with field boosts and engagement-aware boosting
 - A Flask web UI for interactive exploration
 
+![Search UI](assets/ui.png)
+
+
 ## What The Project Does
 
 The pipeline is organized around five stages:
