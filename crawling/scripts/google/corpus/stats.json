@@ -1,0 +1,53 @@
+{
+  "total_records": 71612,
+  "total_words": 1601367,
+  "unique_types": 35076,
+  "type_token_ratio": 0.0219,
+  "per_tool": {
+    "ChatGPT": {
+      "records": 10214,
+      "words": 195389
+    },
+    "Gemini": {
+      "records": 10218,
+      "words": 196359
+    },
+    "Claude": {
+      "records": 10197,
+      "words": 243551
+    },
+    "Copilot": {
+      "records": 10186,
+      "words": 196708
+    },
+    "Perplexity": {
+      "records": 10189,
+      "words": 208080
+    },
+    "DeepSeek": {
+      "records": 10245,
+      "words": 247044
+    },
+    "Grok": {
+      "records": 10151,
+      "words": 204132
+    },
+    "MetaAI": {
+      "records": 118,
+      "words": 64840
+    },
+    "Mistral": {
+      "records": 94,
+      "words": 45264
+    }
+  },
+  "per_source": {
+    "google_play": 70197,
+    "google_news": 1415
+  },
+  "sentiment_distribution": {
+    "positive": 48685,
+    "neutral": 14169,
+    "negative": 8758
+  }
+}

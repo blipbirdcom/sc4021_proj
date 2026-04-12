@@ -1,0 +1,1060 @@
+2026-04-05 20:36:37,106 [INFO] [Play] ChatGPT: 88 reviews
+2026-04-05 20:36:41,437 [INFO] [Play] Gemini: 77 reviews
+2026-04-05 20:36:44,921 [INFO] [Play] Claude: 98 reviews
+2026-04-05 20:36:47,444 [INFO] [Play] Copilot: 50 reviews
+2026-04-05 20:36:50,894 [INFO] [Play] Perplexity: 86 reviews
+2026-04-05 20:38:15,294 [INFO] [Play] ChatGPT: 88 reviews
+2026-04-05 20:38:16,800 [WARNING] serpapi not installed
+2026-04-05 20:38:20,709 [INFO] [Play] Gemini: 77 reviews
+2026-04-05 20:38:22,213 [WARNING] serpapi not installed
+2026-04-05 20:38:26,226 [INFO] [Play] Claude: 98 reviews
+2026-04-05 20:38:27,734 [WARNING] serpapi not installed
+2026-04-05 20:38:30,716 [INFO] [Play] Copilot: 50 reviews
+2026-04-05 20:38:32,223 [WARNING] serpapi not installed
+2026-04-05 20:38:36,206 [INFO] [Play] Perplexity: 86 reviews
+2026-04-05 20:38:37,715 [WARNING] serpapi not installed
+2026-04-05 20:39:07,214 [INFO] [Play] ChatGPT: 87 reviews
+2026-04-05 20:39:12,401 [ERROR] not a 200 response: 403 for URL https://www.forbes.com/sites/johnkoetsier/2025/12/22/chatgpts-year-in-review-dials-the-sycophancy-up-to-11/
+2026-04-05 20:39:18,970 [ERROR] not a 200 response: 403 for URL https://www.androidheadlines.com/2025/12/chatgpt-gets-its-own-year-in-review-for-2025-heres-what-it-shows.html
+2026-04-05 20:39:52,275 [WARNING] Retrying (Retry(total=1, connect=0, read=None, redirect=2, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)")': /technology/2025/12/22/ai-privacy-settings-chatgpt-gemini-claude-copilot-meta/
+2026-04-05 20:40:52,340 [WARNING] Retrying (Retry(total=0, connect=0, read=None, redirect=2, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)")': /technology/2025/12/22/ai-privacy-settings-chatgpt-gemini-claude-copilot-meta/
+2026-04-05 20:41:22,385 [ERROR] download error: https://www.washingtonpost.com/technology/2025/12/22/ai-privacy-settings-chatgpt-gemini-claude-copilot-meta/ HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Max retries exceeded with url: /technology/2025/12/22/ai-privacy-settings-chatgpt-gemini-claude-copilot-meta/ (Caused by ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)"))
+2026-04-05 20:41:37,625 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 20:41:37,625 [ERROR] empty HTML tree: None
+2026-04-05 20:41:37,625 [WARNING] discarding data: None
+2026-04-05 20:41:38,813 [ERROR] not a 200 response: 403 for URL https://www.forbes.com/sites/jodiecook/2025/12/22/5-chatgpt-prompts-to-honestly-review-your-year-set-2026-up-for-success/
+2026-04-05 20:41:41,262 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/picks/the-best-ai-chatbots
+2026-04-05 20:41:44,830 [ERROR] not a 200 response: 403 for URL https://www.nytimes.com/2025/05/19/books/review/empire-of-ai-karen-hao-the-optimist-keach-hagey.html
+2026-04-05 20:42:04,999 [WARNING] Retrying (Retry(total=1, connect=0, read=None, redirect=2, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)")': /technology/2025/10/22/chatgpt-atlas-browser/
+2026-04-05 20:43:05,049 [WARNING] Retrying (Retry(total=0, connect=0, read=None, redirect=2, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)")': /technology/2025/10/22/chatgpt-atlas-browser/
+2026-04-05 20:43:35,112 [ERROR] download error: https://www.washingtonpost.com/technology/2025/10/22/chatgpt-atlas-browser/ HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Max retries exceeded with url: /technology/2025/10/22/chatgpt-atlas-browser/ (Caused by ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)"))
+2026-04-05 20:44:13,734 [WARNING] Retrying (Retry(total=1, connect=0, read=None, redirect=2, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)")': /technology/2025/11/12/how-people-use-chatgpt-data/
+2026-04-05 20:45:01,831 [WARNING] Retrying (Retry(total=0, connect=0, read=None, redirect=2, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)")': /technology/2025/11/12/how-people-use-chatgpt-data/
+2026-04-05 20:45:31,888 [ERROR] download error: https://www.washingtonpost.com/technology/2025/11/12/how-people-use-chatgpt-data/ HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Max retries exceeded with url: /technology/2025/11/12/how-people-use-chatgpt-data/ (Caused by ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)"))
+2026-04-05 20:45:40,508 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/reviews/perplexity
+2026-04-05 20:45:43,851 [ERROR] not a 200 response: 403 for URL https://www.nytimes.com/2025/07/18/opinion/ai-chatgpt-school.html
+2026-04-05 20:45:47,845 [ERROR] not a 200 response: 403 for URL https://onlinelibrary.wiley.com/doi/full/10.1002/hsr2.71219
+2026-04-05 20:45:51,636 [INFO] Redirecting https://www.nature.com/articles/s41599-025-04787-y -> https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41599-025-04787-y
+2026-04-05 20:45:52,024 [INFO] Redirecting https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41599-025-04787-y -> https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41599-025-04787-y&code=bdbd3db1-8dd6-4ec4-a569-029780d22289
+2026-04-05 20:45:52,372 [ERROR] download error: https://www.nature.com/articles/s41599-025-04787-y HTTPSConnectionPool(host='idp.nature.com', port=443): Max retries exceeded with url: https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41599-025-04787-y&code=bdbd3db1-8dd6-4ec4-a569-029780d22289 (Caused by ResponseError('too many redirects'))
+2026-04-05 20:45:58,823 [ERROR] not a 200 response: 403 for URL https://www.nytimes.com/2025/09/30/technology/chatgpt-teen-parental-controls-openai.html
+2026-04-05 20:46:08,431 [INFO] Redirecting https://www.nature.com/articles/s41598-025-99423-9 -> https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41598-025-99423-9
+2026-04-05 20:46:08,814 [INFO] Redirecting https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41598-025-99423-9 -> https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41598-025-99423-9&code=ff01bf80-8426-4de3-9052-ce066acead9c
+2026-04-05 20:46:09,250 [ERROR] download error: https://www.nature.com/articles/s41598-025-99423-9 HTTPSConnectionPool(host='idp.nature.com', port=443): Max retries exceeded with url: https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41598-025-99423-9&code=ff01bf80-8426-4de3-9052-ce066acead9c (Caused by ResponseError('too many redirects'))
+2026-04-05 20:46:12,220 [INFO] Redirecting https://www.nature.com/articles/d41586-025-02172-y -> https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fd41586-025-02172-y
+2026-04-05 20:46:12,626 [INFO] Redirecting https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fd41586-025-02172-y -> https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fd41586-025-02172-y&code=aa2014a2-390b-4fdf-a60c-ad0212c44cba
+2026-04-05 20:46:12,983 [ERROR] download error: https://www.nature.com/articles/d41586-025-02172-y HTTPSConnectionPool(host='idp.nature.com', port=443): Max retries exceeded with url: https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fd41586-025-02172-y&code=aa2014a2-390b-4fdf-a60c-ad0212c44cba (Caused by ResponseError('too many redirects'))
+2026-04-05 20:46:15,880 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/news/altman-your-chatgpt-conversations-can-will-be-used-against-you-in-court
+2026-04-05 20:46:19,906 [ERROR] not a 200 response: 403 for URL https://www.nytimes.com/2025/05/14/technology/chatgpt-college-professors.html
+2026-04-05 20:46:50,518 [WARNING] Retrying (Retry(total=1, connect=0, read=None, redirect=2, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)")': /technology/2025/06/04/ai-summarizers-analysis-test-documents-books/
+2026-04-05 20:47:50,560 [WARNING] Retrying (Retry(total=0, connect=0, read=None, redirect=2, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)")': /technology/2025/06/04/ai-summarizers-analysis-test-documents-books/
+2026-04-05 20:48:08,652 [ERROR] download error: https://www.washingtonpost.com/technology/2025/06/04/ai-summarizers-analysis-test-documents-books/ HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Max retries exceeded with url: /technology/2025/06/04/ai-summarizers-analysis-test-documents-books/ (Caused by ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)"))
+2026-04-05 20:48:18,685 [ERROR] not a 200 response: 403 for URL https://gizmodo.com/chatgpt-is-still-a-bullshit-machine-2000640488
+2026-04-05 20:48:19,074 [ERROR] not a 200 response: 401 for URL https://www.reuters.com/business/media-telecom/openai-rolls-out-new-shopping-features-with-chatgpt-search-update-2025-04-28/
+2026-04-05 20:48:24,263 [ERROR] not a 200 response: 403 for URL https://www.nytimes.com/2025/06/18/learning/we-need-to-chat-gpt.html
+2026-04-05 20:48:32,940 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 20:48:32,940 [ERROR] empty HTML tree: None
+2026-04-05 20:48:32,940 [WARNING] discarding data: None
+2026-04-05 20:48:36,716 [INFO] Redirecting https://www.nature.com/articles/s41746-025-01543-z -> https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41746-025-01543-z
+2026-04-05 20:48:37,225 [INFO] Redirecting https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41746-025-01543-z -> https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41746-025-01543-z&code=89ba3c72-9e4a-4c31-a7cf-e82ad138ac59
+2026-04-05 20:48:37,577 [ERROR] download error: https://www.nature.com/articles/s41746-025-01543-z HTTPSConnectionPool(host='idp.nature.com', port=443): Max retries exceeded with url: https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41746-025-01543-z&code=89ba3c72-9e4a-4c31-a7cf-e82ad138ac59 (Caused by ResponseError('too many redirects'))
+2026-04-05 20:48:40,349 [WARNING] discarding data: None
+2026-04-05 20:48:51,099 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 20:48:51,099 [ERROR] empty HTML tree: None
+2026-04-05 20:48:51,099 [WARNING] discarding data: None
+2026-04-05 20:48:55,360 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 20:48:55,361 [ERROR] empty HTML tree: None
+2026-04-05 20:48:55,361 [WARNING] discarding data: None
+2026-04-05 20:49:01,617 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/comparisons/chatgpt-vs-gemini-which-ai-chatbot-is-actually-smarter
+2026-04-05 20:49:10,709 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 20:49:10,709 [ERROR] empty HTML tree: None
+2026-04-05 20:49:10,709 [WARNING] discarding data: None
+2026-04-05 20:49:15,129 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 20:49:15,129 [ERROR] empty HTML tree: None
+2026-04-05 20:49:15,129 [WARNING] discarding data: None
+2026-04-05 20:49:15,229 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 20:49:15,229 [ERROR] empty HTML tree: None
+2026-04-05 20:49:15,229 [WARNING] discarding data: None
+2026-04-05 20:49:23,958 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 20:49:23,958 [ERROR] empty HTML tree: None
+2026-04-05 20:49:23,958 [WARNING] discarding data: None
+2026-04-05 20:49:24,501 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 20:49:24,501 [ERROR] empty HTML tree: None
+2026-04-05 20:49:24,501 [WARNING] discarding data: None
+2026-04-05 20:49:37,853 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 20:49:37,853 [ERROR] empty HTML tree: None
+2026-04-05 20:49:37,853 [WARNING] discarding data: None
+2026-04-05 20:49:42,522 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 20:49:42,523 [ERROR] empty HTML tree: None
+2026-04-05 20:49:42,523 [WARNING] discarding data: None
+2026-04-05 20:49:42,567 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/comparisons/chatgpt-vs-claude-ive-tested-them-both-and-ones-clearly-more-powerful
+2026-04-05 20:49:47,747 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 20:49:47,747 [ERROR] empty HTML tree: None
+2026-04-05 20:49:47,747 [WARNING] discarding data: None
+2026-04-05 20:49:52,306 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/comparisons/chatgpt-vs-deepseek-after-testing-both-the-winner-is-clear
+2026-04-05 20:49:53,787 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 20:49:53,787 [ERROR] empty HTML tree: None
+2026-04-05 20:49:53,787 [WARNING] discarding data: None
+2026-04-05 20:49:55,274 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 20:49:55,274 [ERROR] empty HTML tree: None
+2026-04-05 20:49:55,274 [WARNING] discarding data: None
+2026-04-05 20:49:55,899 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 20:49:55,899 [ERROR] empty HTML tree: None
+2026-04-05 20:49:55,899 [WARNING] discarding data: None
+2026-04-05 20:50:00,372 [INFO] Redirecting https://www.nature.com/articles/s41598-024-83575-1 -> https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41598-024-83575-1
+2026-04-05 20:50:00,782 [INFO] Redirecting https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41598-024-83575-1 -> https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41598-024-83575-1&code=c60ab5b3-f7cf-4c5e-8bb6-94225842afa7
+2026-04-05 20:50:01,198 [ERROR] download error: https://www.nature.com/articles/s41598-024-83575-1 HTTPSConnectionPool(host='idp.nature.com', port=443): Max retries exceeded with url: https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41598-024-83575-1&code=c60ab5b3-f7cf-4c5e-8bb6-94225842afa7 (Caused by ResponseError('too many redirects'))
+2026-04-05 20:50:05,803 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 20:50:05,804 [ERROR] empty HTML tree: None
+2026-04-05 20:50:05,804 [WARNING] discarding data: None
+2026-04-05 20:50:05,858 [ERROR] not a 200 response: 403 for URL https://indianexpress.com/article/technology/artificial-intelligence/best-ai-subscription-plans-chatgpt-perplexity-gemini-claude-grok-10200498/
+2026-04-05 20:50:06,430 [ERROR] not a 200 response: 403 for URL https://hackernoon.com/character-ai-in-2025-a-practical-guide-and-comparison-with-chatgpt-gemini-and-more
+2026-04-05 20:50:09,843 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 20:50:09,843 [ERROR] empty HTML tree: None
+2026-04-05 20:50:09,843 [WARNING] discarding data: None
+2026-04-05 20:50:12,772 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 20:50:12,773 [ERROR] empty HTML tree: None
+2026-04-05 20:50:12,773 [WARNING] discarding data: None
+2026-04-05 20:50:13,590 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 20:50:13,590 [ERROR] empty HTML tree: None
+2026-04-05 20:50:13,590 [WARNING] discarding data: None
+2026-04-05 20:50:14,182 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 20:50:14,182 [ERROR] empty HTML tree: None
+2026-04-05 20:50:14,183 [WARNING] discarding data: None
+2026-04-05 20:50:14,736 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 20:50:14,736 [ERROR] empty HTML tree: None
+2026-04-05 20:50:14,736 [WARNING] discarding data: None
+2026-04-05 20:50:23,581 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 20:50:23,581 [ERROR] empty HTML tree: None
+2026-04-05 20:50:23,581 [WARNING] discarding data: None
+2026-04-05 20:50:24,140 [ERROR] not a 200 response: 403 for URL https://www.techrepublic.com/article/chatgpt-vs-google-gemini/
+2026-04-05 20:50:27,791 [ERROR] not a 200 response: 401 for URL https://www.wsj.com/tech/personal-tech/ai-chatbots-chatgpt-gemini-copilot-perplexity-claude-f9e40d26?gaa_at=eafs&gaa_n=AWEtsqfdG2AvnL39lX1fkR3IdbC4m8LY0atMJrZwihWTplCY5P6l4yL5PEQY&gaa_ts=69d25dbf&gaa_sig=9jML8VdaihFJTGqI-EwtmgU1dZAgAP0B_mrqGrXOhdO01PnS3O61rbBsReNhAKn1dBT303KlhzJ0Y6_NIimTAw%3D%3D
+2026-04-05 20:50:34,014 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 20:50:34,014 [ERROR] empty HTML tree: None
+2026-04-05 20:50:34,014 [WARNING] discarding data: None
+2026-04-05 20:50:50,812 [ERROR] not a 200 response: 403 for URL https://www.theneurondaily.com/p/gemini-ultra-vs-chatgpt4
+2026-04-05 20:51:03,966 [ERROR] not a 200 response: 403 for URL https://resources.healthgrades.com/right-care/mental-health-and-behavior/chatgpt-for-mental-health
+2026-04-05 20:51:05,378 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 20:51:05,378 [ERROR] empty HTML tree: None
+2026-04-05 20:51:05,378 [WARNING] discarding data: None
+2026-04-05 20:51:12,297 [ERROR] not a 200 response: 403 for URL https://www.nea.org/nea-today/all-news-articles/chatgpt-enters-classroom-teachers-weigh-pros-and-cons
+2026-04-05 20:51:13,164 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 20:51:13,164 [ERROR] empty HTML tree: None
+2026-04-05 20:51:13,164 [WARNING] discarding data: None
+2026-04-05 20:51:50,258 [ERROR] download error: https://www.ninertimes.com/news/unc-charlotte-students-weigh-pros-and-cons-of-chatgpt-in-academics-and-mental-health/article_3c31e51b-c958-4d0c-9039-4ae0757518ef.html HTTPSConnectionPool(host='www.ninertimes.com', port=443): Max retries exceeded with url: /news/unc-charlotte-students-weigh-pros-and-cons-of-chatgpt-in-academics-and-mental-health/article_3c31e51b-c958-4d0c-9039-4ae0757518ef.html (Caused by ResponseError('too many 429 error responses'))
+2026-04-05 20:52:00,618 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 20:52:00,618 [ERROR] empty HTML tree: None
+2026-04-05 20:52:00,618 [WARNING] discarding data: None
+2026-04-05 20:52:07,574 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 20:52:07,575 [ERROR] empty HTML tree: None
+2026-04-05 20:52:07,575 [WARNING] discarding data: None
+2026-04-05 20:52:16,671 [INFO] Redirecting https://www.nature.com/articles/d41586-025-00343-5 -> https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fd41586-025-00343-5
+2026-04-05 20:52:17,188 [INFO] Redirecting https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fd41586-025-00343-5 -> https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fd41586-025-00343-5&code=e715c325-5f13-4da5-8971-050718161033
+2026-04-05 20:52:17,513 [ERROR] download error: https://www.nature.com/articles/d41586-025-00343-5 HTTPSConnectionPool(host='idp.nature.com', port=443): Max retries exceeded with url: https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fd41586-025-00343-5&code=e715c325-5f13-4da5-8971-050718161033 (Caused by ResponseError('too many redirects'))
+2026-04-05 20:52:23,215 [ERROR] not a 200 response: 403 for URL https://www.fastcompany.com/90866834/a-search-engine-researcher-explains-the-pros-and-cons-of-letting-chatgpt-and-other-chatbots-search-the-web-for-you
+2026-04-05 20:52:57,930 [ERROR] download error: https://www.yakimaherald.com/unleashed/news/using-chatgpt-in-the-classroom-two-teachers-generate-the-pros-and-cons/article_8759aafc-64b2-5ea1-ae28-58f9e6e04a07.html HTTPSConnectionPool(host='www.yakimaherald.com', port=443): Max retries exceeded with url: /unleashed/news/using-chatgpt-in-the-classroom-two-teachers-generate-the-pros-and-cons/article_8759aafc-64b2-5ea1-ae28-58f9e6e04a07.html (Caused by ResponseError('too many 429 error responses'))
+2026-04-05 20:53:05,956 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 20:53:05,956 [ERROR] empty HTML tree: None
+2026-04-05 20:53:05,956 [WARNING] discarding data: None
+2026-04-05 20:53:07,262 [ERROR] not a 200 response: 403 for URL https://www.forbes.com/advisor/in/business/software/what-is-chatgpt/
+2026-04-05 20:53:18,850 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 20:53:18,850 [ERROR] empty HTML tree: None
+2026-04-05 20:53:18,850 [WARNING] discarding data: None
+2026-04-05 20:53:21,527 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 20:53:21,527 [ERROR] empty HTML tree: None
+2026-04-05 20:53:21,527 [WARNING] discarding data: None
+2026-04-05 20:53:26,231 [ERROR] not a 200 response: 403 for URL https://www.pcguide.com/apps/bard-ai-vs-chat-gpt/
+2026-04-05 20:53:28,546 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 20:53:28,546 [ERROR] empty HTML tree: None
+2026-04-05 20:53:28,546 [WARNING] discarding data: None
+2026-04-05 20:53:30,256 [INFO] [SerpAPI] ChatGPT: 215 articles
+2026-04-05 20:53:35,320 [INFO] [Play] Gemini: 73 reviews
+2026-04-05 20:53:39,903 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/reviews/google-gemini
+2026-04-05 20:53:43,524 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/picks/the-best-ai-image-generators
+2026-04-05 20:54:16,578 [WARNING] Retrying (Retry(total=1, connect=0, read=None, redirect=2, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)")': /technology/2025/12/22/ai-privacy-settings-chatgpt-gemini-claude-copilot-meta/
+2026-04-05 20:55:04,694 [WARNING] Retrying (Retry(total=0, connect=0, read=None, redirect=2, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)")': /technology/2025/12/22/ai-privacy-settings-chatgpt-gemini-claude-copilot-meta/
+2026-04-05 20:55:22,807 [ERROR] download error: https://www.washingtonpost.com/technology/2025/12/22/ai-privacy-settings-chatgpt-gemini-claude-copilot-meta/ HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Max retries exceeded with url: /technology/2025/12/22/ai-privacy-settings-chatgpt-gemini-claude-copilot-meta/ (Caused by ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)"))
+2026-04-05 20:55:31,414 [ERROR] not a 200 response: 403 for URL https://www.nytimes.com/2025/11/18/technology/google-gemini-3.html
+2026-04-05 20:55:39,280 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/picks/the-best-ai-search-engines
+2026-04-05 20:56:09,367 [WARNING] Retrying (Retry(total=1, connect=0, read=None, redirect=2, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)")': /technology/interactive/2025/best-ai-image-generator/
+2026-04-05 20:57:09,412 [WARNING] Retrying (Retry(total=0, connect=0, read=None, redirect=2, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)")': /technology/interactive/2025/best-ai-image-generator/
+2026-04-05 20:57:27,522 [ERROR] download error: https://www.washingtonpost.com/technology/interactive/2025/best-ai-image-generator/ HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Max retries exceeded with url: /technology/interactive/2025/best-ai-image-generator/ (Caused by ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)"))
+2026-04-05 20:57:37,012 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/picks/the-best-ai-video-generators
+2026-04-05 20:57:37,643 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/news/gemini-3-brought-over-100-million-more-users-to-googles-ai-tools
+2026-04-05 20:57:38,268 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/picks/the-best-ai-chatbots
+2026-04-05 20:57:38,388 [ERROR] not a 200 response: 403 for URL https://gizmodo.com/2025-was-the-year-ai-slopified-all-our-gadgets-2000704461
+2026-04-05 20:57:48,460 [ERROR] not a 200 response: 403 for URL https://gizmodo.com/google-nest-doorbell-cam-2025-review-im-so-tired-of-subscriptions-2000670300
+2026-04-05 20:57:55,207 [ERROR] not a 200 response: 403 for URL https://gizmodo.com/google-nest-cam-outdoor-wired-second-gen-review-gemini-just-lied-too-much-2000670298
+2026-04-05 20:57:56,550 [ERROR] not a 200 response: 403 for URL https://www.oddschecker.com/us/insight/specials/politics/20251210-2025-best-ai-odds-googles-gemini-clear-favorite-to-get-named-ai-of-the-year-in-final-weeks
+2026-04-05 20:58:13,040 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/opinions/wwdc-2025-apple-intelligence-is-behind-google-microsoft
+2026-04-05 20:58:15,335 [ERROR] not a 200 response: 403 for URL https://gizmodo.com/pixel-10-pro-and-10-pro-xl-review-familiar-hardware-smarter-gemini-ai-brain-2000649131
+2026-04-05 20:58:21,614 [ERROR] not a 200 response: 403 for URL https://www.nytimes.com/2025/05/29/technology/personaltech/google-ai-mode-search.html
+2026-04-05 20:58:38,410 [WARNING] discarding data: None
+2026-04-05 20:58:50,969 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 20:58:50,969 [ERROR] empty HTML tree: None
+2026-04-05 20:58:50,969 [WARNING] discarding data: None
+2026-04-05 20:58:55,784 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/comparisons/chatgpt-vs-gemini-which-ai-chatbot-is-actually-smarter
+2026-04-05 20:58:57,295 [ERROR] not a 200 response: 403 for URL https://hackernoon.com/google-gemini-vs-anthropic-claude-vs-openai-chatgpt-vs-xai-grok-the-ultimate-comparison
+2026-04-05 20:59:07,862 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 20:59:07,862 [ERROR] empty HTML tree: None
+2026-04-05 20:59:07,862 [WARNING] discarding data: None
+2026-04-05 20:59:10,427 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 20:59:10,427 [ERROR] empty HTML tree: None
+2026-04-05 20:59:10,427 [WARNING] discarding data: None
+2026-04-05 20:59:12,181 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 20:59:12,181 [ERROR] empty HTML tree: None
+2026-04-05 20:59:12,181 [WARNING] discarding data: None
+2026-04-05 20:59:15,712 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 20:59:15,712 [ERROR] empty HTML tree: None
+2026-04-05 20:59:15,712 [WARNING] discarding data: None
+2026-04-05 20:59:17,285 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 20:59:17,285 [ERROR] empty HTML tree: None
+2026-04-05 20:59:17,285 [WARNING] discarding data: None
+2026-04-05 20:59:25,768 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 20:59:25,769 [ERROR] empty HTML tree: None
+2026-04-05 20:59:25,769 [WARNING] discarding data: None
+2026-04-05 20:59:29,865 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 20:59:29,865 [ERROR] empty HTML tree: None
+2026-04-05 20:59:29,865 [WARNING] discarding data: None
+2026-04-05 20:59:30,606 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/how-to/testing-deep-research-chatgpt-google-gemini-perplexity-grok-which-is-best
+2026-04-05 20:59:34,049 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/comparisons/chatgpt-vs-claude-ive-tested-them-both-and-ones-clearly-more-powerful
+2026-04-05 20:59:34,653 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 20:59:34,653 [ERROR] empty HTML tree: None
+2026-04-05 20:59:34,654 [WARNING] discarding data: None
+2026-04-05 20:59:45,483 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/comparisons/chatgpt-vs-deepseek-after-testing-both-the-winner-is-clear
+2026-04-05 20:59:46,161 [ERROR] not a 200 response: 403 for URL https://novyny.live/en/tehnologii/how-much-chatgpt-and-gemini-cost-a-comparison-of-plans-284363.html
+2026-04-05 20:59:49,535 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 20:59:49,535 [ERROR] empty HTML tree: None
+2026-04-05 20:59:49,535 [WARNING] discarding data: None
+2026-04-05 20:59:51,121 [INFO] Redirecting https://www.nature.com/articles/s41598-024-83575-1 -> https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41598-024-83575-1
+2026-04-05 20:59:51,530 [INFO] Redirecting https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41598-024-83575-1 -> https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41598-024-83575-1&code=2839ebd6-5808-4262-8022-3a498d4c2422
+2026-04-05 20:59:51,861 [ERROR] download error: https://www.nature.com/articles/s41598-024-83575-1 HTTPSConnectionPool(host='idp.nature.com', port=443): Max retries exceeded with url: https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41598-024-83575-1&code=2839ebd6-5808-4262-8022-3a498d4c2422 (Caused by ResponseError('too many redirects'))
+2026-04-05 20:59:54,499 [ERROR] not a 200 response: 403 for URL https://indianexpress.com/article/technology/artificial-intelligence/best-ai-subscription-plans-chatgpt-perplexity-gemini-claude-grok-10200498/
+2026-04-05 20:59:56,605 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 20:59:56,605 [ERROR] empty HTML tree: None
+2026-04-05 20:59:56,605 [WARNING] discarding data: None
+2026-04-05 20:59:56,650 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 20:59:56,650 [ERROR] empty HTML tree: None
+2026-04-05 20:59:56,650 [WARNING] discarding data: None
+2026-04-05 20:59:59,687 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 20:59:59,687 [ERROR] empty HTML tree: None
+2026-04-05 20:59:59,687 [WARNING] discarding data: None
+2026-04-05 21:00:06,878 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:00:06,878 [ERROR] empty HTML tree: None
+2026-04-05 21:00:06,878 [WARNING] discarding data: None
+2026-04-05 21:00:07,449 [WARNING] discarding data: None
+2026-04-05 21:00:07,998 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:00:07,998 [ERROR] empty HTML tree: None
+2026-04-05 21:00:07,998 [WARNING] discarding data: None
+2026-04-05 21:00:08,049 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:00:08,049 [ERROR] empty HTML tree: None
+2026-04-05 21:00:08,049 [WARNING] discarding data: None
+2026-04-05 21:00:10,051 [ERROR] not a 200 response: 403 for URL https://www.techrepublic.com/article/chatgpt-vs-google-gemini/
+2026-04-05 21:00:18,663 [ERROR] not a 200 response: 401 for URL https://www.wsj.com/tech/personal-tech/ai-chatbots-chatgpt-gemini-copilot-perplexity-claude-f9e40d26?gaa_at=eafs&gaa_n=AWEtsqfRsMSu_uJrlN2MJKl_EdJsoD7hDzZyQux6PEeN8A7wra1ljiI3D0by&gaa_ts=69d26011&gaa_sig=yNf99IShwaLQcnznSljN3L5tpCTq49OA3YBKfMS9oGkE6i-7CjiyC_eTn44tvMWlP30WxBXpal1RpPTGwnzF9A%3D%3D
+2026-04-05 21:00:19,299 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:00:19,299 [ERROR] empty HTML tree: None
+2026-04-05 21:00:19,299 [WARNING] discarding data: None
+2026-04-05 21:00:42,931 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/reviews/microsoft-copilot
+2026-04-05 21:00:58,438 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:00:58,438 [ERROR] empty HTML tree: None
+2026-04-05 21:00:58,438 [WARNING] discarding data: None
+2026-04-05 21:01:00,609 [INFO] Redirecting https://www.nature.com/articles/d41586-025-00343-5 -> https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fd41586-025-00343-5
+2026-04-05 21:01:00,985 [INFO] Redirecting https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fd41586-025-00343-5 -> https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fd41586-025-00343-5&code=ee02c5af-1ca3-4bc3-b7ca-e66d30915295
+2026-04-05 21:01:01,335 [ERROR] download error: https://www.nature.com/articles/d41586-025-00343-5 HTTPSConnectionPool(host='idp.nature.com', port=443): Max retries exceeded with url: https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fd41586-025-00343-5&code=ee02c5af-1ca3-4bc3-b7ca-e66d30915295 (Caused by ResponseError('too many redirects'))
+2026-04-05 21:01:06,143 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:01:06,144 [ERROR] empty HTML tree: None
+2026-04-05 21:01:06,144 [WARNING] discarding data: None
+2026-04-05 21:01:14,992 [ERROR] not a 200 response: 403 for URL https://money.com/can-you-trust-ai-financial-advice/
+2026-04-05 21:01:32,174 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:01:32,174 [ERROR] empty HTML tree: None
+2026-04-05 21:01:32,174 [WARNING] discarding data: None
+2026-04-05 21:01:35,251 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:01:35,252 [ERROR] empty HTML tree: None
+2026-04-05 21:01:35,252 [WARNING] discarding data: None
+2026-04-05 21:01:36,665 [ERROR] not a 200 response: 403 for URL https://www.techrepublic.com/article/best-ai-personal-assistant/
+2026-04-05 21:01:44,123 [ERROR] not a 200 response: 403 for URL https://www.techrepublic.com/article/google-bard-vs-claude-ai/
+2026-04-05 21:01:49,352 [WARNING] discarding data: None
+2026-04-05 21:01:50,479 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/reviews/google-pixel-9
+2026-04-05 21:01:57,501 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:01:57,501 [ERROR] empty HTML tree: None
+2026-04-05 21:01:57,501 [WARNING] discarding data: None
+2026-04-05 21:02:02,657 [INFO] [SerpAPI] Gemini: 210 articles
+2026-04-05 21:02:06,612 [INFO] [Play] Claude: 97 reviews
+2026-04-05 21:02:46,329 [WARNING] Retrying (Retry(total=1, connect=0, read=None, redirect=2, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)")': /technology/2025/12/22/ai-privacy-settings-chatgpt-gemini-claude-copilot-meta/
+2026-04-05 21:13:05,814 [INFO] [Play] ChatGPT: 9999 reviews
+2026-04-05 21:13:09,835 [ERROR] not a 200 response: 403 for URL https://www.forbes.com/sites/johnkoetsier/2025/12/22/chatgpts-year-in-review-dials-the-sycophancy-up-to-11/
+2026-04-05 21:13:19,668 [ERROR] not a 200 response: 403 for URL https://www.androidheadlines.com/2025/12/chatgpt-gets-its-own-year-in-review-for-2025-heres-what-it-shows.html
+2026-04-05 21:13:40,682 [WARNING] Retrying (Retry(total=1, connect=0, read=None, redirect=2, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)")': /technology/2025/12/22/ai-privacy-settings-chatgpt-gemini-claude-copilot-meta/
+2026-04-05 21:14:28,781 [WARNING] Retrying (Retry(total=0, connect=0, read=None, redirect=2, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)")': /technology/2025/12/22/ai-privacy-settings-chatgpt-gemini-claude-copilot-meta/
+2026-04-05 21:14:58,855 [ERROR] download error: https://www.washingtonpost.com/technology/2025/12/22/ai-privacy-settings-chatgpt-gemini-claude-copilot-meta/ HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Max retries exceeded with url: /technology/2025/12/22/ai-privacy-settings-chatgpt-gemini-claude-copilot-meta/ (Caused by ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)"))
+2026-04-05 21:15:11,168 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:15:11,168 [ERROR] empty HTML tree: None
+2026-04-05 21:15:11,168 [WARNING] discarding data: None
+2026-04-05 21:15:12,379 [ERROR] not a 200 response: 403 for URL https://www.forbes.com/sites/jodiecook/2025/12/22/5-chatgpt-prompts-to-honestly-review-your-year-set-2026-up-for-success/
+2026-04-05 21:15:14,979 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/picks/the-best-ai-chatbots
+2026-04-05 21:15:17,351 [ERROR] not a 200 response: 403 for URL https://www.nytimes.com/2025/05/19/books/review/empire-of-ai-karen-hao-the-optimist-keach-hagey.html
+2026-04-05 21:15:49,205 [WARNING] Retrying (Retry(total=1, connect=0, read=None, redirect=2, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)")': /technology/2025/10/22/chatgpt-atlas-browser/
+2026-04-05 21:16:49,288 [WARNING] Retrying (Retry(total=0, connect=0, read=None, redirect=2, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)")': /technology/2025/10/22/chatgpt-atlas-browser/
+2026-04-05 21:17:07,393 [ERROR] download error: https://www.washingtonpost.com/technology/2025/10/22/chatgpt-atlas-browser/ HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Max retries exceeded with url: /technology/2025/10/22/chatgpt-atlas-browser/ (Caused by ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)"))
+2026-04-05 21:17:46,005 [WARNING] Retrying (Retry(total=1, connect=0, read=None, redirect=2, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)")': /technology/2025/11/12/how-people-use-chatgpt-data/
+2026-04-05 21:18:34,091 [WARNING] Retrying (Retry(total=0, connect=0, read=None, redirect=2, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)")': /technology/2025/11/12/how-people-use-chatgpt-data/
+2026-04-05 21:19:04,139 [ERROR] download error: https://www.washingtonpost.com/technology/2025/11/12/how-people-use-chatgpt-data/ HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Max retries exceeded with url: /technology/2025/11/12/how-people-use-chatgpt-data/ (Caused by ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)"))
+2026-04-05 21:19:12,777 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/reviews/perplexity
+2026-04-05 21:19:15,837 [ERROR] not a 200 response: 403 for URL https://www.nytimes.com/2025/07/18/opinion/ai-chatgpt-school.html
+2026-04-05 21:19:18,280 [ERROR] not a 200 response: 403 for URL https://onlinelibrary.wiley.com/doi/full/10.1002/hsr2.71219
+2026-04-05 21:19:20,898 [INFO] Redirecting https://www.nature.com/articles/s41599-025-04787-y -> https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41599-025-04787-y
+2026-04-05 21:19:21,319 [INFO] Redirecting https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41599-025-04787-y -> https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41599-025-04787-y&code=a0f67c42-a13f-453c-b647-eb017df8407d
+2026-04-05 21:19:21,687 [ERROR] download error: https://www.nature.com/articles/s41599-025-04787-y HTTPSConnectionPool(host='idp.nature.com', port=443): Max retries exceeded with url: https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41599-025-04787-y&code=a0f67c42-a13f-453c-b647-eb017df8407d (Caused by ResponseError('too many redirects'))
+2026-04-05 21:19:27,145 [ERROR] not a 200 response: 403 for URL https://www.nytimes.com/2025/09/30/technology/chatgpt-teen-parental-controls-openai.html
+2026-04-05 21:19:35,890 [INFO] Redirecting https://www.nature.com/articles/s41598-025-99423-9 -> https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41598-025-99423-9
+2026-04-05 21:19:36,253 [INFO] Redirecting https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41598-025-99423-9 -> https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41598-025-99423-9&code=91e01b09-764d-45f6-8520-9170ad4cbaef
+2026-04-05 21:19:36,602 [ERROR] download error: https://www.nature.com/articles/s41598-025-99423-9 HTTPSConnectionPool(host='idp.nature.com', port=443): Max retries exceeded with url: https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41598-025-99423-9&code=91e01b09-764d-45f6-8520-9170ad4cbaef (Caused by ResponseError('too many redirects'))
+2026-04-05 21:19:39,530 [INFO] Redirecting https://www.nature.com/articles/d41586-025-02172-y -> https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fd41586-025-02172-y
+2026-04-05 21:19:40,012 [INFO] Redirecting https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fd41586-025-02172-y -> https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fd41586-025-02172-y&code=54ddcf84-e409-4df8-a43a-dcda9ab72668
+2026-04-05 21:19:40,365 [ERROR] download error: https://www.nature.com/articles/d41586-025-02172-y HTTPSConnectionPool(host='idp.nature.com', port=443): Max retries exceeded with url: https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fd41586-025-02172-y&code=54ddcf84-e409-4df8-a43a-dcda9ab72668 (Caused by ResponseError('too many redirects'))
+2026-04-05 21:19:43,102 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/news/altman-your-chatgpt-conversations-can-will-be-used-against-you-in-court
+2026-04-05 21:19:47,044 [ERROR] not a 200 response: 403 for URL https://www.nytimes.com/2025/05/14/technology/chatgpt-college-professors.html
+2026-04-05 21:20:05,725 [WARNING] Retrying (Retry(total=1, connect=0, read=None, redirect=2, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)")': /technology/2025/06/04/ai-summarizers-analysis-test-documents-books/
+2026-04-05 21:21:05,807 [WARNING] Retrying (Retry(total=0, connect=0, read=None, redirect=2, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)")': /technology/2025/06/04/ai-summarizers-analysis-test-documents-books/
+2026-04-05 21:21:35,859 [ERROR] download error: https://www.washingtonpost.com/technology/2025/06/04/ai-summarizers-analysis-test-documents-books/ HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Max retries exceeded with url: /technology/2025/06/04/ai-summarizers-analysis-test-documents-books/ (Caused by ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)"))
+2026-04-05 21:21:45,434 [ERROR] not a 200 response: 403 for URL https://gizmodo.com/chatgpt-is-still-a-bullshit-machine-2000640488
+2026-04-05 21:21:45,556 [ERROR] not a 200 response: 401 for URL https://www.reuters.com/business/media-telecom/openai-rolls-out-new-shopping-features-with-chatgpt-search-update-2025-04-28/
+2026-04-05 21:21:50,150 [ERROR] not a 200 response: 403 for URL https://www.nytimes.com/2025/06/18/learning/we-need-to-chat-gpt.html
+2026-04-05 21:21:57,775 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:21:57,776 [ERROR] empty HTML tree: None
+2026-04-05 21:21:57,776 [WARNING] discarding data: None
+2026-04-05 21:22:01,866 [INFO] Redirecting https://www.nature.com/articles/s41746-025-01543-z -> https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41746-025-01543-z
+2026-04-05 21:22:02,266 [INFO] Redirecting https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41746-025-01543-z -> https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41746-025-01543-z&code=37dbf3bf-c54f-44e7-8e8c-c4e8ab76fc2f
+2026-04-05 21:22:02,678 [ERROR] download error: https://www.nature.com/articles/s41746-025-01543-z HTTPSConnectionPool(host='idp.nature.com', port=443): Max retries exceeded with url: https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41746-025-01543-z&code=37dbf3bf-c54f-44e7-8e8c-c4e8ab76fc2f (Caused by ResponseError('too many redirects'))
+2026-04-05 21:22:05,817 [WARNING] discarding data: None
+2026-04-05 21:22:10,014 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:22:10,014 [ERROR] empty HTML tree: None
+2026-04-05 21:22:10,014 [WARNING] discarding data: None
+2026-04-05 21:22:12,280 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:22:12,280 [ERROR] empty HTML tree: None
+2026-04-05 21:22:12,281 [WARNING] discarding data: None
+2026-04-05 21:22:14,882 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/comparisons/chatgpt-vs-gemini-which-ai-chatbot-is-actually-smarter
+2026-04-05 21:22:25,932 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:22:25,932 [ERROR] empty HTML tree: None
+2026-04-05 21:22:25,932 [WARNING] discarding data: None
+2026-04-05 21:22:29,702 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:22:29,703 [ERROR] empty HTML tree: None
+2026-04-05 21:22:29,703 [WARNING] discarding data: None
+2026-04-05 21:22:29,796 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:22:29,796 [ERROR] empty HTML tree: None
+2026-04-05 21:22:29,796 [WARNING] discarding data: None
+2026-04-05 21:22:38,342 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:22:38,342 [ERROR] empty HTML tree: None
+2026-04-05 21:22:38,342 [WARNING] discarding data: None
+2026-04-05 21:22:38,905 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:22:38,905 [ERROR] empty HTML tree: None
+2026-04-05 21:22:38,905 [WARNING] discarding data: None
+2026-04-05 21:22:44,859 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:22:44,859 [ERROR] empty HTML tree: None
+2026-04-05 21:22:44,859 [WARNING] discarding data: None
+2026-04-05 21:22:46,944 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:22:46,944 [ERROR] empty HTML tree: None
+2026-04-05 21:22:46,944 [WARNING] discarding data: None
+2026-04-05 21:22:47,015 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/comparisons/chatgpt-vs-claude-ive-tested-them-both-and-ones-clearly-more-powerful
+2026-04-05 21:22:51,329 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:22:51,329 [ERROR] empty HTML tree: None
+2026-04-05 21:22:51,329 [WARNING] discarding data: None
+2026-04-05 21:22:55,981 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/comparisons/chatgpt-vs-deepseek-after-testing-both-the-winner-is-clear
+2026-04-05 21:22:57,813 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:22:57,813 [ERROR] empty HTML tree: None
+2026-04-05 21:22:57,813 [WARNING] discarding data: None
+2026-04-05 21:22:59,130 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:22:59,131 [ERROR] empty HTML tree: None
+2026-04-05 21:22:59,131 [WARNING] discarding data: None
+2026-04-05 21:22:59,767 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:22:59,767 [ERROR] empty HTML tree: None
+2026-04-05 21:22:59,767 [WARNING] discarding data: None
+2026-04-05 21:23:03,108 [INFO] Redirecting https://www.nature.com/articles/s41598-024-83575-1 -> https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41598-024-83575-1
+2026-04-05 21:23:03,506 [INFO] Redirecting https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41598-024-83575-1 -> https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41598-024-83575-1&code=bdd6e235-ac3e-4442-adec-f3ebf0f22f6b
+2026-04-05 21:23:03,914 [ERROR] download error: https://www.nature.com/articles/s41598-024-83575-1 HTTPSConnectionPool(host='idp.nature.com', port=443): Max retries exceeded with url: https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41598-024-83575-1&code=bdd6e235-ac3e-4442-adec-f3ebf0f22f6b (Caused by ResponseError('too many redirects'))
+2026-04-05 21:23:07,584 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:23:07,585 [ERROR] empty HTML tree: None
+2026-04-05 21:23:07,585 [WARNING] discarding data: None
+2026-04-05 21:23:07,690 [ERROR] not a 200 response: 403 for URL https://indianexpress.com/article/technology/artificial-intelligence/best-ai-subscription-plans-chatgpt-perplexity-gemini-claude-grok-10200498/
+2026-04-05 21:23:08,286 [ERROR] not a 200 response: 403 for URL https://hackernoon.com/character-ai-in-2025-a-practical-guide-and-comparison-with-chatgpt-gemini-and-more
+2026-04-05 21:23:10,431 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:23:10,431 [ERROR] empty HTML tree: None
+2026-04-05 21:23:10,431 [WARNING] discarding data: None
+2026-04-05 21:23:13,193 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:23:13,193 [ERROR] empty HTML tree: None
+2026-04-05 21:23:13,193 [WARNING] discarding data: None
+2026-04-05 21:23:13,747 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:23:13,747 [ERROR] empty HTML tree: None
+2026-04-05 21:23:13,747 [WARNING] discarding data: None
+2026-04-05 21:23:14,306 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:23:14,306 [ERROR] empty HTML tree: None
+2026-04-05 21:23:14,306 [WARNING] discarding data: None
+2026-04-05 21:23:14,867 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:23:14,867 [ERROR] empty HTML tree: None
+2026-04-05 21:23:14,867 [WARNING] discarding data: None
+2026-04-05 21:23:17,605 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:23:17,605 [ERROR] empty HTML tree: None
+2026-04-05 21:23:17,605 [WARNING] discarding data: None
+2026-04-05 21:23:18,301 [ERROR] not a 200 response: 403 for URL https://www.techrepublic.com/article/chatgpt-vs-google-gemini/
+2026-04-05 21:23:22,397 [ERROR] not a 200 response: 401 for URL https://www.wsj.com/tech/personal-tech/ai-chatbots-chatgpt-gemini-copilot-perplexity-claude-f9e40d26?gaa_at=eafs&gaa_n=AWEtsqfdG2AvnL39lX1fkR3IdbC4m8LY0atMJrZwihWTplCY5P6l4yL5PEQY&gaa_ts=69d25dbf&gaa_sig=9jML8VdaihFJTGqI-EwtmgU1dZAgAP0B_mrqGrXOhdO01PnS3O61rbBsReNhAKn1dBT303KlhzJ0Y6_NIimTAw%3D%3D
+2026-04-05 21:23:27,538 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:23:27,538 [ERROR] empty HTML tree: None
+2026-04-05 21:23:27,538 [WARNING] discarding data: None
+2026-04-05 21:23:40,436 [ERROR] not a 200 response: 403 for URL https://www.theneurondaily.com/p/gemini-ultra-vs-chatgpt4
+2026-04-05 21:23:49,092 [ERROR] not a 200 response: 403 for URL https://resources.healthgrades.com/right-care/mental-health-and-behavior/chatgpt-for-mental-health
+2026-04-05 21:23:51,315 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:23:51,315 [ERROR] empty HTML tree: None
+2026-04-05 21:23:51,315 [WARNING] discarding data: None
+2026-04-05 21:23:56,703 [ERROR] not a 200 response: 403 for URL https://www.nea.org/nea-today/all-news-articles/chatgpt-enters-classroom-teachers-weigh-pros-and-cons
+2026-04-05 21:23:57,425 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:23:57,425 [ERROR] empty HTML tree: None
+2026-04-05 21:23:57,425 [WARNING] discarding data: None
+2026-04-05 21:24:10,698 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:24:10,699 [ERROR] empty HTML tree: None
+2026-04-05 21:24:10,699 [WARNING] discarding data: None
+2026-04-05 21:24:15,399 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:24:15,399 [ERROR] empty HTML tree: None
+2026-04-05 21:24:15,399 [WARNING] discarding data: None
+2026-04-05 21:24:23,378 [INFO] Redirecting https://www.nature.com/articles/d41586-025-00343-5 -> https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fd41586-025-00343-5
+2026-04-05 21:24:23,889 [INFO] Redirecting https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fd41586-025-00343-5 -> https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fd41586-025-00343-5&code=c3334120-edc6-4be4-9c01-5613197e234c
+2026-04-05 21:24:24,309 [ERROR] download error: https://www.nature.com/articles/d41586-025-00343-5 HTTPSConnectionPool(host='idp.nature.com', port=443): Max retries exceeded with url: https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fd41586-025-00343-5&code=c3334120-edc6-4be4-9c01-5613197e234c (Caused by ResponseError('too many redirects'))
+2026-04-05 21:24:27,905 [ERROR] not a 200 response: 403 for URL https://www.fastcompany.com/90866834/a-search-engine-researcher-explains-the-pros-and-cons-of-letting-chatgpt-and-other-chatbots-search-the-web-for-you
+2026-04-05 21:24:35,917 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:24:35,917 [ERROR] empty HTML tree: None
+2026-04-05 21:24:35,917 [WARNING] discarding data: None
+2026-04-05 21:24:37,403 [ERROR] not a 200 response: 403 for URL https://www.forbes.com/advisor/in/business/software/what-is-chatgpt/
+2026-04-05 21:24:48,179 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:24:48,180 [ERROR] empty HTML tree: None
+2026-04-05 21:24:48,180 [WARNING] discarding data: None
+2026-04-05 21:24:51,055 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:24:51,055 [ERROR] empty HTML tree: None
+2026-04-05 21:24:51,055 [WARNING] discarding data: None
+2026-04-05 21:24:54,760 [ERROR] not a 200 response: 403 for URL https://www.pcguide.com/apps/bard-ai-vs-chat-gpt/
+2026-04-05 21:24:56,747 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:24:56,747 [ERROR] empty HTML tree: None
+2026-04-05 21:24:56,747 [WARNING] discarding data: None
+2026-04-05 21:24:58,463 [INFO] [SerpAPI] ChatGPT: 215 articles
+2026-04-05 21:29:40,343 [INFO] [Play] Gemini: 10008 reviews
+2026-04-05 21:29:42,265 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/reviews/google-gemini
+2026-04-05 21:29:46,048 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/picks/the-best-ai-image-generators
+2026-04-05 21:30:17,394 [WARNING] Retrying (Retry(total=1, connect=0, read=None, redirect=2, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)")': /technology/2025/12/22/ai-privacy-settings-chatgpt-gemini-claude-copilot-meta/
+2026-04-05 21:31:17,539 [WARNING] Retrying (Retry(total=0, connect=0, read=None, redirect=2, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)")': /technology/2025/12/22/ai-privacy-settings-chatgpt-gemini-claude-copilot-meta/
+2026-04-05 21:31:47,606 [ERROR] download error: https://www.washingtonpost.com/technology/2025/12/22/ai-privacy-settings-chatgpt-gemini-claude-copilot-meta/ HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Max retries exceeded with url: /technology/2025/12/22/ai-privacy-settings-chatgpt-gemini-claude-copilot-meta/ (Caused by ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)"))
+2026-04-05 21:31:56,243 [ERROR] not a 200 response: 403 for URL https://www.nytimes.com/2025/11/18/technology/google-gemini-3.html
+2026-04-05 21:32:03,087 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/picks/the-best-ai-search-engines
+2026-04-05 21:32:33,257 [WARNING] Retrying (Retry(total=1, connect=0, read=None, redirect=2, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)")': /technology/interactive/2025/best-ai-image-generator/
+2026-04-05 21:33:33,359 [WARNING] Retrying (Retry(total=0, connect=0, read=None, redirect=2, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)")': /technology/interactive/2025/best-ai-image-generator/
+2026-04-05 21:34:03,418 [ERROR] download error: https://www.washingtonpost.com/technology/interactive/2025/best-ai-image-generator/ HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Max retries exceeded with url: /technology/interactive/2025/best-ai-image-generator/ (Caused by ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)"))
+2026-04-05 21:34:13,163 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/picks/the-best-ai-video-generators
+2026-04-05 21:34:13,853 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/news/gemini-3-brought-over-100-million-more-users-to-googles-ai-tools
+2026-04-05 21:34:15,090 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/picks/the-best-ai-chatbots
+2026-04-05 21:34:15,278 [ERROR] not a 200 response: 403 for URL https://gizmodo.com/2025-was-the-year-ai-slopified-all-our-gadgets-2000704461
+2026-04-05 21:34:26,814 [ERROR] not a 200 response: 403 for URL https://gizmodo.com/google-nest-doorbell-cam-2025-review-im-so-tired-of-subscriptions-2000670300
+2026-04-05 21:34:34,386 [ERROR] not a 200 response: 403 for URL https://gizmodo.com/google-nest-cam-outdoor-wired-second-gen-review-gemini-just-lied-too-much-2000670298
+2026-04-05 21:34:35,807 [ERROR] not a 200 response: 403 for URL https://www.oddschecker.com/us/insight/specials/politics/20251210-2025-best-ai-odds-googles-gemini-clear-favorite-to-get-named-ai-of-the-year-in-final-weeks
+2026-04-05 21:34:52,255 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/opinions/wwdc-2025-apple-intelligence-is-behind-google-microsoft
+2026-04-05 21:34:54,953 [ERROR] not a 200 response: 403 for URL https://gizmodo.com/pixel-10-pro-and-10-pro-xl-review-familiar-hardware-smarter-gemini-ai-brain-2000649131
+2026-04-05 21:34:59,363 [ERROR] not a 200 response: 403 for URL https://www.nytimes.com/2025/05/29/technology/personaltech/google-ai-mode-search.html
+2026-04-05 21:35:11,448 [WARNING] discarding data: None
+2026-04-05 21:35:20,814 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:35:20,814 [ERROR] empty HTML tree: None
+2026-04-05 21:35:20,814 [WARNING] discarding data: None
+2026-04-05 21:35:24,694 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/comparisons/chatgpt-vs-gemini-which-ai-chatbot-is-actually-smarter
+2026-04-05 21:35:38,520 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:35:38,520 [ERROR] empty HTML tree: None
+2026-04-05 21:35:38,520 [WARNING] discarding data: None
+2026-04-05 21:35:49,216 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:35:49,216 [ERROR] empty HTML tree: None
+2026-04-05 21:35:49,216 [WARNING] discarding data: None
+2026-04-05 21:35:51,135 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:35:51,135 [ERROR] empty HTML tree: None
+2026-04-05 21:35:51,135 [WARNING] discarding data: None
+2026-04-05 21:35:54,825 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:35:54,826 [ERROR] empty HTML tree: None
+2026-04-05 21:35:54,826 [WARNING] discarding data: None
+2026-04-05 21:35:56,557 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:35:56,557 [ERROR] empty HTML tree: None
+2026-04-05 21:35:56,557 [WARNING] discarding data: None
+2026-04-05 21:36:03,439 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:36:03,439 [ERROR] empty HTML tree: None
+2026-04-05 21:36:03,439 [WARNING] discarding data: None
+2026-04-05 21:36:07,121 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:36:07,121 [ERROR] empty HTML tree: None
+2026-04-05 21:36:07,121 [WARNING] discarding data: None
+2026-04-05 21:36:07,965 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/how-to/testing-deep-research-chatgpt-google-gemini-perplexity-grok-which-is-best
+2026-04-05 21:36:11,492 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/comparisons/chatgpt-vs-claude-ive-tested-them-both-and-ones-clearly-more-powerful
+2026-04-05 21:36:12,136 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:36:12,136 [ERROR] empty HTML tree: None
+2026-04-05 21:36:12,136 [WARNING] discarding data: None
+2026-04-05 21:36:22,823 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/comparisons/chatgpt-vs-deepseek-after-testing-both-the-winner-is-clear
+2026-04-05 21:36:24,515 [ERROR] not a 200 response: 403 for URL https://novyny.live/en/tehnologii/how-much-chatgpt-and-gemini-cost-a-comparison-of-plans-284363.html
+2026-04-05 21:36:28,505 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:36:28,505 [ERROR] empty HTML tree: None
+2026-04-05 21:36:28,505 [WARNING] discarding data: None
+2026-04-05 21:36:30,229 [INFO] Redirecting https://www.nature.com/articles/s41598-024-83575-1 -> https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41598-024-83575-1
+2026-04-05 21:36:30,623 [INFO] Redirecting https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41598-024-83575-1 -> https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41598-024-83575-1&code=cd0c6434-b1ff-4ff9-b2e4-439ca0559866
+2026-04-05 21:36:30,975 [ERROR] download error: https://www.nature.com/articles/s41598-024-83575-1 HTTPSConnectionPool(host='idp.nature.com', port=443): Max retries exceeded with url: https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41598-024-83575-1&code=cd0c6434-b1ff-4ff9-b2e4-439ca0559866 (Caused by ResponseError('too many redirects'))
+2026-04-05 21:36:34,424 [ERROR] not a 200 response: 403 for URL https://indianexpress.com/article/technology/artificial-intelligence/best-ai-subscription-plans-chatgpt-perplexity-gemini-claude-grok-10200498/
+2026-04-05 21:36:35,648 [ERROR] not a 200 response: 403 for URL https://hackernoon.com/character-ai-in-2025-a-practical-guide-and-comparison-with-chatgpt-gemini-and-more
+2026-04-05 21:36:36,332 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:36:36,332 [ERROR] empty HTML tree: None
+2026-04-05 21:36:36,332 [WARNING] discarding data: None
+2026-04-05 21:36:36,384 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:36:36,385 [ERROR] empty HTML tree: None
+2026-04-05 21:36:36,385 [WARNING] discarding data: None
+2026-04-05 21:36:38,463 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:36:38,463 [ERROR] empty HTML tree: None
+2026-04-05 21:36:38,463 [WARNING] discarding data: None
+2026-04-05 21:36:44,784 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:36:44,784 [ERROR] empty HTML tree: None
+2026-04-05 21:36:44,784 [WARNING] discarding data: None
+2026-04-05 21:36:45,371 [WARNING] discarding data: None
+2026-04-05 21:36:45,926 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:36:45,927 [ERROR] empty HTML tree: None
+2026-04-05 21:36:45,927 [WARNING] discarding data: None
+2026-04-05 21:36:45,978 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:36:45,978 [ERROR] empty HTML tree: None
+2026-04-05 21:36:45,978 [WARNING] discarding data: None
+2026-04-05 21:36:47,895 [ERROR] not a 200 response: 403 for URL https://www.techrepublic.com/article/chatgpt-vs-google-gemini/
+2026-04-05 21:36:54,332 [ERROR] not a 200 response: 401 for URL https://www.wsj.com/tech/personal-tech/ai-chatbots-chatgpt-gemini-copilot-perplexity-claude-f9e40d26?gaa_at=eafs&gaa_n=AWEtsqfRsMSu_uJrlN2MJKl_EdJsoD7hDzZyQux6PEeN8A7wra1ljiI3D0by&gaa_ts=69d26011&gaa_sig=yNf99IShwaLQcnznSljN3L5tpCTq49OA3YBKfMS9oGkE6i-7CjiyC_eTn44tvMWlP30WxBXpal1RpPTGwnzF9A%3D%3D
+2026-04-05 21:36:55,015 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:36:55,015 [ERROR] empty HTML tree: None
+2026-04-05 21:36:55,015 [WARNING] discarding data: None
+2026-04-05 21:37:12,792 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/reviews/microsoft-copilot
+2026-04-05 21:37:23,894 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:37:23,894 [ERROR] empty HTML tree: None
+2026-04-05 21:37:23,895 [WARNING] discarding data: None
+2026-04-05 21:37:26,103 [INFO] Redirecting https://www.nature.com/articles/d41586-025-00343-5 -> https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fd41586-025-00343-5
+2026-04-05 21:37:26,609 [INFO] Redirecting https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fd41586-025-00343-5 -> https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fd41586-025-00343-5&code=03ce3b0b-0990-4a18-9db1-e2441b2dcfb9
+2026-04-05 21:37:27,019 [ERROR] download error: https://www.nature.com/articles/d41586-025-00343-5 HTTPSConnectionPool(host='idp.nature.com', port=443): Max retries exceeded with url: https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fd41586-025-00343-5&code=03ce3b0b-0990-4a18-9db1-e2441b2dcfb9 (Caused by ResponseError('too many redirects'))
+2026-04-05 21:37:31,851 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:37:31,851 [ERROR] empty HTML tree: None
+2026-04-05 21:37:31,851 [WARNING] discarding data: None
+2026-04-05 21:37:34,748 [ERROR] not a 200 response: 403 for URL https://money.com/can-you-trust-ai-financial-advice/
+2026-04-05 21:37:46,736 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:37:46,736 [ERROR] empty HTML tree: None
+2026-04-05 21:37:46,736 [WARNING] discarding data: None
+2026-04-05 21:37:49,396 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:37:49,397 [ERROR] empty HTML tree: None
+2026-04-05 21:37:49,397 [WARNING] discarding data: None
+2026-04-05 21:37:50,364 [ERROR] not a 200 response: 403 for URL https://www.techrepublic.com/article/best-ai-personal-assistant/
+2026-04-05 21:37:53,204 [ERROR] not a 200 response: 403 for URL https://www.techrepublic.com/article/google-bard-vs-claude-ai/
+2026-04-05 21:38:01,858 [WARNING] discarding data: None
+2026-04-05 21:38:03,030 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/reviews/google-pixel-9
+2026-04-05 21:38:12,501 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:38:12,502 [ERROR] empty HTML tree: None
+2026-04-05 21:38:12,502 [WARNING] discarding data: None
+2026-04-05 21:38:17,203 [INFO] [SerpAPI] Gemini: 210 articles
+2026-04-05 21:40:31,376 [INFO] [Play] Claude: 10005 reviews
+2026-04-05 21:41:09,435 [WARNING] Retrying (Retry(total=1, connect=0, read=None, redirect=2, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)")': /technology/2025/12/22/ai-privacy-settings-chatgpt-gemini-claude-copilot-meta/
+2026-04-05 21:42:09,494 [WARNING] Retrying (Retry(total=0, connect=0, read=None, redirect=2, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)")': /technology/2025/12/22/ai-privacy-settings-chatgpt-gemini-claude-copilot-meta/
+2026-04-05 21:42:39,686 [ERROR] download error: https://www.washingtonpost.com/technology/2025/12/22/ai-privacy-settings-chatgpt-gemini-claude-copilot-meta/ HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Max retries exceeded with url: /technology/2025/12/22/ai-privacy-settings-chatgpt-gemini-claude-copilot-meta/ (Caused by ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)"))
+2026-04-05 21:44:13,566 [ERROR] not a 200 response: 403 for URL https://venturebeat.com/ai/anthropic-just-analyzed-700000-claude-conversations-and-found-its-ai-has-a-moral-code-of-its-own
+2026-04-05 21:44:17,746 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/reviews/claude
+2026-04-05 21:44:33,259 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/news/anthropics-super-bowl-ad-was-less-of-a-chatgpt-takedown-than-expected
+2026-04-05 21:44:35,745 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/news/anthropic-warns-of-hacker-weaponizing-claude-ai-like-never-before
+2026-04-05 21:44:52,322 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/news/anthropics-claude-37-reasoning-model-hits-on-all-the-latest-ai-chatbot
+2026-04-05 21:44:53,008 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/news/anthropics-claude-4-models-can-write-complex-code-for-you
+2026-04-05 21:45:02,273 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:45:02,273 [ERROR] empty HTML tree: None
+2026-04-05 21:45:02,273 [WARNING] discarding data: None
+2026-04-05 21:45:32,834 [WARNING] Retrying (Retry(total=1, connect=0, read=None, redirect=2, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)")': /technology/2025/03/26/best-ai-email-assistant/
+2026-04-05 21:46:32,912 [WARNING] Retrying (Retry(total=0, connect=0, read=None, redirect=2, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)")': /technology/2025/03/26/best-ai-email-assistant/
+2026-04-05 21:47:02,963 [ERROR] download error: https://www.washingtonpost.com/technology/2025/03/26/best-ai-email-assistant/ HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Max retries exceeded with url: /technology/2025/03/26/best-ai-email-assistant/ (Caused by ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)"))
+2026-04-05 21:47:22,978 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/comparisons/chatgpt-vs-claude-ive-tested-them-both-and-ones-clearly-more-powerful
+2026-04-05 21:47:42,322 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:47:42,322 [ERROR] empty HTML tree: None
+2026-04-05 21:47:42,322 [WARNING] discarding data: None
+2026-04-05 21:47:46,736 [ERROR] not a 200 response: 403 for URL https://www.androidheadlines.com/2026/03/claude-11-million-daily-users-2026-chatgpt.html
+2026-04-05 21:47:47,664 [INFO] Redirecting https://supercarblondie.com/tech/chatgpt-claude-comparison-real-world-tests-business/ -> https://tech.supercarblondie.com/chatgpt-claude-comparison-real-world-tests-business/
+2026-04-05 21:47:48,749 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:47:48,749 [ERROR] empty HTML tree: None
+2026-04-05 21:47:48,749 [WARNING] discarding data: None
+2026-04-05 21:47:59,059 [ERROR] not a 200 response: 403 for URL https://www.rdworldonline.com/how-gpt-5-2-stacks-up-against-gemini-3-0-and-claude-opus-4-5/
+2026-04-05 21:47:59,749 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:47:59,749 [ERROR] empty HTML tree: None
+2026-04-05 21:47:59,749 [WARNING] discarding data: None
+2026-04-05 21:48:00,142 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:48:00,142 [ERROR] empty HTML tree: None
+2026-04-05 21:48:00,142 [WARNING] discarding data: None
+2026-04-05 21:48:07,278 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:48:07,278 [ERROR] empty HTML tree: None
+2026-04-05 21:48:07,278 [WARNING] discarding data: None
+2026-04-05 21:48:07,930 [WARNING] discarding data: None
+2026-04-05 21:48:09,089 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:48:09,089 [ERROR] empty HTML tree: None
+2026-04-05 21:48:09,089 [WARNING] discarding data: None
+2026-04-05 21:48:10,080 [ERROR] not a 200 response: 403 for URL https://indianexpress.com/article/technology/artificial-intelligence/best-ai-subscription-plans-chatgpt-perplexity-gemini-claude-grok-10200498/
+2026-04-05 21:48:10,705 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:48:10,705 [ERROR] empty HTML tree: None
+2026-04-05 21:48:10,705 [WARNING] discarding data: None
+2026-04-05 21:48:16,381 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:48:16,381 [ERROR] empty HTML tree: None
+2026-04-05 21:48:16,381 [WARNING] discarding data: None
+2026-04-05 21:48:17,172 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:48:17,172 [ERROR] empty HTML tree: None
+2026-04-05 21:48:17,172 [WARNING] discarding data: None
+2026-04-05 21:48:19,659 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:48:19,659 [ERROR] empty HTML tree: None
+2026-04-05 21:48:19,659 [WARNING] discarding data: None
+2026-04-05 21:48:19,707 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:48:19,707 [ERROR] empty HTML tree: None
+2026-04-05 21:48:19,707 [WARNING] discarding data: None
+2026-04-05 21:48:20,317 [ERROR] not a 200 response: 401 for URL https://www.wsj.com/tech/personal-tech/chatgpt-claude-deepseek-ai-features-compared-c5e1483c?gaa_at=eafs&gaa_n=AWEtsqfpVNVN-XHMPaj8gPonVyHAavgvSuQgx6zBMbqZ7PhUDONCGkioWzH-&gaa_ts=69d26b6c&gaa_sig=pUSIIscMkXWba8DYUslXa8GNd1wBkQLmD16J6hbSZTYEwK-Gf_k6TVwQ42aGSSwZzkfPAE18roLYzXmugQst8w%3D%3D
+2026-04-05 21:48:20,970 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:48:20,971 [ERROR] empty HTML tree: None
+2026-04-05 21:48:20,971 [WARNING] discarding data: None
+2026-04-05 21:48:21,609 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:48:21,609 [ERROR] empty HTML tree: None
+2026-04-05 21:48:21,609 [WARNING] discarding data: None
+2026-04-05 21:48:22,163 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:48:22,164 [ERROR] empty HTML tree: None
+2026-04-05 21:48:22,164 [WARNING] discarding data: None
+2026-04-05 21:48:22,718 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:48:22,718 [ERROR] empty HTML tree: None
+2026-04-05 21:48:22,718 [WARNING] discarding data: None
+2026-04-05 21:48:23,553 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:48:23,553 [ERROR] empty HTML tree: None
+2026-04-05 21:48:23,554 [WARNING] discarding data: None
+2026-04-05 21:48:24,346 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:48:24,347 [ERROR] empty HTML tree: None
+2026-04-05 21:48:24,347 [WARNING] discarding data: None
+2026-04-05 21:48:24,901 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:48:24,901 [ERROR] empty HTML tree: None
+2026-04-05 21:48:24,901 [WARNING] discarding data: None
+2026-04-05 21:48:25,496 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:48:25,496 [ERROR] empty HTML tree: None
+2026-04-05 21:48:25,496 [WARNING] discarding data: None
+2026-04-05 21:48:26,412 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:48:26,412 [ERROR] empty HTML tree: None
+2026-04-05 21:48:26,412 [WARNING] discarding data: None
+2026-04-05 21:48:30,574 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:48:30,574 [ERROR] empty HTML tree: None
+2026-04-05 21:48:30,575 [WARNING] discarding data: None
+2026-04-05 21:48:30,643 [ERROR] not a 200 response: 403 for URL https://venturebeat.com/ai/claude-pro-vs-chatgpt-plus-comparison-which-ai-chatbot-is-better-for-you
+2026-04-05 21:48:34,040 [ERROR] not a 200 response: 401 for URL https://www.wsj.com/tech/personal-tech/ai-chatbots-chatgpt-gemini-copilot-perplexity-claude-f9e40d26?gaa_at=eafs&gaa_n=AWEtsqeutD08zXkZq04EVmJHYKhgqyXtYYpAWH1BNkOqncaD_PzmBV748NXC&gaa_ts=69d26b6c&gaa_sig=_ceDUogiIXs3dTSE34KxQhz9RQ8G79gCHnedgLKC9Mtx_Z3wTPx5sBcyrLr_lFsYK6uWT2Je6XdGOWo14J9S3A%3D%3D
+2026-04-05 21:48:36,870 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:48:36,871 [ERROR] empty HTML tree: None
+2026-04-05 21:48:36,871 [WARNING] discarding data: None
+2026-04-05 21:48:41,687 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:48:41,687 [ERROR] empty HTML tree: None
+2026-04-05 21:48:41,688 [WARNING] discarding data: None
+2026-04-05 21:48:41,776 [ERROR] not a 200 response: 403 for URL https://www.pcguide.com/ai/compare/grok-vs-claude/
+2026-04-05 21:48:43,509 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:48:43,509 [ERROR] empty HTML tree: None
+2026-04-05 21:48:43,510 [WARNING] discarding data: None
+2026-04-05 21:48:43,610 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:48:43,610 [ERROR] empty HTML tree: None
+2026-04-05 21:48:43,610 [WARNING] discarding data: None
+2026-04-05 21:48:44,428 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:48:44,429 [ERROR] empty HTML tree: None
+2026-04-05 21:48:44,429 [WARNING] discarding data: None
+2026-04-05 21:48:46,038 [ERROR] not a 200 response: 403 for URL https://techmitra.in/claude-vs-chatgpt-vs-gemini-2026/
+2026-04-05 21:48:50,528 [ERROR] not a 200 response: 403 for URL https://venturebeat.com/technology/anthropic-cuts-off-the-ability-to-use-claude-subscriptions-with-openclaw-and
+2026-04-05 21:48:54,404 [ERROR] not a 200 response: 403 for URL https://www.nytimes.com/2026/01/23/technology/claude-code.html
+2026-04-05 21:48:56,727 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:48:56,727 [ERROR] empty HTML tree: None
+2026-04-05 21:48:56,727 [WARNING] discarding data: None
+2026-04-05 21:49:03,949 [ERROR] not a 200 response: 403 for URL https://venturebeat.com/ai/anthropic-just-made-every-claude-user-a-no-code-app-developer
+2026-04-05 21:49:13,106 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:49:13,106 [ERROR] empty HTML tree: None
+2026-04-05 21:49:13,107 [WARNING] discarding data: None
+2026-04-05 21:49:16,449 [ERROR] not a 200 response: 403 for URL https://www.mexc.com/news/836200
+2026-04-05 21:49:21,216 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:49:21,216 [ERROR] empty HTML tree: None
+2026-04-05 21:49:21,216 [WARNING] discarding data: None
+2026-04-05 21:49:21,519 [ERROR] not a 200 response: 403 for URL https://dataconomy.com/2025/08/15/anthropic-extends-claudes-learning-mode-to-all-users/
+2026-04-05 21:49:22,324 [WARNING] discarding data: None
+2026-04-05 21:49:22,922 [ERROR] not a 200 response: 403 for URL https://www.gadgets360.com/ai/reviews/canva-code-review-ai-coding-tool-gemini-claude-chatgpt-8923369
+2026-04-05 21:49:29,051 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:49:29,052 [ERROR] empty HTML tree: None
+2026-04-05 21:49:29,052 [WARNING] discarding data: None
+2026-04-05 21:49:33,064 [WARNING] discarding data: None
+2026-04-05 21:49:37,581 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:49:37,581 [ERROR] empty HTML tree: None
+2026-04-05 21:49:37,581 [WARNING] discarding data: None
+2026-04-05 21:49:40,045 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:49:40,045 [ERROR] empty HTML tree: None
+2026-04-05 21:49:40,045 [WARNING] discarding data: None
+2026-04-05 21:49:51,233 [ERROR] not a 200 response: 403 for URL https://www.pcguide.com/apps/is-claude-ai-open-source/
+2026-04-05 21:49:55,324 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:49:55,324 [ERROR] empty HTML tree: None
+2026-04-05 21:49:55,324 [WARNING] discarding data: None
+2026-04-05 21:49:55,787 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:49:55,787 [ERROR] empty HTML tree: None
+2026-04-05 21:49:55,787 [WARNING] discarding data: None
+2026-04-05 21:50:00,527 [INFO] [SerpAPI] Claude: 192 articles
+2026-04-05 21:52:28,480 [INFO] [Play] Copilot: 10070 reviews
+2026-04-05 21:52:38,635 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/reviews/microsoft-copilot
+2026-04-05 21:52:38,727 [ERROR] not a 200 response: 403 for URL https://venturebeat.com/ai/microsoft-copilot-gets-12-big-updates-for-fall-including-new-ai-assistant
+2026-04-05 21:52:43,551 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:52:43,552 [ERROR] empty HTML tree: None
+2026-04-05 21:52:43,552 [WARNING] discarding data: None
+2026-04-05 21:52:47,889 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/articles/struggling-to-keep-up-with-microsofts-copilot-changes-lets-break-it-down
+2026-04-05 21:52:50,705 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/explainers/what-is-microsoft-copilot
+2026-04-05 21:53:18,393 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/picks/the-best-ai-chatbots
+2026-04-05 21:53:18,740 [ERROR] not a 200 response: 403 for URL https://www.bloomberg.com/news/articles/2025-07-16/microsoft-s-copilot-challenge-900-million-chatgpt-downloads
+2026-04-05 21:53:22,405 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/opinions/microsoft-promised-ai-magic-with-copilot-plus-pcs-after-testing-one-for
+2026-04-05 21:53:24,465 [ERROR] not a 200 response: 403 for URL https://www.armyupress.army.mil/Journals/Military-Review/Online-Exclusive/2025-OLE/Modernizing-Military-Decision-Making/
+2026-04-05 21:53:31,514 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/opinions/wwdc-2025-apple-intelligence-is-behind-google-microsoft
+2026-04-05 21:53:37,964 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/news/microsoft-build-2025-musks-grok-ai-comes-to-azure-why-am-i-not-surprised
+2026-04-05 21:53:38,607 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/picks/the-best-copilot-plus-laptops
+2026-04-05 21:53:39,963 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/reviews/microsoft-surface-laptop-2025-13-inch
+2026-04-05 21:53:40,645 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/reviews/microsoft-windows-11
+2026-04-05 21:53:41,940 [ERROR] not a 200 response: 403 for URL https://www.business-standard.com/technology/tech-news/microsoft-brings-copilot-ai-inside-samsung-2025-tvs-monitors-details-125082800930_1.html
+2026-04-05 21:53:46,247 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:53:46,248 [ERROR] empty HTML tree: None
+2026-04-05 21:53:46,248 [WARNING] discarding data: None
+2026-04-05 21:53:49,318 [ERROR] not a 200 response: 403 for URL https://www.forbes.com/sites/paultassi/2025/04/06/quake-ii-review-microsoft-ai-co-pilot-edition-a-modern-tragedy/
+2026-04-05 21:53:54,270 [WARNING] discarding data: None
+2026-04-05 21:54:07,023 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:54:07,024 [ERROR] empty HTML tree: None
+2026-04-05 21:54:07,024 [WARNING] discarding data: None
+2026-04-05 21:54:42,531 [WARNING] Retrying (Retry(total=1, connect=0, read=None, redirect=2, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)")': /technology/2025/03/26/best-ai-email-assistant/
+2026-04-05 21:55:42,587 [WARNING] Retrying (Retry(total=0, connect=0, read=None, redirect=2, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)")': /technology/2025/03/26/best-ai-email-assistant/
+2026-04-05 21:56:12,769 [ERROR] download error: https://www.washingtonpost.com/technology/2025/03/26/best-ai-email-assistant/ HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Max retries exceeded with url: /technology/2025/03/26/best-ai-email-assistant/ (Caused by ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)"))
+2026-04-05 21:56:22,394 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:56:22,394 [ERROR] empty HTML tree: None
+2026-04-05 21:56:22,394 [WARNING] discarding data: None
+2026-04-05 21:56:27,550 [WARNING] discarding data: None
+2026-04-05 21:56:31,785 [WARNING] discarding data: None
+2026-04-05 21:56:32,291 [INFO] Redirecting https://www.nature.com/articles/s41598-025-99268-2 -> https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41598-025-99268-2
+2026-04-05 21:56:32,714 [INFO] Redirecting https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41598-025-99268-2 -> https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41598-025-99268-2&code=8a4ecc6c-b314-4bfb-a196-80cb3254a4ca
+2026-04-05 21:56:33,128 [ERROR] download error: https://www.nature.com/articles/s41598-025-99268-2 HTTPSConnectionPool(host='idp.nature.com', port=443): Max retries exceeded with url: https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41598-025-99268-2&code=8a4ecc6c-b314-4bfb-a196-80cb3254a4ca (Caused by ResponseError('too many redirects'))
+2026-04-05 21:56:50,248 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:56:50,249 [ERROR] empty HTML tree: None
+2026-04-05 21:56:50,249 [WARNING] discarding data: None
+2026-04-05 21:56:50,344 [ERROR] not a 200 response: 401 for URL https://www.wsj.com/tech/personal-tech/ai-chatbots-chatgpt-gemini-copilot-perplexity-claude-f9e40d26?gaa_at=eafs&gaa_n=AWEtsqdz_FjzanQLpFrtskH7YFaoPBy5_VU-rcMF78FU_aibalMaH74wLMFl&gaa_ts=69d26d8d&gaa_sig=w8OXq3uYbgdsCZUw4sgQzgP2AcU0fysa0acyhOMTJ3PrI7-1Kc9Q-6Q9LGRkXRtj0V3eoN0-XgSbIO850JVyfw%3D%3D
+2026-04-05 21:56:57,332 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/comparisons/chatgpt-vs-gemini-which-ai-chatbot-is-actually-smarter
+2026-04-05 21:57:02,110 [INFO] Redirecting https://www.nature.com/articles/s41598-025-22437-w -> https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41598-025-22437-w
+2026-04-05 21:57:02,491 [INFO] Redirecting https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41598-025-22437-w -> https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41598-025-22437-w&code=78535afd-3f28-4654-8534-24f08b4a194c
+2026-04-05 21:57:02,952 [ERROR] download error: https://www.nature.com/articles/s41598-025-22437-w HTTPSConnectionPool(host='idp.nature.com', port=443): Max retries exceeded with url: https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41598-025-22437-w&code=78535afd-3f28-4654-8534-24f08b4a194c (Caused by ResponseError('too many redirects'))
+2026-04-05 21:57:35,764 [WARNING] Retrying (Retry(total=1, connect=0, read=None, redirect=2, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)")': /technology/2025/06/04/ai-summarizers-analysis-test-documents-books/
+2026-04-05 21:58:35,838 [WARNING] Retrying (Retry(total=0, connect=0, read=None, redirect=2, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)")': /technology/2025/06/04/ai-summarizers-analysis-test-documents-books/
+2026-04-05 21:58:53,960 [ERROR] download error: https://www.washingtonpost.com/technology/2025/06/04/ai-summarizers-analysis-test-documents-books/ HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Max retries exceeded with url: /technology/2025/06/04/ai-summarizers-analysis-test-documents-books/ (Caused by ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)"))
+2026-04-05 21:59:05,547 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:59:05,547 [ERROR] empty HTML tree: None
+2026-04-05 21:59:05,548 [WARNING] discarding data: None
+2026-04-05 21:59:09,040 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:59:09,041 [ERROR] empty HTML tree: None
+2026-04-05 21:59:09,041 [WARNING] discarding data: None
+2026-04-05 21:59:10,003 [ERROR] not a 200 response: 403 for URL https://www.augustman.com/my/gear/tech/microsoft-copilot-vs-chatgpt-app-ai-chatbots-comparison/
+2026-04-05 21:59:10,637 [ERROR] not a 200 response: 403 for URL https://www.pcguide.com/ai/chatgpt-vs-bing-chat/
+2026-04-05 21:59:11,278 [ERROR] not a 200 response: 403 for URL https://indianexpress.com/article/technology/artificial-intelligence/microsoft-new-copilot-app-chatgpt-free-compared-9084642/
+2026-04-05 21:59:15,459 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:59:15,459 [ERROR] empty HTML tree: None
+2026-04-05 21:59:15,459 [WARNING] discarding data: None
+2026-04-05 21:59:17,500 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/articles/google-translate-vs-chatgpt-which-is-the-best-language-translator
+2026-04-05 21:59:29,293 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 21:59:29,293 [ERROR] empty HTML tree: None
+2026-04-05 21:59:29,293 [WARNING] discarding data: None
+2026-04-05 21:59:29,309 [ERROR] not a 200 response: 403 for URL https://www.pcguide.com/ai/google-bard-vs-grok-ai-ai-chatbot-comparison/
+2026-04-05 21:59:31,088 [INFO] [SerpAPI] Copilot: 116 articles
+2026-04-05 22:02:10,713 [INFO] [Play] Perplexity: 10038 reviews
+2026-04-05 22:02:15,820 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/reviews/perplexity
+2026-04-05 22:02:18,510 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 22:02:18,510 [ERROR] empty HTML tree: None
+2026-04-05 22:02:18,510 [WARNING] discarding data: None
+2026-04-05 22:02:21,211 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 22:02:21,211 [ERROR] empty HTML tree: None
+2026-04-05 22:02:21,212 [WARNING] discarding data: None
+2026-04-05 22:02:23,004 [ERROR] not a 200 response: 403 for URL https://www.forbes.com/sites/zakdoffman/2025/10/09/perplexity-comet-vs-google-chrome---should-you-switch-to-an-ai-browser/
+2026-04-05 22:02:26,066 [ERROR] not a 200 response: 403 for URL https://www.theneurondaily.com/p/our-honest-review-of-perplexity-comet
+2026-04-05 22:02:26,435 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 22:02:26,435 [ERROR] empty HTML tree: None
+2026-04-05 22:02:26,435 [WARNING] discarding data: None
+2026-04-05 22:03:13,397 [ERROR] not a 200 response: 403 for URL https://venturebeat.com/ai/perplexitys-new-ai-agent-wants-to-replace-your-email-habits-for-usd200-per
+2026-04-05 22:03:15,401 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/news/perplexity-tests-ai-browser-comet-with-select-windows-users
+2026-04-05 22:03:18,030 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/opinions/i-switched-to-perplexitys-ai-comet-browser-for-a-week-is-it-the-future
+2026-04-05 22:03:26,828 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/news/amazon-sends-perplexity-a-cease-and-desist-over-its-ai-agents-shopping
+2026-04-05 22:03:27,325 [INFO] Redirecting https://www.nature.com/articles/s41746-025-01543-z -> https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41746-025-01543-z
+2026-04-05 22:03:27,690 [INFO] Redirecting https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41746-025-01543-z -> https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41746-025-01543-z&code=1d4b9483-696b-40e8-92d7-b28f5782b644
+2026-04-05 22:03:28,061 [ERROR] download error: https://www.nature.com/articles/s41746-025-01543-z HTTPSConnectionPool(host='idp.nature.com', port=443): Max retries exceeded with url: https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41746-025-01543-z&code=1d4b9483-696b-40e8-92d7-b28f5782b644 (Caused by ResponseError('too many redirects'))
+2026-04-05 22:03:30,980 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/picks/the-best-ai-search-engines
+2026-04-05 22:03:57,780 [WARNING] Retrying (Retry(total=1, connect=0, read=None, redirect=2, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)")': /technology/2025/08/27/ai-search-best-answers-facts/
+2026-04-05 22:04:57,911 [WARNING] Retrying (Retry(total=0, connect=0, read=None, redirect=2, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)")': /technology/2025/08/27/ai-search-best-answers-facts/
+2026-04-05 22:05:17,376 [ERROR] download error: https://www.washingtonpost.com/technology/2025/08/27/ai-search-best-answers-facts/ HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Max retries exceeded with url: /technology/2025/08/27/ai-search-best-answers-facts/ (Caused by ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)"))
+2026-04-05 22:05:29,407 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/picks/the-best-ai-chatbots
+2026-04-05 22:05:34,327 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 22:05:34,327 [ERROR] empty HTML tree: None
+2026-04-05 22:05:34,327 [WARNING] discarding data: None
+2026-04-05 22:05:42,036 [INFO] Redirecting https://m.economictimes.com/tech/artificial-intelligence/chatgpt-faced-tough-competition-from-claude-gemini-perplexity-in-2025-cloudflare/articleshow/125999244.cms -> https://economictimes.indiatimes.com/tech/artificial-intelligence/chatgpt-faced-tough-competition-from-claude-gemini-perplexity-in-2025-cloudflare/articleshow/125999244.cms?from=mdr
+2026-04-05 22:05:59,131 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 22:05:59,131 [ERROR] empty HTML tree: None
+2026-04-05 22:05:59,131 [WARNING] discarding data: None
+2026-04-05 22:05:59,714 [ERROR] not a 200 response: 403 for URL https://indianexpress.com/article/technology/artificial-intelligence/best-ai-subscription-plans-chatgpt-perplexity-gemini-claude-grok-10200498/
+2026-04-05 22:06:05,986 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 22:06:05,986 [ERROR] empty HTML tree: None
+2026-04-05 22:06:05,986 [WARNING] discarding data: None
+2026-04-05 22:06:24,315 [ERROR] not a 200 response: 403 for URL https://www.mensjournal.com/entertainment/chatgpt-atlas-vs-perplexity-comet-ai-web-browser-reviews
+2026-04-05 22:06:31,292 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/how-to/testing-deep-research-chatgpt-google-gemini-perplexity-grok-which-is-best
+2026-04-05 22:06:44,491 [ERROR] not a 200 response: 401 for URL https://www.wsj.com/tech/personal-tech/ai-browsers-atlas-gemini-comet-dia-0d16c0a7?gaa_at=eafs&gaa_n=AWEtsqeuJ7D2znXat3MbbCHMM_R7s1yoxoUEOu_XAiawunZz88U4tBJzSuUz&gaa_ts=69d26fd6&gaa_sig=TiB9q10P7SSWJUyqfHtlo6447rPAG4UkmgK3ZLwD52c6DKOtohUc5L6I-0Kp57aFwW0rZrZmslGD03MneMNr9Q%3D%3D
+2026-04-05 22:06:51,174 [ERROR] not a 200 response: 403 for URL https://www.fastcompany.com/91442335/ai-browsers-open-web-amazon-perplexity
+2026-04-05 22:07:01,566 [ERROR] not a 200 response: 403 for URL https://www.nytimes.com/2025/12/05/technology/new-york-times-perplexity-ai-lawsuit.html
+2026-04-05 22:07:03,108 [ERROR] not a 200 response: 403 for URL https://www.fastcompany.com/91355910/perplexitys-new-ai-features-are-a-game-changer-heres-how-to-make-the-most-of-them
+2026-04-05 22:07:14,148 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 22:07:14,148 [ERROR] empty HTML tree: None
+2026-04-05 22:07:14,148 [WARNING] discarding data: None
+2026-04-05 22:07:24,079 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 22:07:24,079 [ERROR] empty HTML tree: None
+2026-04-05 22:07:24,079 [WARNING] discarding data: None
+2026-04-05 22:07:24,172 [INFO] Redirecting https://m.economictimes.com/news/new-updates/perplexity-how-31-year-old-indian-founder-is-trying-to-shake-chatgpt-googles-gemini-ai-dominance/articleshow/122761075.cms -> https://economictimes.indiatimes.com/news/new-updates/perplexity-how-31-year-old-indian-founder-is-trying-to-shake-chatgpt-googles-gemini-ai-dominance/articleshow/122761075.cms?from=mdr
+2026-04-05 22:07:24,985 [ERROR] not a 200 response: 403 for URL https://247wallst.com/investing/2026/01/19/chatgpt-vs-grok-vs-perplexity-heres-what-ai-models-actually-predict-for-xrp-price-in-2026/
+2026-04-05 22:07:35,068 [ERROR] not a 200 response: 403 for URL https://indianexpress.com/article/technology/best-free-ai-plans-for-2025-chatgpt-gemini-claude-perplexity-grok-10204516/
+2026-04-05 22:07:41,945 [ERROR] not a 200 response: 403 for URL https://www.financialexpress.com/life/technology-chatgpt-perplexity-to-gemini-10-things-you-should-never-tell-ai-chatbots-4129245/
+2026-04-05 22:07:45,267 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 22:07:45,267 [ERROR] empty HTML tree: None
+2026-04-05 22:07:45,267 [WARNING] discarding data: None
+2026-04-05 22:07:45,993 [WARNING] discarding data: None
+2026-04-05 22:07:51,972 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 22:07:51,972 [ERROR] empty HTML tree: None
+2026-04-05 22:07:51,972 [WARNING] discarding data: None
+2026-04-05 22:07:52,550 [ERROR] not a 200 response: 403 for URL https://indianexpress.com/article/technology/artificial-intelligence/why-amazon-block-perplexity-ai-agent-online-store-10347320/
+2026-04-05 22:07:54,003 [ERROR] not a 200 response: 403 for URL https://www.financialexpress.com/life/technology-how-to-get-google-gemini-pro-chatgpt-go-and-perplexity-pro-for-free-all-current-offers-explained-4095072/
+2026-04-05 22:07:58,086 [ERROR] not a 200 response: 403 for URL https://www.financialexpress.com/life/technology-free-perplexity-pro-from-airtel-is-misleading-worse-than-free-chatgpt-says-developer-heres-whynbsp-3937332/
+2026-04-05 22:08:01,628 [INFO] [SerpAPI] Perplexity: 151 articles
+2026-04-05 22:10:17,732 [INFO] [Play] DeepSeek: 10074 reviews
+2026-04-05 22:10:26,385 [INFO] Redirecting https://www.nature.com/articles/d41586-025-03015-6 -> https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fd41586-025-03015-6
+2026-04-05 22:10:26,854 [INFO] Redirecting https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fd41586-025-03015-6 -> https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fd41586-025-03015-6&code=70f3b3bc-f83a-43f7-b2dc-4c0b8a697822
+2026-04-05 22:10:27,203 [ERROR] download error: https://www.nature.com/articles/d41586-025-03015-6 HTTPSConnectionPool(host='idp.nature.com', port=443): Max retries exceeded with url: https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fd41586-025-03015-6&code=70f3b3bc-f83a-43f7-b2dc-4c0b8a697822 (Caused by ResponseError('too many redirects'))
+2026-04-05 22:10:36,283 [ERROR] not a 200 response: 403 for URL https://www.budd.senate.gov/2025/08/04/sen-budd-senate-colleagues-urge-secretary-lutnick-to-probe-deepseek-ais-connections-to-chinese-military-intelligence/
+2026-04-05 22:10:38,734 [ERROR] not a 200 response: 401 for URL https://www.reuters.com/world/asia-pacific/robot-dogs-ai-drone-swarms-how-china-could-use-deepseek-an-era-war-2025-10-27/
+2026-04-05 22:10:41,839 [ERROR] not a 200 response: 403 for URL https://www.bloomberg.com/news/articles/2025-08-06/how-deepseek-and-open-source-ai-models-are-disrupting-big-tech
+2026-04-05 22:10:49,024 [INFO] Redirecting https://www.nature.com/articles/s41586-025-09422-z -> https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41586-025-09422-z
+2026-04-05 22:10:49,398 [INFO] Redirecting https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41586-025-09422-z -> https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41586-025-09422-z&code=a21803a1-9d63-44b3-804f-ffdd0424eac5
+2026-04-05 22:10:50,040 [ERROR] download error: https://www.nature.com/articles/s41586-025-09422-z HTTPSConnectionPool(host='idp.nature.com', port=443): Max retries exceeded with url: https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41586-025-09422-z&code=a21803a1-9d63-44b3-804f-ffdd0424eac5 (Caused by ResponseError('too many redirects'))
+2026-04-05 22:10:58,031 [ERROR] not a 200 response: 403 for URL https://www.eurasiareview.com/05092025-deepseek-and-the-shifting-ai-landscape-in-china-and-the-us-analysis/
+2026-04-05 22:11:03,507 [ERROR] not a 200 response: 401 for URL https://www.reuters.com/sustainability/boards-policy-regulation/deepseek-faces-expulsion-app-stores-germany-2025-06-27/
+2026-04-05 22:11:04,581 [INFO] Redirecting https://www.nature.com/articles/d41586-025-02979-9 -> https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fd41586-025-02979-9
+2026-04-05 22:11:05,102 [INFO] Redirecting https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fd41586-025-02979-9 -> https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fd41586-025-02979-9&code=035a8744-6924-4fd8-a99e-6932aae25d3b
+2026-04-05 22:11:05,466 [ERROR] download error: https://www.nature.com/articles/d41586-025-02979-9 HTTPSConnectionPool(host='idp.nature.com', port=443): Max retries exceeded with url: https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fd41586-025-02979-9&code=035a8744-6924-4fd8-a99e-6932aae25d3b (Caused by ResponseError('too many redirects'))
+2026-04-05 22:11:16,881 [ERROR] not a 200 response: 403 for URL https://www.nytimes.com/2025/01/27/technology/deepseek-ai-chatbot-first-impressions.html
+2026-04-05 22:11:30,702 [ERROR] not a 200 response: 403 for URL https://www.forbes.com/sites/torconstantino/2025/02/04/4-warnings-about-deepseek-you-need-to-know-before-using-it/
+2026-04-05 22:11:31,473 [ERROR] not a 200 response: 403 for URL https://www.insideglobaltech.com/2025/02/18/u-s-federal-and-state-governments-moving-quickly-to-restrict-use-of-deepseek/
+2026-04-05 22:11:32,143 [ERROR] not a 200 response: 403 for URL https://www.nytimes.com/2025/01/27/technology/what-is-deepseek-china-ai.html
+2026-04-05 22:11:40,573 [ERROR] not a 200 response: 401 for URL https://www.reuters.com/technology/artificial-intelligence/white-house-evaluates-china-ai-app-deepseeks-affect-national-security-official-2025-01-28/
+2026-04-05 22:12:11,258 [WARNING] Retrying (Retry(total=1, connect=0, read=None, redirect=2, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)")': /technology/2025/01/28/deepseek-ai-app-test-hands-on/
+2026-04-05 22:13:11,301 [WARNING] Retrying (Retry(total=0, connect=0, read=None, redirect=2, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)")': /technology/2025/01/28/deepseek-ai-app-test-hands-on/
+2026-04-05 22:13:41,346 [ERROR] download error: https://www.washingtonpost.com/technology/2025/01/28/deepseek-ai-app-test-hands-on/ HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Max retries exceeded with url: /technology/2025/01/28/deepseek-ai-app-test-hands-on/ (Caused by ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)"))
+2026-04-05 22:14:00,498 [ERROR] not a 200 response: 403 for URL https://www.nytimes.com/2025/01/28/business/economy/deepseek-china-us-chip-controls.html
+2026-04-05 22:14:03,748 [ERROR] not a 200 response: 403 for URL https://www.nytimes.com/2025/03/18/business/china-government-deepseek.html
+2026-04-05 22:14:09,830 [ERROR] not a 200 response: 401 for URL https://www.reuters.com/technology/artificial-intelligence/high-flyer-ai-quant-fund-behind-chinas-deepseek-2025-01-29/
+2026-04-05 22:14:10,511 [ERROR] not a 200 response: 403 for URL https://www.nytimes.com/2025/01/29/technology/deepseek-ai-startups-venture-capital.html
+2026-04-05 22:14:20,322 [ERROR] not a 200 response: 403 for URL https://idahobusinessreview.com/2025/01/29/china-ai-models-deepseek-openai/
+2026-04-05 22:14:44,835 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 22:14:44,836 [ERROR] empty HTML tree: None
+2026-04-05 22:14:44,836 [WARNING] discarding data: None
+2026-04-05 22:14:45,436 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/comparisons/chatgpt-vs-deepseek-after-testing-both-the-winner-is-clear
+2026-04-05 22:14:47,440 [INFO] Redirecting https://www.nature.com/articles/s41598-025-31874-6 -> https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41598-025-31874-6
+2026-04-05 22:14:47,874 [INFO] Redirecting https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41598-025-31874-6 -> https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41598-025-31874-6&code=8c983106-982b-4457-a0f0-ffd8052ade5e
+2026-04-05 22:14:48,230 [ERROR] download error: https://www.nature.com/articles/s41598-025-31874-6 HTTPSConnectionPool(host='idp.nature.com', port=443): Max retries exceeded with url: https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41598-025-31874-6&code=8c983106-982b-4457-a0f0-ffd8052ade5e (Caused by ResponseError('too many redirects'))
+2026-04-05 22:14:53,148 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 22:14:53,148 [ERROR] empty HTML tree: None
+2026-04-05 22:14:53,148 [WARNING] discarding data: None
+2026-04-05 22:14:55,203 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 22:14:55,203 [ERROR] empty HTML tree: None
+2026-04-05 22:14:55,203 [WARNING] discarding data: None
+2026-04-05 22:14:55,507 [ERROR] not a 200 response: 403 for URL https://sundayguardianlive.com/tech-news/deepseek-vs-chatgpt-which-ai-tool-is-better-for-coding-content-speed-cost-everyday-use-in-2026-178292/
+2026-04-05 22:15:06,110 [INFO] Redirecting https://www.nature.com/articles/s41598-025-27722-2 -> https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41598-025-27722-2
+2026-04-05 22:15:06,482 [INFO] Redirecting https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41598-025-27722-2 -> https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41598-025-27722-2&code=d2826d04-6f1b-437f-8b79-ad7e4c90be1b
+2026-04-05 22:15:06,849 [ERROR] download error: https://www.nature.com/articles/s41598-025-27722-2 HTTPSConnectionPool(host='idp.nature.com', port=443): Max retries exceeded with url: https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41598-025-27722-2&code=d2826d04-6f1b-437f-8b79-ad7e4c90be1b (Caused by ResponseError('too many redirects'))
+2026-04-05 22:15:11,377 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 22:15:11,378 [ERROR] empty HTML tree: None
+2026-04-05 22:15:11,378 [WARNING] discarding data: None
+2026-04-05 22:15:12,455 [INFO] Redirecting https://www.nature.com/articles/s41598-025-08601-2 -> https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41598-025-08601-2
+2026-04-05 22:15:12,803 [INFO] Redirecting https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41598-025-08601-2 -> https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41598-025-08601-2&code=37bf33eb-0090-4148-b192-51e182920ab5
+2026-04-05 22:15:13,272 [ERROR] download error: https://www.nature.com/articles/s41598-025-08601-2 HTTPSConnectionPool(host='idp.nature.com', port=443): Max retries exceeded with url: https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41598-025-08601-2&code=37bf33eb-0090-4148-b192-51e182920ab5 (Caused by ResponseError('too many redirects'))
+2026-04-05 22:15:22,424 [INFO] Redirecting https://m.economictimes.com/news/international/us/which-ai-chatbot-collects-the-least-data-heres-a-report-comparing-chatgpt-copilot-gemini-deepseek-qwen/articleshow/125466004.cms -> https://economictimes.indiatimes.com/news/international/us/which-ai-chatbot-collects-the-least-data-heres-a-report-comparing-chatgpt-copilot-gemini-deepseek-qwen/articleshow/125466004.cms?from=mdr
+2026-04-05 22:15:39,583 [ERROR] not a 200 response: 403 for URL https://www.forbes.com/sites/aytekintank/2025/02/11/chatgpt-deepseek-and-the-ai-race-which-model-is-right-for-you-in-2025/
+2026-04-05 22:15:47,265 [ERROR] not a 200 response: 401 for URL https://www.wsj.com/tech/personal-tech/chatgpt-claude-deepseek-ai-features-compared-c5e1483c?gaa_at=eafs&gaa_n=AWEtsqf6nJGvAU5gJq9boaTwMVIhDsLWgYpxTqxZZlGoG97Jlh-G-bknaHcc&gaa_ts=69d271d7&gaa_sig=pxY_CKPKpHyuiSGpGm1KgA0blioYBWxIssJ64MbG13vSYA19XenT-I7i1VnbdWn_45vCzMJw1g_Af45aAhmN_w%3D%3D
+2026-04-05 22:16:35,611 [ERROR] not a 200 response: 403 for URL https://venturebeat.com/ai/calm-down-deepseek-r1-is-great-but-chatgpts-product-advantage-is-far-from-over
+2026-04-05 22:16:47,935 [ERROR] not a 200 response: 403 for URL https://www.forbes.com/sites/maryroeloffs/2025/01/27/what-is-deepseek-new-chinese-ai-startup-rivals-openai-and-claims-its-far-cheaper/
+2026-04-05 22:16:55,167 [ERROR] not a 200 response: 403 for URL https://allaboutcookies.org/deepseek-data-privacy-concerns
+2026-04-05 22:16:56,470 [ERROR] not a 200 response: 403 for URL https://www.firstpost.com/explainers/deepseek-chatgpt-gemini-copilot-most-effective-ai-chatbot-13857135.html
+2026-04-05 22:16:59,112 [ERROR] not a 200 response: 403 for URL https://www.fastcompany.com/91293260/which-ai-assistant-should-you-use
+2026-04-05 22:17:04,286 [INFO] Redirecting https://m.economictimes.com/news/international/us/ai-battle-begins-deepseek-vs-chatgpt-find-out-who-wins/articleshow/117610291.cms -> https://economictimes.indiatimes.com/news/international/us/ai-battle-begins-deepseek-vs-chatgpt-find-out-who-wins/articleshow/117610291.cms?from=mdr
+2026-04-05 22:17:06,702 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 22:17:06,702 [ERROR] empty HTML tree: None
+2026-04-05 22:17:06,702 [WARNING] discarding data: None
+2026-04-05 22:17:09,414 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 22:17:09,414 [ERROR] empty HTML tree: None
+2026-04-05 22:17:09,414 [WARNING] discarding data: None
+2026-04-05 22:17:10,681 [INFO] Redirecting https://www.yahoo.com/tech/tested-chatgpt-vs-deepseek-10-051500671.html -> https://tech.yahoo.com/tested-chatgpt-vs-deepseek-10-051500671.html
+2026-04-05 22:17:11,445 [INFO] Redirecting https://tech.yahoo.com/tested-chatgpt-vs-deepseek-10-051500671.html -> https://tech.yahoo.com/ai/articles/tested-chatgpt-vs-deepseek-10-051500671.html
+2026-04-05 22:17:12,774 [INFO] Redirecting https://www.yahoo.com/tech/deepseek-vs-chatgpt-heres-critics-153000568.html -> https://tech.yahoo.com/deepseek-vs-chatgpt-heres-critics-153000568.html
+2026-04-05 22:17:13,189 [INFO] Redirecting https://tech.yahoo.com/deepseek-vs-chatgpt-heres-critics-153000568.html -> https://tech.yahoo.com/ai/articles/deepseek-vs-chatgpt-heres-critics-153000568.html
+2026-04-05 22:17:29,234 [INFO] [SerpAPI] DeepSeek: 171 articles
+2026-04-05 22:20:05,648 [INFO] [Play] Grok: 10003 reviews
+2026-04-05 22:20:15,986 [INFO] Redirecting https://www.cnn.com/2025/08/08/politics/grok-ai-unhinged-nsa-parking-lot-video -> https://edition.cnn.com/2025/08/08/politics/grok-ai-unhinged-nsa-parking-lot-video
+2026-04-05 22:20:22,072 [ERROR] not a 200 response: 403 for URL https://www.nytimes.com/2025/05/16/technology/xai-elon-musk-south-africa.html
+2026-04-05 22:20:27,405 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/news/microsoft-build-2025-musks-grok-ai-comes-to-azure-why-am-i-not-surprised
+2026-04-05 22:20:44,460 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 22:20:44,460 [ERROR] empty HTML tree: None
+2026-04-05 22:20:44,460 [WARNING] discarding data: None
+2026-04-05 22:20:46,409 [ERROR] not a 200 response: 401 for URL https://www.reuters.com/business/musks-xai-updates-grok-chatbot-after-white-genocide-comments-2025-05-17/
+2026-04-05 22:20:54,211 [ERROR] not a 200 response: 401 for URL https://www.reuters.com/sustainability/boards-policy-regulation/musks-doge-expanding-his-grok-ai-us-government-raising-conflict-concerns-2025-05-23/
+2026-04-05 22:21:05,473 [ERROR] not a 200 response: 403 for URL https://venturebeat.com/ai/elon-musks-xai-tries-to-explain-groks-south-african-race-relations-freakout-the-other-day
+2026-04-05 22:21:07,381 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/news/grok-was-briefly-instructed-not-to-say-musk-trump-spread-misinformation
+2026-04-05 22:21:18,639 [WARNING] discarding data: None
+2026-04-05 22:21:21,886 [ERROR] not a 200 response: 403 for URL https://factcheck.afp.com/doc.afp.com.39798G2
+2026-04-05 22:21:23,594 [ERROR] not a 200 response: 403 for URL https://www.japantimes.co.jp/business/2025/07/10/tech/europe-musk-xai-grok/
+2026-04-05 22:21:32,802 [ERROR] not a 200 response: 403 for URL https://indianexpress.com/article/technology/artificial-intelligence/grok-3-review-elon-musk-chatgpt-ai-model-9848064/
+2026-04-05 22:21:33,448 [ERROR] not a 200 response: 403 for URL https://www.nytimes.com/2025/10/06/technology/elon-musk-grok-sexy-chatbot.html
+2026-04-05 22:21:36,246 [ERROR] not a 200 response: 403 for URL https://orbitaltoday.com/2025/06/25/teslas-new-optimus-v3-robot-isnt-just-smart-its-talking-now-with-grok-ai/
+2026-04-05 22:21:38,654 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 22:21:38,654 [ERROR] empty HTML tree: None
+2026-04-05 22:21:38,655 [WARNING] discarding data: None
+2026-04-05 22:21:42,184 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 22:21:42,184 [ERROR] empty HTML tree: None
+2026-04-05 22:21:42,184 [WARNING] discarding data: None
+2026-04-05 22:21:51,802 [ERROR] not a 200 response: 403 for URL https://hackernoon.com/google-gemini-vs-anthropic-claude-vs-openai-chatgpt-vs-xai-grok-the-ultimate-comparison
+2026-04-05 22:21:56,806 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 22:21:56,807 [ERROR] empty HTML tree: None
+2026-04-05 22:21:56,807 [WARNING] discarding data: None
+2026-04-05 22:21:57,632 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/how-to/testing-deep-research-chatgpt-google-gemini-perplexity-grok-which-is-best
+2026-04-05 22:22:01,169 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 22:22:01,170 [ERROR] empty HTML tree: None
+2026-04-05 22:22:01,170 [WARNING] discarding data: None
+2026-04-05 22:22:04,582 [ERROR] not a 200 response: 403 for URL https://www.gadgets360.com/ai/features/grok-4-1-vs-chatgpt-5-1-comparison-features-verdict-9662136
+2026-04-05 22:22:07,762 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 22:22:07,763 [ERROR] empty HTML tree: None
+2026-04-05 22:22:07,763 [WARNING] discarding data: None
+2026-04-05 22:22:11,685 [INFO] Redirecting https://www.nature.com/articles/s41598-025-08601-2 -> https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41598-025-08601-2
+2026-04-05 22:22:12,283 [INFO] Redirecting https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41598-025-08601-2 -> https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41598-025-08601-2&code=d87868b2-04c3-433a-b36f-0bfa83b1ca99
+2026-04-05 22:22:12,724 [ERROR] download error: https://www.nature.com/articles/s41598-025-08601-2 HTTPSConnectionPool(host='idp.nature.com', port=443): Max retries exceeded with url: https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41598-025-08601-2&code=d87868b2-04c3-433a-b36f-0bfa83b1ca99 (Caused by ResponseError('too many redirects'))
+2026-04-05 22:22:16,447 [ERROR] not a 200 response: 403 for URL https://www.ndtvprofit.com/technology/chatgpt-and-grok-comparison-which-is-better-9082544
+2026-04-05 22:22:21,194 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 22:22:21,194 [ERROR] empty HTML tree: None
+2026-04-05 22:22:21,195 [WARNING] discarding data: None
+2026-04-05 22:22:22,368 [ERROR] not a 200 response: 403 for URL https://www.pcguide.com/news/report-shows-chatgpt-is-more-likely-to-repeat-false-information-compared-to-versus-grok-copilot-and-more/
+2026-04-05 22:22:26,691 [ERROR] not a 200 response: 403 for URL https://indianexpress.com/article/technology/artificial-intelligence/best-ai-subscription-plans-chatgpt-perplexity-gemini-claude-grok-10200498/
+2026-04-05 22:22:30,556 [ERROR] not a 200 response: 403 for URL https://indianexpress.com/article/technology/best-free-ai-plans-for-2025-chatgpt-gemini-claude-perplexity-grok-10204516/
+2026-04-05 22:22:34,572 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 22:22:34,573 [ERROR] empty HTML tree: None
+2026-04-05 22:22:34,573 [WARNING] discarding data: None
+2026-04-05 22:22:55,162 [ERROR] not a 200 response: 403 for URL https://www.pcguide.com/ai/chatgpt-vs-grok-ai/
+2026-04-05 22:22:56,895 [ERROR] not a 200 response: 403 for URL https://www.pcguide.com/ai/google-bard-vs-grok-ai-ai-chatbot-comparison/
+2026-04-05 22:22:57,986 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 22:22:57,987 [ERROR] empty HTML tree: None
+2026-04-05 22:22:57,987 [WARNING] discarding data: None
+2026-04-05 22:22:58,776 [ERROR] not a 200 response: 403 for URL https://www.pcguide.com/ai/bing-chat-vs-grok-ai/
+2026-04-05 22:23:00,615 [ERROR] not a 200 response: 403 for URL https://www.pcguide.com/ai/compare/grok-vs-claude/
+2026-04-05 22:23:05,526 [ERROR] not a 200 response: 403 for URL https://www.pcguide.com/ai/xai-grok-vs-amazon-olympus-ai/
+2026-04-05 22:23:06,231 [ERROR] not a 200 response: 403 for URL https://www.augustman.com/th/gear/tech/chatgpt-vs-grok-ai-chatbot-by-elon-musk/
+2026-04-05 22:23:08,099 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 22:23:08,099 [ERROR] empty HTML tree: None
+2026-04-05 22:23:08,099 [WARNING] discarding data: None
+2026-04-05 22:23:11,323 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 22:23:11,323 [ERROR] empty HTML tree: None
+2026-04-05 22:23:11,323 [WARNING] discarding data: None
+2026-04-05 22:23:14,590 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 22:23:14,590 [ERROR] empty HTML tree: None
+2026-04-05 22:23:14,590 [WARNING] discarding data: None
+2026-04-05 22:23:18,904 [ERROR] not a 200 response: 403 for URL https://techmitra.in/chatgpt-vs-gemini-vs-grok-vs-perplexity-2025/
+2026-04-05 22:23:20,669 [INFO] [SerpAPI] Grok: 148 articles
+2026-04-05 22:23:22,824 [INFO] [Play] MetaAI: 0 reviews
+2026-04-05 22:24:14,198 [WARNING] Retrying (Retry(total=1, connect=0, read=None, redirect=2, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)")': /technology/2025/12/22/ai-privacy-settings-chatgpt-gemini-claude-copilot-meta/
+2026-04-05 22:25:14,270 [WARNING] Retrying (Retry(total=0, connect=0, read=None, redirect=2, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)")': /technology/2025/12/22/ai-privacy-settings-chatgpt-gemini-claude-copilot-meta/
+2026-04-05 22:25:44,333 [ERROR] download error: https://www.washingtonpost.com/technology/2025/12/22/ai-privacy-settings-chatgpt-gemini-claude-copilot-meta/ HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Max retries exceeded with url: /technology/2025/12/22/ai-privacy-settings-chatgpt-gemini-claude-copilot-meta/ (Caused by ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)"))
+2026-04-05 22:26:05,501 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/reviews/ray-ban-meta-gen-2
+2026-04-05 22:26:13,755 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/picks/the-best-smart-glasses
+2026-04-05 22:26:15,409 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/opinions/you-dont-need-ai-to-cook-sauce-but-meta-still-wants-you-to-try
+2026-04-05 22:26:22,178 [INFO] Redirecting https://www.nature.com/articles/s41746-025-01715-x -> https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41746-025-01715-x
+2026-04-05 22:26:22,605 [INFO] Redirecting https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41746-025-01715-x -> https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41746-025-01715-x&code=259b0407-05a5-49f4-bfa5-3b2398601f6c
+2026-04-05 22:26:22,963 [ERROR] download error: https://www.nature.com/articles/s41746-025-01715-x HTTPSConnectionPool(host='idp.nature.com', port=443): Max retries exceeded with url: https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41746-025-01715-x&code=259b0407-05a5-49f4-bfa5-3b2398601f6c (Caused by ResponseError('too many redirects'))
+2026-04-05 22:26:26,800 [ERROR] not a 200 response: 401 for URL https://www.reuters.com/sustainability/boards-policy-regulation/metas-148-billion-scale-ai-deal-latest-test-ai-partnerships-2025-06-13/
+2026-04-05 22:26:29,955 [INFO] Redirecting https://www.nature.com/articles/s41599-025-04787-y -> https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41599-025-04787-y
+2026-04-05 22:26:30,359 [INFO] Redirecting https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41599-025-04787-y -> https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41599-025-04787-y&code=0b6b359c-3d6e-4e71-afed-ae136693523a
+2026-04-05 22:26:30,775 [ERROR] download error: https://www.nature.com/articles/s41599-025-04787-y HTTPSConnectionPool(host='idp.nature.com', port=443): Max retries exceeded with url: https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41599-025-04787-y&code=0b6b359c-3d6e-4e71-afed-ae136693523a (Caused by ResponseError('too many redirects'))
+2026-04-05 22:26:40,897 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 22:26:40,897 [ERROR] empty HTML tree: None
+2026-04-05 22:26:40,897 [WARNING] discarding data: None
+2026-04-05 22:26:43,441 [ERROR] not a 200 response: 403 for URL https://next.reality.news/how-to/ray-ban-meta-review/
+2026-04-05 22:26:44,456 [INFO] Redirecting https://www.nature.com/articles/s41746-025-01543-z -> https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41746-025-01543-z
+2026-04-05 22:26:44,830 [INFO] Redirecting https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41746-025-01543-z -> https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41746-025-01543-z&code=831fe0e8-8a68-4518-99cd-8cca7f371ecc
+2026-04-05 22:26:45,436 [ERROR] download error: https://www.nature.com/articles/s41746-025-01543-z HTTPSConnectionPool(host='idp.nature.com', port=443): Max retries exceeded with url: https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41746-025-01543-z&code=831fe0e8-8a68-4518-99cd-8cca7f371ecc (Caused by ResponseError('too many redirects'))
+2026-04-05 22:26:56,846 [INFO] Redirecting https://www.nature.com/articles/s41746-025-01483-8 -> https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41746-025-01483-8
+2026-04-05 22:26:57,237 [INFO] Redirecting https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41746-025-01483-8 -> https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41746-025-01483-8&code=1e8224a2-5bac-44c2-9416-aecf63cd7910
+2026-04-05 22:26:57,627 [ERROR] download error: https://www.nature.com/articles/s41746-025-01483-8 HTTPSConnectionPool(host='idp.nature.com', port=443): Max retries exceeded with url: https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41746-025-01483-8&code=1e8224a2-5bac-44c2-9416-aecf63cd7910 (Caused by ResponseError('too many redirects'))
+2026-04-05 22:27:02,943 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/news/report-meta-to-add-displays-to-ray-ban-smart-glasses-in-2025
+2026-04-05 22:27:15,750 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 22:27:15,750 [ERROR] empty HTML tree: None
+2026-04-05 22:27:15,750 [WARNING] discarding data: None
+2026-04-05 22:27:16,083 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 22:27:16,084 [ERROR] empty HTML tree: None
+2026-04-05 22:27:16,084 [WARNING] discarding data: None
+2026-04-05 22:27:16,761 [ERROR] not a 200 response: 403 for URL https://247wallst.com/investing/2026/03/15/meta-has-virtually-no-ai-users-compared-to-openais-900m-says-big-technologys-kantrowitz/
+2026-04-05 22:27:17,438 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 22:27:17,438 [ERROR] empty HTML tree: None
+2026-04-05 22:27:17,438 [WARNING] discarding data: None
+2026-04-05 22:27:24,717 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 22:27:24,717 [ERROR] empty HTML tree: None
+2026-04-05 22:27:24,717 [WARNING] discarding data: None
+2026-04-05 22:27:31,025 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/comparisons/chatgpt-vs-gemini-which-ai-chatbot-is-actually-smarter
+2026-04-05 22:27:33,450 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 22:27:33,451 [ERROR] empty HTML tree: None
+2026-04-05 22:27:33,451 [WARNING] discarding data: None
+2026-04-05 22:27:34,709 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 22:27:34,710 [ERROR] empty HTML tree: None
+2026-04-05 22:27:34,710 [WARNING] discarding data: None
+2026-04-05 22:27:44,712 [ERROR] not a 200 response: 403 for URL https://www.forbes.com/sites/saibala/2025/03/31/meta-ai-has-one-big-advantage-over-chatgpt-and-others/
+2026-04-05 22:28:07,908 [WARNING] Retrying (Retry(total=1, connect=0, read=None, redirect=2, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)")': /technology/2025/06/04/ai-summarizers-analysis-test-documents-books/
+2026-04-05 22:28:56,033 [WARNING] Retrying (Retry(total=0, connect=0, read=None, redirect=2, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)")': /technology/2025/06/04/ai-summarizers-analysis-test-documents-books/
+2026-04-05 22:29:14,145 [ERROR] download error: https://www.washingtonpost.com/technology/2025/06/04/ai-summarizers-analysis-test-documents-books/ HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Max retries exceeded with url: /technology/2025/06/04/ai-summarizers-analysis-test-documents-books/ (Caused by ReadTimeoutError("HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=30)"))
+2026-04-05 22:29:34,608 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 22:29:34,608 [ERROR] empty HTML tree: None
+2026-04-05 22:29:34,608 [WARNING] discarding data: None
+2026-04-05 22:29:35,218 [ERROR] not a 200 response: 403 for URL https://www.theneurondaily.com/p/gemini-ultra-vs-chatgpt4
+2026-04-05 22:29:38,459 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 22:29:38,460 [ERROR] empty HTML tree: None
+2026-04-05 22:29:38,460 [WARNING] discarding data: None
+2026-04-05 22:29:40,734 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 22:29:40,734 [ERROR] empty HTML tree: None
+2026-04-05 22:29:40,734 [WARNING] discarding data: None
+2026-04-05 22:29:42,483 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 22:29:42,483 [ERROR] empty HTML tree: None
+2026-04-05 22:29:42,483 [WARNING] discarding data: None
+2026-04-05 22:29:44,813 [WARNING] discarding data: None
+2026-04-05 22:29:50,826 [ERROR] not a 200 response: 403 for URL https://dataconomy.com/2024/04/19/llama-3-benchmark-meta-ai-vs-chatgpt-vs-gemini/
+2026-04-05 22:29:54,459 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 22:29:54,460 [ERROR] empty HTML tree: None
+2026-04-05 22:29:54,460 [WARNING] discarding data: None
+2026-04-05 22:30:05,893 [ERROR] not a 200 response: 403 for URL https://www.pcguide.com/ai/bing-chat-vs-grok-ai/
+2026-04-05 22:30:11,516 [INFO] [SerpAPI] MetaAI: 118 articles
+2026-04-05 22:30:13,654 [INFO] [Play] Mistral: 0 reviews
+2026-04-05 22:30:25,584 [INFO] Redirecting https://www.nature.com/articles/d41586-025-02979-9 -> https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fd41586-025-02979-9
+2026-04-05 22:30:26,110 [INFO] Redirecting https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fd41586-025-02979-9 -> https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fd41586-025-02979-9&code=02cd2481-ee7b-4977-8920-a323bb008aa4
+2026-04-05 22:30:26,456 [ERROR] download error: https://www.nature.com/articles/d41586-025-02979-9 HTTPSConnectionPool(host='idp.nature.com', port=443): Max retries exceeded with url: https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fd41586-025-02979-9&code=02cd2481-ee7b-4977-8920-a323bb008aa4 (Caused by ResponseError('too many redirects'))
+2026-04-05 22:31:08,247 [WARNING] Retrying (Retry(total=1, connect=0, read=None, redirect=2, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='www.mckinsey.com', port=443): Read timed out. (read timeout=30)")': /capabilities/quantumblack/our-insights/seizing-the-agentic-ai-advantage
+2026-04-05 22:32:09,277 [WARNING] Retrying (Retry(total=0, connect=0, read=None, redirect=2, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='www.mckinsey.com', port=443): Read timed out. (read timeout=30)")': /capabilities/quantumblack/our-insights/seizing-the-agentic-ai-advantage
+2026-04-05 22:32:39,339 [ERROR] download error: https://www.mckinsey.com/capabilities/quantumblack/our-insights/seizing-the-agentic-ai-advantage HTTPSConnectionPool(host='www.mckinsey.com', port=443): Max retries exceeded with url: /capabilities/quantumblack/our-insights/seizing-the-agentic-ai-advantage (Caused by ReadTimeoutError("HTTPSConnectionPool(host='www.mckinsey.com', port=443): Read timed out. (read timeout=30)"))
+2026-04-05 22:32:51,408 [INFO] Redirecting https://www.nature.com/articles/s41467-025-62058-5 -> https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41467-025-62058-5
+2026-04-05 22:32:51,919 [INFO] Redirecting https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41467-025-62058-5 -> https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41467-025-62058-5&code=0213e50e-8fa1-4f16-8722-f683daac23f4
+2026-04-05 22:32:52,278 [ERROR] download error: https://www.nature.com/articles/s41467-025-62058-5 HTTPSConnectionPool(host='idp.nature.com', port=443): Max retries exceeded with url: https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41467-025-62058-5&code=0213e50e-8fa1-4f16-8722-f683daac23f4 (Caused by ResponseError('too many redirects'))
+2026-04-05 22:33:17,260 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 22:33:17,261 [ERROR] empty HTML tree: None
+2026-04-05 22:33:17,261 [WARNING] discarding data: None
+2026-04-05 22:33:20,660 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 22:33:20,660 [ERROR] empty HTML tree: None
+2026-04-05 22:33:20,660 [WARNING] discarding data: None
+2026-04-05 22:33:30,230 [ERROR] not a 200 response: 401 for URL https://www.reuters.com/business/finance/hsbc-taps-french-start-up-mistral-supercharge-generative-ai-rollout-2025-12-01/
+2026-04-05 22:33:31,775 [ERROR] not a 200 response: 403 for URL https://www.pcmag.com/news/mistral-ai-goes-after-gpt-4-with-mistral-large-llm
+2026-04-05 22:33:31,920 [ERROR] not a 200 response: 403 for URL https://www.nytimes.com/2025/09/09/business/asml-mistral-ai-chips-investment.html
+2026-04-05 22:34:04,016 [ERROR] not a 200 response: 403 for URL https://venturebeat.com/ai/mistral-launches-powerful-devstral-2-coding-model-including-open-source
+2026-04-05 22:34:10,172 [ERROR] not a 200 response: 401 for URL https://www.reuters.com/world/europe/asml-becomes-mistral-ais-top-shareholder-after-leading-latest-funding-round-2025-09-07/
+2026-04-05 22:34:17,609 [ERROR] not a 200 response: 401 for URL https://www.reuters.com/technology/asml-becomes-biggest-mistral-investor-boost-europes-ai-ambitions-2025-09-09/
+2026-04-05 22:34:18,290 [ERROR] not a 200 response: 403 for URL https://www.mobileworldlive.com/ai-cloud/mistral-ceo-stresses-need-for-europe-to-step-up-on-ai/
+2026-04-05 22:34:28,251 [ERROR] not a 200 response: 401 for URL https://www.reuters.com/technology/artificial-intelligence/ai-chip-firm-cerebras-partners-with-frances-mistral-claims-speed-record-2025-02-07/
+2026-04-05 22:34:42,521 [WARNING] discarding data: None
+2026-04-05 22:34:47,612 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 22:34:47,613 [ERROR] empty HTML tree: None
+2026-04-05 22:34:47,613 [WARNING] discarding data: None
+2026-04-05 22:34:49,888 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 22:34:49,889 [ERROR] empty HTML tree: None
+2026-04-05 22:34:49,889 [WARNING] discarding data: None
+2026-04-05 22:34:54,654 [ERROR] not a 200 response: 403 for URL https://www.eu-startups.com/2025/02/europes-ai-push-e150-billion-pledge-to-supercharge-european-ai-startups/
+2026-04-05 22:35:06,091 [ERROR] parsed tree length: 1, wrong data type or not valid HTML
+2026-04-05 22:35:06,092 [ERROR] empty HTML tree: None
+2026-04-05 22:35:06,092 [WARNING] discarding data: None
+2026-04-05 22:35:18,152 [ERROR] not a 200 response: 403 for URL https://venturebeat.com/ai/mistrals-le-chat-adds-deep-research-agent-and-voice-mode-to-challenge-openais-enterprise-dominance
+2026-04-05 22:35:41,499 [INFO] [SerpAPI] Mistral: 94 articles
