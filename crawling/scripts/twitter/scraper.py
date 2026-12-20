@@ -14,7 +14,11 @@ DUP_RATIO_THRESHOLD = 0.7
 
 
 def search_tweets(query, target, all_results, seen_ids, seen_norm, rejection_counter, process_logger):
+    if not HEADERS.get("X-API-Key"):
+        print("Skipping X search: no API key configured.")
+        return
     cursor = ""
+    seen_cursors = set()
 
     zero_keep_streak = 0
     dup_heavy_streak = 0
@@ -43,8 +47,10 @@ def search_tweets(query, target, all_results, seen_ids, seen_norm, rejection_cou
         }
 
         try:
-            resp = requests.get(BASE_URL, headers=HEADERS, params=params, timeout=15)
-            resp.raise_for_status()
+            resp = requests.get(BASE_URL, headers=HEADERS, params=params, timeout=15, allow_redirects=False)
+            if resp.status_code != 200:
+                print(f"Search stopped: HTTP {resp.status_code}")
+                break
             data = resp.json()
         except Exception as e:
             print(f"Request error: {e}")
@@ -176,4 +182,8 @@ def search_tweets(query, target, all_results, seen_ids, seen_norm, rejection_cou
             break
 
         cursor = data.get("next_cursor", "")
+        if not isinstance(cursor, str) or not cursor or cursor in seen_cursors:
+            print("Missing or repeated search cursor. Stopping this query.")
+            break
+        seen_cursors.add(cursor)
         time.sleep(0.5)

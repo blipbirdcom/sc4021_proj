@@ -4,8 +4,10 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-API_KEY = os.getenv("TWITTER_API_KEY")
-BASE_URL = "https://api.twitterapi.io/twitter/tweet/advanced_search"
+BLIPBIRD_KEY = os.getenv("OPINIONS_BLIPBIRD_KEY", "").strip()
+API_KEY = BLIPBIRD_KEY or os.getenv("TWITTER_API_KEY")
+HOST = "https://api.blipbird.com" if BLIPBIRD_KEY else "https://api.twitterapi.io"
+BASE_URL = f"{HOST}/twitter/tweet/advanced_search"
 
 OUTPUT_DIR = Path(__file__).parent / "data"
 OUTPUT_FILE = OUTPUT_DIR / "ai_tweets_master.json"

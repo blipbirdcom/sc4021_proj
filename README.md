@@ -21,6 +21,12 @@ The pipeline is organized around five stages:
 4. Index the labeled data into Apache Solr.
 5. Search the data through a Flask UI with filters and charts.
 
+### Refreshing the X corpus
+
+The existing exports and Solr search work without live X credentials. TwitterAPI.io has shut down. To use paid Blipbird search in `crawling/scripts/twitter/scraper.py`, set `OPINIONS_BLIPBIRD_KEY` before loading the crawler. It takes precedence over the legacy `TWITTER_API_KEY`. Remove the new variable to restore the previous selection, or unset both to skip X requests.
+
+Each query may read multiple pages. Billing is based on results returned before filtering or deduplication, with a minimum for empty pages. The target number of kept opinions is not a spending cap.
+
 ## Repository Structure
 
 ```text
